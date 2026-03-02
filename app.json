@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Kaka",
+    "slug": "kaka",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#fccddc"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.kaka.mobile",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Kaka, sesli okuma özelliği için mikrofon erişimi ister.",
+        "NSSpeechRecognitionUsageDescription": "Kaka, sesli komutlar için konuşma tanıma kullanır."
+      }
+    },
+    "android": {
+      "package": "app.kaka.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#fccddc"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-web-browser"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "your-eas-project-id"
+      }
+    }
+  }
+}
