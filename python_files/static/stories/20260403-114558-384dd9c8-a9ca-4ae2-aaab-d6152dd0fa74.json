@@ -1,0 +1,295 @@
+{
+  "story_id": "384dd9c8-a9ca-4ae2-aaab-d6152dd0fa74",
+  "profile_id": "mock-venus-001",
+  "story_text": "Ich bin Venus, und ich wohne in einem kleinen Dorf. Eines Tages, als die Sonne scheint, finde ich einen besonderen Vogel im Wald. Der Vogel ist ganz in der Farbe \"mavi\". Mavi ist Türkisch für blau, und das ist meine Lieblingsfarbe.\n\nDer Vogel pickt an einem Ast und schaut mich mit klugen Augen an. Plötzlich sagt er: \"Günaydın, Venus!\", was auf Türkisch \"Guten Morgen\" bedeutet. Ich bin überrascht und frage: \"Kannst du wirklich sprechen?\"\n\nDer Vogel nickt. \"Ja, ich heiße Kaya und ich bin ein besonderer Vogel. Ich kenne ein Geheimnis! Willst du es hören?\"\n\nNeugierig wie immer, nicke ich schnell. Kaya zwitschert: \"Das Geheimnis ist, dass Ehrlichkeit der beste Weg ist. Wenn du ehrlich bist, fühlen sich Menschen wohl bei dir.\"\n\nIch denke nach. Gestern habe ich meiner Freundin Emma gesagt, ich hätte ihre Schaufel nicht gesehen, obwohl ich sie hatte. Ich fühlte mich danach nicht gut. Also sage ich zu Kaya: \"Ich möchte ehrlich sein. Gestern habe ich etwas nicht zugegeben.\"\n\nKaya piepst ermutigend: \"Das ist okay. Du kannst heute damit anfangen, ehrlich zu sein. Es ist nie zu spät.\"\n\nNach dem Gespräch mit Kaya gehe ich zu Emma. \"Emma, es tut mir leid, ich hatte deine Schaufel. Hier ist sie.\"\n\nEmma lächelt und sagt: \"Teşekkür ederim!\", was auf Türkisch \"Danke\" heißt. \"Es ist in Ordnung, Venus. Du bist meine Freundin.\"\n\nIch fühle mich viel besser. Kaya hat recht. Ehrlich zu sein macht das Herz leichter. \n\nAm nächsten Tag kommt Kaya wieder, und ich begrüße ihn mit einem freudigen \"Merhaba!\", was auf Türkisch \"Hallo\" heißt. Er schwingt fröhlich seine blauen Flügel.\n\nZusammen verbringen wir den Tag und Kaya erzählt mir Geschichten von weit entfernten Ländern und der Freundschaft. Ich lerne, dass wahre Freundschaft immer Ehrlichkeit braucht.\n\nAm Abend verabschiede ich mich mit einem sanften Lächeln. Kaya sagt: \"Du machst große Fortschritte, Venus.\"\n\nZufrieden gehe ich nach Hause, mit einem warmen Gefühl im Herzen. Ich wusste, dass Kaya recht hatte. Ehrlichkeit machte meinen Tag heller und meine Freundschaft stärker. Und das war ein schönes Gefühl.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-03T11:45:58.992308+00:00",
+  "generation_origin": "sifirdan",
+  "title": "Venus und der sprechende Vogel",
+  "preference_snapshot": {
+    "main_purpose": "Moral Values",
+    "concept_value": "Honesty",
+    "foreign_words": "few",
+    "favorites": [],
+    "perspective": "first_person",
+    "length": "short"
+  },
+  "diagnostic_id": "5a10872e",
+  "static_file_stem": "20260403-114558-384dd9c8-a9ca-4ae2-aaab-d6152dd0fa74",
+  "story_text_url": "http://192.168.1.209:8083/story-text/20260403-114558-384dd9c8-a9ca-4ae2-aaab-d6152dd0fa74.txt",
+  "story_text_filename": "20260403-114558-384dd9c8-a9ca-4ae2-aaab-d6152dd0fa74.txt",
+  "prompt_filename": "20260403-114558-384dd9c8-a9ca-4ae2-aaab-d6152dd0fa74.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260403-114558-384dd9c8-a9ca-4ae2-aaab-d6152dd0fa74.jpg",
+  "audio_filename": "20260403-114558-384dd9c8-a9ca-4ae2-aaab-d6152dd0fa74.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a94c40c/gIytsjKzHgbNhkNUkBSro.jpg",
+  "audio_timeline": [
+    {
+      "text": "Ich bin Venus, und ich wohne in einem kleinen Dorf.",
+      "startMs": 0,
+      "endMs": 4732,
+      "index": 0
+    },
+    {
+      "text": "Eines Tages, als die Sonne scheint, finde ich einen besonderen Vogel im Wald.",
+      "startMs": 4732,
+      "endMs": 10898,
+      "index": 1
+    },
+    {
+      "text": "Der Vogel ist ganz in der Farbe \"mavi\".",
+      "startMs": 10898,
+      "endMs": 14789,
+      "index": 2
+    },
+    {
+      "text": "Mavi ist Türkisch für blau, und das ist meine Lieblingsfarbe.",
+      "startMs": 14789,
+      "endMs": 19521,
+      "index": 3
+    },
+    {
+      "text": "Der Vogel pickt an einem Ast und schaut mich mit klugen Augen an.",
+      "startMs": 19521,
+      "endMs": 25551,
+      "index": 4
+    },
+    {
+      "text": "Plötzlich sagt er: \"Günaydın, Venus!\", was auf Türkisch \"Guten Morgen\"",
+      "startMs": 25551,
+      "endMs": 30534,
+      "index": 5
+    },
+    {
+      "text": "bedeutet.",
+      "startMs": 30534,
+      "endMs": 31102,
+      "index": 6
+    },
+    {
+      "text": "Ich bin überrascht und frage: \"Kannst du wirklich sprechen?\"",
+      "startMs": 31102,
+      "endMs": 35493,
+      "index": 7
+    },
+    {
+      "text": "Der Vogel nickt.",
+      "startMs": 35493,
+      "endMs": 36972,
+      "index": 8
+    },
+    {
+      "text": "\"Ja, ich heiße Kaya und ich bin ein besonderer Vogel.",
+      "startMs": 36972,
+      "endMs": 41841,
+      "index": 9
+    },
+    {
+      "text": "Ich kenne ein Geheimnis!",
+      "startMs": 41841,
+      "endMs": 43775,
+      "index": 10
+    },
+    {
+      "text": "Willst du es hören?\"",
+      "startMs": 43775,
+      "endMs": 45845,
+      "index": 11
+    },
+    {
+      "text": "Neugierig wie immer, nicke ich schnell.",
+      "startMs": 45845,
+      "endMs": 48757,
+      "index": 12
+    },
+    {
+      "text": "Kaya zwitschert: \"Das Geheimnis ist, dass Ehrlichkeit der beste Weg ist.",
+      "startMs": 48757,
+      "endMs": 54127,
+      "index": 13
+    },
+    {
+      "text": "Wenn du ehrlich bist, fühlen sich Menschen wohl bei dir.\"",
+      "startMs": 54127,
+      "endMs": 58996,
+      "index": 14
+    },
+    {
+      "text": "Ich denke nach.",
+      "startMs": 58996,
+      "endMs": 60475,
+      "index": 15
+    },
+    {
+      "text": "Gestern habe ich meiner Freundin Emma gesagt, ich hätte ihre Schaufel nicht gesehen, obwohl ich sie hatte.",
+      "startMs": 60475,
+      "endMs": 68461,
+      "index": 16
+    },
+    {
+      "text": "Ich fühlte mich danach nicht gut.",
+      "startMs": 68461,
+      "endMs": 71305,
+      "index": 17
+    },
+    {
+      "text": "Also sage ich zu Kaya: \"Ich möchte ehrlich sein.",
+      "startMs": 71305,
+      "endMs": 75696,
+      "index": 18
+    },
+    {
+      "text": "Gestern habe ich etwas nicht zugegeben.\"",
+      "startMs": 75696,
+      "endMs": 78676,
+      "index": 19
+    },
+    {
+      "text": "Kaya piepst ermutigend: \"Das ist okay.",
+      "startMs": 78676,
+      "endMs": 81702,
+      "index": 20
+    },
+    {
+      "text": "Du kannst heute damit anfangen, ehrlich zu sein.",
+      "startMs": 81702,
+      "endMs": 85524,
+      "index": 21
+    },
+    {
+      "text": "Es ist nie zu spät.\"",
+      "startMs": 85524,
+      "endMs": 88049,
+      "index": 22
+    },
+    {
+      "text": "Nach dem Gespräch mit Kaya gehe ich zu Emma.",
+      "startMs": 88049,
+      "endMs": 92258,
+      "index": 23
+    },
+    {
+      "text": "\"Emma, es tut mir leid, ich hatte deine Schaufel.",
+      "startMs": 92258,
+      "endMs": 96740,
+      "index": 24
+    },
+    {
+      "text": "Hier ist sie.\"",
+      "startMs": 96740,
+      "endMs": 98355,
+      "index": 25
+    },
+    {
+      "text": "Emma lächelt und sagt: \"Teşekkür ederim!\", was auf Türkisch \"Danke\"",
+      "startMs": 98355,
+      "endMs": 103270,
+      "index": 26
+    },
+    {
+      "text": "heißt.",
+      "startMs": 103270,
+      "endMs": 103838,
+      "index": 27
+    },
+    {
+      "text": "\"Es ist in Ordnung, Venus.",
+      "startMs": 103838,
+      "endMs": 106432,
+      "index": 28
+    },
+    {
+      "text": "Du bist meine Freundin.\"",
+      "startMs": 106432,
+      "endMs": 108502,
+      "index": 29
+    },
+    {
+      "text": "Ich fühle mich viel besser.",
+      "startMs": 108502,
+      "endMs": 110891,
+      "index": 30
+    },
+    {
+      "text": "Kaya hat recht.",
+      "startMs": 110891,
+      "endMs": 112370,
+      "index": 31
+    },
+    {
+      "text": "Ehrlich zu sein macht das Herz leichter.",
+      "startMs": 112370,
+      "endMs": 115669,
+      "index": 32
+    },
+    {
+      "text": "Am nächsten Tag kommt Kaya wieder, und ich begrüße ihn mit einem freudigen \"Merhaba!\", was auf Türkisch \"Hallo\"",
+      "startMs": 115669,
+      "endMs": 124247,
+      "index": 33
+    },
+    {
+      "text": "heißt.",
+      "startMs": 124247,
+      "endMs": 124815,
+      "index": 34
+    },
+    {
+      "text": "Er schwingt fröhlich seine blauen Flügel.",
+      "startMs": 124815,
+      "endMs": 127659,
+      "index": 35
+    },
+    {
+      "text": "Zusammen verbringen wir den Tag und Kaya erzählt mir Geschichten von weit entfernten Ländern und der Freundschaft.",
+      "startMs": 127659,
+      "endMs": 135509,
+      "index": 36
+    },
+    {
+      "text": "Ich lerne, dass wahre Freundschaft immer Ehrlichkeit braucht.",
+      "startMs": 135509,
+      "endMs": 139331,
+      "index": 37
+    },
+    {
+      "text": "Am Abend verabschiede ich mich mit einem sanften Lächeln.",
+      "startMs": 139331,
+      "endMs": 143540,
+      "index": 38
+    },
+    {
+      "text": "Kaya sagt: \"Du machst große Fortschritte, Venus.\"",
+      "startMs": 143540,
+      "endMs": 147089,
+      "index": 39
+    },
+    {
+      "text": "Zufrieden gehe ich nach Hause, mit einem warmen Gefühl im Herzen.",
+      "startMs": 147089,
+      "endMs": 152277,
+      "index": 40
+    },
+    {
+      "text": "Ich wusste, dass Kaya recht hatte.",
+      "startMs": 152277,
+      "endMs": 155189,
+      "index": 41
+    },
+    {
+      "text": "Ehrlichkeit machte meinen Tag heller und meine Freundschaft stärker.",
+      "startMs": 155189,
+      "endMs": 159398,
+      "index": 42
+    },
+    {
+      "text": "Und das war ein schönes Gefühl.",
+      "startMs": 159398,
+      "endMs": 162264,
+      "index": 43
+    }
+  ],
+  "audio_duration_ms": 162264
+}

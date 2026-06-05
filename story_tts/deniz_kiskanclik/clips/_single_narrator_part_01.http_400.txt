@@ -1,0 +1,1 @@
+{"detail":{"type":"validation_error","code":"unsupported_model","message":"Providing previous_text or next_text is not yet supported with the 'eleven_v3' model.","status":"unsupported_model","request_id":"c2c4b41fc7a94a6a11abed6c6c2fab0d","param":"model_id"}}

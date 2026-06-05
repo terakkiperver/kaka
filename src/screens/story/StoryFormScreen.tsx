@@ -1,4 +1,5 @@
-import React, { useEffect, useState, useRef, useCallback } from 'react';
+import React, { useEffect, useState, useRef, useCallback, useMemo } from 'react';
+import { useTranslation } from 'react-i18next';
 import {
   View,
   Text,
@@ -10,6 +11,7 @@ import {
   KeyboardAvoidingView,
   TextInput,
   Dimensions,
+  useWindowDimensions,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation, useRoute, RouteProp } from '@react-navigation/native';
@@ -17,6 +19,26 @@ import { StackNavigationProp } from '@react-navigation/stack';
 import Svg, { Path, Circle } from 'react-native-svg';
 import { HomeStackParamList, StoryFormData } from '../../types';
 import AnimatedMenuButton from '../../components/ui/AnimatedMenuButton';
+import VeniTokenHeaderButton from '../../components/ui/VeniTokenHeaderButton';
+import ProgressBar from '../../components/ui/ProgressBar';
+import StoryLengthSlider from '../../components/ui/StoryLengthSlider';
+import SectionTitleInfo from '../../components/ui/SectionTitleInfo';
+import { textInputLocaleProps, textInputStoryContentProps } from '../../utils/textInputLocaleProps';
+import { getStoryGenerationTokenCost } from '../../utils/storyTokenCost';
+import { getConceptAutocompleteSuggestions, validateConceptWord } from '../../utils/conceptWordValidation';
+import LibrarySourceToggle from '../../components/library/LibrarySourceToggle';
+import StoryVeniCost from '../../components/ui/StoryVeniCost';
+import {
+  STORY_FORM_FAB_BOTTOM,
+  STORY_FORM_FAB_INNER_GAP,
+  STORY_FORM_FAB_SIZE,
+} from '../../config/storyFormFabLayout';
+import { features } from '../../config/features';
+import StoryGenerationConfirmModal from '../../components/ui/StoryGenerationConfirmModal';
+import VoiceClonePromptModal from '../../components/ui/VoiceClonePromptModal';
+import VoiceClonePickerModal from '../../components/ui/VoiceClonePickerModal';
+import { hasStoryReferenceMp3 } from '../../voiceClone/storyReferenceAudio';
+import { narrationStretchToggleWidth } from './narrationToggleLayout';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
@@ -210,9 +232,11 @@ function NeoTagInput({
   const [inputValue, setInputValue] = useState('');
   const inputRef = useRef<TextInput>(null);
 
+  const MAX_TAGS = 2;
+
   const addTag = () => {
     const trimmed = inputValue.trim();
-    if (trimmed && !tags.includes(trimmed)) {
+    if (trimmed && !tags.includes(trimmed) && tags.length < MAX_TAGS) {
       onTagsChange([...tags, trimmed]);
     }
     setInputValue('');
@@ -223,8 +247,8 @@ function NeoTagInput({
   };
 
   return (
-    <View style={styles.neoInputOuter}>
-      <View style={styles.neoInputShadow} />
+    <View style={styles.neoTagInputOuter}>
+      <View style={styles.neoTagInputShadow} />
       <TouchableOpacity
         activeOpacity={1}
         onPress={() => inputRef.current?.focus()}
@@ -239,17 +263,99 @@ function NeoTagInput({
               </TouchableOpacity>
             </View>
           ))}
-          <TextInput
-            ref={inputRef}
-            style={styles.tagInlineInput}
-            value={inputValue}
-            onChangeText={setInputValue}
-            placeholder={tags.length === 0 ? placeholder : ''}
-            placeholderTextColor="rgba(3,89,77,0.4)"
-            onSubmitEditing={addTag}
-            blurOnSubmit={false}
-            returnKeyType="done"
-          />
+          {tags.length < MAX_TAGS && (
+            <TextInput
+              ref={inputRef}
+              style={styles.tagInlineInput}
+              value={inputValue}
+              onChangeText={setInputValue}
+              placeholder={tags.length === 0 ? placeholder : ''}
+              placeholderTextColor="rgba(3,89,77,0.4)"
+              onSubmitEditing={addTag}
+              blurOnSubmit={false}
+              returnKeyType="done"
+              {...textInputStoryContentProps()}
+            />
+          )}
+        </View>
+      </TouchableOpacity>
+    </View>
+  );
+}
+
+// ─── NeoSingleConceptTagInput ─────────────────────────────────────────────────
+// Tek kelime: onay sonrası chip + ×; ikinci kelime yok (giriş alanı gizlenir).
+// Kabuk yüksekliği üstteki AnimatedPillButton ile aynı (pillOuter / pillShadow / pillFront).
+
+function NeoSingleConceptTagInput({
+  tagLabel,
+  draft,
+  onDraftChange,
+  onSubmit,
+  onRemoveTag,
+  placeholder,
+  removeTagA11yLabel,
+  inputRef,
+}: {
+  tagLabel: string | null;
+  draft: string;
+  onDraftChange: (text: string) => void;
+  onSubmit: () => void;
+  onRemoveTag: () => void;
+  placeholder: string;
+  removeTagA11yLabel: string;
+  inputRef: React.RefObject<TextInput | null>;
+}) {
+  const hasTag = Boolean(tagLabel?.length);
+
+  return (
+    <View
+      style={[
+        styles.conceptTagInputShell,
+        styles.conceptTagInputOuterBase,
+        hasTag ? styles.conceptTagInputOuterWithTag : styles.conceptTagInputOuterEditing,
+      ]}
+    >
+      <View style={styles.conceptTagInputShadow} />
+      <TouchableOpacity
+        activeOpacity={1}
+        onPress={() => {
+          if (!hasTag) inputRef.current?.focus();
+        }}
+        style={[
+          styles.conceptTagFront,
+          hasTag && styles.conceptTagFrontHugContent,
+          hasTag && styles.conceptTagFrontTagged,
+        ]}
+      >
+        <View style={[styles.tagChipsRow, hasTag && styles.conceptTagChipsRowHug]}>
+          {hasTag && tagLabel ? (
+            <View style={styles.tagChip}>
+              <Text style={styles.tagChipText}>{tagLabel}</Text>
+              <TouchableOpacity
+                onPress={onRemoveTag}
+                hitSlop={{ top: 6, bottom: 6, left: 6, right: 6 }}
+                accessibilityRole="button"
+                accessibilityLabel={removeTagA11yLabel}
+              >
+                <Text style={styles.tagChipClose}>×</Text>
+              </TouchableOpacity>
+            </View>
+          ) : (
+            <TextInput
+              ref={inputRef}
+              style={[styles.tagInlineInput, styles.conceptTagInlineInput]}
+              value={draft}
+              onChangeText={onDraftChange}
+              placeholder={placeholder}
+              placeholderTextColor="rgba(3,89,77,0.4)"
+              onSubmitEditing={onSubmit}
+              blurOnSubmit={false}
+              returnKeyType="done"
+              autoCapitalize="sentences"
+              {...textInputStoryContentProps()}
+            />
+          )}
         </View>
       </TouchableOpacity>
     </View>
@@ -346,52 +452,66 @@ function AnimatedBackFAB({ onPress }: { onPress: () => void }) {
   );
 }
 
-// ─── Form data ────────────────────────────────────────────────────────────────
-
-const PURPOSE_OPTIONS = [
-  { value: 'Supporting Bedtime Transition', label: 'uykuya geçiş' },
-  { value: 'Emotional Growth', label: 'duygusal gelişim' },
-  { value: 'Teaching English', label: 'ingilizce' },
-  { value: 'Moral Values', label: 'ahlaki değerler' },
-];
-
-const CONCEPT_OPTIONS = [
-  { value: 'Sharing', label: 'paylaşma' },
-  { value: 'Kindness', label: 'nezaket' },
-  { value: 'Patience', label: 'sabır' },
-  { value: 'Courage', label: 'cesaret' },
-  { value: 'Honesty', label: 'dürüstlük' },
-  { value: 'Friendship', label: 'arkadaşlık' },
-  { value: 'Empathy', label: 'empati' },
-  { value: 'Responsibility', label: 'sorumluluk' },
-];
-
-const LENGTH_OPTIONS = [
-  { value: 'short', label: 'kısa' },
-  { value: 'medium', label: 'orta' },
-  { value: 'long', label: 'uzun' },
-];
-
-const FOREIGN_WORDS_OPTIONS = [
-  { value: 'none', label: 'hiç' },
-  { value: 'few', label: 'az' },
-  { value: 'some', label: 'bazı' },
-  { value: 'phrases', label: 'ifadeler' },
-];
-
-const PERSPECTIVE_OPTIONS = [
-  { value: 'first_person', label: 'içinde (ben/biz)' },
-  { value: 'third_person', label: 'dışarıdan (o)' },
-];
-
-const INCLUDE_NAME_OPTIONS = [
-  { value: 'yes', label: 'evet' },
-  { value: 'no', label: 'hayır' },
-];
-
 // ─── Screen ──────────────────────────────────────────────────────────────────
 
 export default function StoryFormScreen() {
+  const { t, i18n } = useTranslation();
+  // Recompute when language or resources are ready — [t] alone can leave labels stuck as raw keys.
+  const purposeOptionsDeps = [t, i18n.resolvedLanguage] as const;
+  const PURPOSE_OPTIONS = useMemo(
+    () => [
+      { value: 'Supporting Bedtime Transition', label: t('storyForm.purpose_bedtime') },
+      { value: 'Emotional Growth', label: t('storyForm.purpose_emotional') },
+      { value: 'Teaching English', label: t('storyForm.purpose_foreign_lang') },
+      { value: 'Moral Values', label: t('storyForm.purpose_moral') },
+    ],
+    purposeOptionsDeps
+  );
+  const CONCEPT_OPTIONS = useMemo(
+    () => [
+      { value: 'Love', label: t('storyForm.concept_love') },
+      { value: 'Sharing', label: t('storyForm.concept_sharing') },
+      { value: 'Kindness', label: t('storyForm.concept_kindness') },
+      { value: 'Patience', label: t('storyForm.concept_patience') },
+      { value: 'Courage', label: t('storyForm.concept_courage') },
+      { value: 'Honesty', label: t('storyForm.concept_honesty') },
+      { value: 'Friendship', label: t('storyForm.concept_friendship') },
+      { value: 'Responsibility', label: t('storyForm.concept_responsibility') },
+    ],
+    purposeOptionsDeps
+  );
+  const FOREIGN_WORDS_OPTIONS = useMemo(
+    () => [
+      { value: 'none', label: t('storyForm.fw_none') },
+      { value: 'few', label: t('storyForm.fw_few') },
+      { value: 'some', label: t('storyForm.fw_some') },
+      { value: 'phrases', label: t('storyForm.fw_phrases') },
+    ],
+    purposeOptionsDeps
+  );
+  const SETTING_OPTIONS = useMemo(
+    () =>
+      [
+        { value: 'nature' as const, label: t('storyForm.setting_nature') },
+        { value: 'home' as const, label: t('storyForm.setting_home') },
+        { value: 'fantasy' as const, label: t('storyForm.setting_fantasy') },
+        { value: 'city' as const, label: t('storyForm.setting_city') },
+      ] as const,
+    purposeOptionsDeps
+  );
+  const INCLUDE_NAME_OPTIONS = useMemo(
+    () => [
+      { value: 'yes', label: t('storyForm.include_yes') },
+      { value: 'no', label: t('storyForm.include_no') },
+    ],
+    purposeOptionsDeps
+  );
+
+  const presetConceptValueSet = useMemo(
+    () => new Set(CONCEPT_OPTIONS.map((o) => o.value)),
+    [CONCEPT_OPTIONS],
+  );
+
   const navigation = useNavigation<Nav>();
   const rootNav = useNavigation<any>();
   const { params } = useRoute<RouteType>();
@@ -399,19 +519,72 @@ export default function StoryFormScreen() {
   const [step, setStep] = useState(0);
   const [direction, setDirection] = useState(1); // 1 = next (slide from right), -1 = back (from left)
 
-  // Step 1
+  // Step 1 — single concept: one preset pill OR one custom word (Enter)
   const [mainPurpose, setMainPurpose] = useState('');
-  const [conceptValues, setConceptValues] = useState<string[]>([]);
+  const [conceptChoice, setConceptChoice] = useState<string | null>(null);
+  const [customConceptDraft, setCustomConceptDraft] = useState('');
+  const customConceptInputRef = useRef<TextInput>(null);
 
   // Step 2
-  const [length, setLength] = useState<StoryFormData['length']>('medium');
+  const [length, setLength] = useState<StoryFormData['length']>('short');
   const [foreignWords, setForeignWords] = useState<StoryFormData['foreign_words']>('none');
-  const [specialWords, setSpecialWords] = useState<string[]>([]);
+  const [storySetting, setStorySetting] = useState<StoryFormData['story_setting'] | undefined>(
+    undefined,
+  );
 
-  // Step 3
-  const [perspective, setPerspective] = useState<StoryFormData['perspective']>('third_person');
-  const [includeChildName, setIncludeChildName] = useState<StoryFormData['include_child_name']>('no');
+  // Step 3 — perspective comes from Account → story settings (default outside)
+  const [includeChildName, setIncludeChildName] = useState<StoryFormData['include_child_name'] | null>(
+    null,
+  );
+  const [includeNarration, setIncludeNarration] = useState(true);
+  const [quality, setQuality] = useState<'low' | 'high'>('low');
   const [favorites, setFavorites] = useState<string[]>([]);
+  const [showVeniConfirm, setShowVeniConfirm] = useState(false);
+  const [showVoiceClonePrompt, setShowVoiceClonePrompt] = useState(false);
+  const [showVoiceClonePicker, setShowVoiceClonePicker] = useState(false);
+  /** Grok yolu: varsayılan uygulama sesi vs referans MP3 ile “Sesim”. */
+  const [narrationVoiceSource, setNarrationVoiceSource] = useState<'default' | 'clone'>('default');
+  const [customConceptError, setCustomConceptError] = useState<string | null>(null);
+  /** Kullanıcının yazdığı metin (chip’te); preset pill ile karışmasın diye ayrı tutulur. */
+  const [customConceptTagLabel, setCustomConceptTagLabel] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!includeNarration) setNarrationVoiceSource('default');
+  }, [includeNarration]);
+
+  const conceptAutocompleteItems = useMemo(
+    () =>
+      customConceptTagLabel || !customConceptDraft.trim()
+        ? []
+        : getConceptAutocompleteSuggestions(
+            customConceptDraft,
+            8,
+            i18n.resolvedLanguage ?? i18n.language,
+          ),
+    [customConceptDraft, customConceptTagLabel, i18n.resolvedLanguage, i18n.language],
+  );
+
+  const effectiveQuality = features.premiumStoryQualityEnabled ? quality : 'low';
+  const useCloneForCost =
+    features.grokNarrationVoiceSelectionEnabled &&
+    includeNarration &&
+    narrationVoiceSource === 'clone';
+  const tokenCostThisStory = useMemo(
+    () =>
+      getStoryGenerationTokenCost(
+        length,
+        includeNarration,
+        effectiveQuality,
+        useCloneForCost,
+      ),
+    [length, includeNarration, effectiveQuality, useCloneForCost],
+  );
+
+  const { width: winW } = useWindowDimensions();
+  const narrationToggleWidth = useMemo(
+    () => narrationStretchToggleWidth(winW),
+    [winW],
+  );
 
   const goToStep = useCallback((newStep: number) => {
     setDirection(newStep > step ? 1 : -1);
@@ -427,36 +600,141 @@ export default function StoryFormScreen() {
   };
 
   const handleTopBack = () => {
-    // Top-left chevron always goes back to StoryChoiceScreen (one step back from root)
     navigation.pop();
   };
 
-  const handleNext = () => {
-    if (step === 0 && !mainPurpose) return;
-    if (step < 2) {
-      goToStep(step + 1);
-      return;
-    }
+  const navigateToGenerating = useCallback(() => {
     navigation.navigate('StoryGenerating', {
       profileId: params.profileId,
       formData: {
         profile_id: params.profileId,
         main_purpose: mainPurpose,
-        concept_value: conceptValues.join(', ') || undefined,
+        concept_value: conceptChoice || undefined,
         foreign_words: foreignWords,
-        special_words: specialWords,
+        special_words: [],
         favorites: favorites,
-        perspective,
-        include_child_name: includeChildName,
+        include_child_name: includeChildName!,
         length,
+        include_narration: includeNarration,
+        story_setting: storySetting,
+        quality: effectiveQuality,
+        use_cloned_narration_voice:
+          features.grokNarrationVoiceSelectionEnabled &&
+          includeNarration &&
+          narrationVoiceSource === 'clone',
       },
     });
+  }, [
+    navigation,
+    params.profileId,
+    mainPurpose,
+    conceptChoice,
+    foreignWords,
+    favorites,
+    includeChildName,
+    length,
+    includeNarration,
+    storySetting,
+    effectiveQuality,
+    narrationVoiceSource,
+  ]);
+
+  const validateAndCommitCustomConcept = useCallback((): boolean => {
+    const raw = customConceptDraft.trim();
+    if (!raw) {
+      setCustomConceptError(null);
+      if (customConceptTagLabel) {
+        return true;
+      }
+      if (conceptChoice != null && presetConceptValueSet.has(conceptChoice)) {
+        return true;
+      }
+      setConceptChoice(null);
+      return true;
+    }
+    const result = validateConceptWord(raw);
+    if (!result.valid) {
+      setCustomConceptError(t(result.messageKey));
+      return false;
+    }
+    setCustomConceptError(null);
+    if (result.canonicalForApi) {
+      setConceptChoice(result.canonicalForApi);
+      setCustomConceptDraft('');
+      setCustomConceptTagLabel(raw);
+    } else {
+      setConceptChoice(null);
+      setCustomConceptTagLabel(null);
+    }
+    return true;
+  }, [customConceptDraft, conceptChoice, customConceptTagLabel, presetConceptValueSet, t]);
+
+  const removeCustomConceptTag = useCallback(() => {
+    setCustomConceptTagLabel(null);
+    setConceptChoice(null);
+    setCustomConceptError(null);
+    setCustomConceptDraft('');
+  }, []);
+
+  const pickConceptSuggestion = useCallback((label: string, canonical: string) => {
+    setCustomConceptDraft('');
+    setCustomConceptError(null);
+    setConceptChoice(canonical);
+    setCustomConceptTagLabel(label);
+  }, []);
+
+  const handleNext = () => {
+    void (async () => {
+      if (step === 0 && !mainPurpose) return;
+      if (step === 0 && customConceptDraft.trim()) {
+        if (!validateAndCommitCustomConcept()) return;
+      }
+      if (step < 2) {
+        goToStep(step + 1);
+        return;
+      }
+      if (includeChildName === null) return;
+      if (
+        features.grokNarrationVoiceSelectionEnabled &&
+        includeNarration &&
+        narrationVoiceSource === 'clone'
+      ) {
+        const ok = await hasStoryReferenceMp3();
+        if (!ok) {
+          setShowVoiceClonePrompt(true);
+          return;
+        }
+      }
+      setShowVeniConfirm(true);
+    })();
   };
 
-  const toggleConcept = (value: string) =>
-    setConceptValues(prev =>
-      prev.includes(value) ? prev.filter(v => v !== value) : [...prev, value],
-    );
+  const handleConfirmGenerate = () => {
+    setShowVeniConfirm(false);
+    navigateToGenerating();
+  };
+
+  const selectConceptPreset = (value: string) => {
+    setConceptChoice(value);
+    setCustomConceptDraft('');
+    setCustomConceptTagLabel(null);
+    setCustomConceptError(null);
+  };
+
+  const commitCustomConceptWord = () => {
+    validateAndCommitCustomConcept();
+  };
+
+  const onCustomConceptChange = (text: string) => {
+    if (customConceptTagLabel) return;
+    setCustomConceptError(null);
+    setCustomConceptDraft(text);
+    if (!text.trim()) {
+      if (!presetConceptValueSet.has(conceptChoice ?? '')) {
+        setConceptChoice(null);
+      }
+    }
+  };
 
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
@@ -469,14 +747,11 @@ export default function StoryFormScreen() {
         style={styles.menuBtn}
       />
 
-      {/* Progress bar — 3 segments */}
+      <VeniTokenHeaderButton />
+
+      {/* Progress bar — Figma 785:430 */}
       <View style={styles.progressRow}>
-        {[0, 1, 2].map(i => (
-          <View
-            key={i}
-            style={[styles.progressSeg, i <= step ? styles.progressOn : styles.progressOff]}
-          />
-        ))}
+        <ProgressBar progress={(step + 1) / 3} animated trackColor="#FFFF95" style={styles.progressBar} />
       </View>
 
       <KeyboardAvoidingView
@@ -491,15 +766,14 @@ export default function StoryFormScreen() {
         >
           {/* Title block */}
           <View style={styles.titleBlock}>
-            <Text style={styles.title}>HİKAYE TERCİHLERİ</Text>
-            <Text style={styles.pageNum}>{step + 1}/3</Text>
+            <Text style={styles.title}>{t('storyForm.title')}</Text>
           </View>
 
           {/* ── Step 1 ─────────────────────────────────────────── */}
           {step === 0 && (
             <StepTransition step={step} direction={direction}>
               <View style={styles.section}>
-                <Text style={styles.sectionTitle}>Hikayenin amacı ne olsun?</Text>
+                <Text style={styles.sectionTitle}>{t('storyForm.purposeQuestion')}</Text>
                 <View style={styles.pillsWrap}>
                   {PURPOSE_OPTIONS.map(opt => (
                     <AnimatedPillButton
@@ -514,19 +788,50 @@ export default function StoryFormScreen() {
 
               <View style={styles.section}>
                 <Text style={styles.sectionTitle}>
-                  {'Öğretmek istediğiniz nedir?\n'}
-                  <Text style={styles.sectionSub}>(İsteğe bağlı)</Text>
+                  {t('storyForm.teachQuestion')}{' '}
+                  <Text style={styles.sectionSub}>{t('storyForm.optional')}</Text>
                 </Text>
                 <View style={styles.pillsWrap}>
                   {CONCEPT_OPTIONS.map(opt => (
                     <AnimatedPillButton
                       key={opt.value}
                       label={opt.label}
-                      selected={conceptValues.includes(opt.value)}
-                      onPress={() => toggleConcept(opt.value)}
+                      selected={conceptChoice === opt.value && !customConceptTagLabel}
+                      onPress={() => selectConceptPreset(opt.value)}
                     />
                   ))}
                 </View>
+                <NeoSingleConceptTagInput
+                  tagLabel={customConceptTagLabel}
+                  draft={customConceptDraft}
+                  onDraftChange={onCustomConceptChange}
+                  onSubmit={commitCustomConceptWord}
+                  onRemoveTag={removeCustomConceptTag}
+                  placeholder={t('storyForm.customConceptPlaceholder')}
+                  removeTagA11yLabel={t('storyForm.removeConceptTagA11y')}
+                  inputRef={customConceptInputRef}
+                />
+                {conceptAutocompleteItems.length > 0 ? (
+                  <View style={styles.conceptSuggestBox}>
+                    {conceptAutocompleteItems.map((item) => (
+                      <TouchableOpacity
+                        key={`${item.canonical}-${item.label}`}
+                        activeOpacity={0.75}
+                        style={styles.conceptSuggestRow}
+                        onPress={() => pickConceptSuggestion(item.label, item.canonical)}
+                      >
+                        <Text style={styles.conceptSuggestText} numberOfLines={2}>
+                          {item.label}
+                        </Text>
+                      </TouchableOpacity>
+                    ))}
+                  </View>
+                ) : null}
+                {customConceptError ? (
+                  <Text style={styles.customConceptError} accessibilityLiveRegion="polite">
+                    {customConceptError}
+                  </Text>
+                ) : null}
               </View>
             </StepTransition>
           )}
@@ -536,8 +841,30 @@ export default function StoryFormScreen() {
             <StepTransition step={step} direction={direction}>
               <View style={styles.section}>
                 <Text style={styles.sectionTitle}>
-                  Yabancı kelimeler dahil edilsin mi?
+                  {t('storyForm.settingQuestion')}{' '}
+                  <Text style={styles.sectionSub}>{t('storyForm.optionalLower')}</Text>
                 </Text>
+                <View style={styles.pillsWrap}>
+                  {SETTING_OPTIONS.map((opt) => (
+                    <AnimatedPillButton
+                      key={opt.value}
+                      label={opt.label}
+                      selected={storySetting === opt.value}
+                      onPress={() =>
+                        setStorySetting((prev) =>
+                          prev === opt.value ? undefined : opt.value,
+                        )
+                      }
+                    />
+                  ))}
+                </View>
+              </View>
+
+              <View style={styles.section}>
+                <SectionTitleInfo
+                  title={t('storyForm.foreignWordsQuestion')}
+                  text={t('storyForm.foreignWordsHint')}
+                />
                 <View style={styles.pillsWrap}>
                   {FOREIGN_WORDS_OPTIONS.map(opt => (
                     <AnimatedPillButton
@@ -554,25 +881,13 @@ export default function StoryFormScreen() {
 
               <View style={styles.section}>
                 <Text style={styles.sectionTitle}>
-                  {'Çocuğunuzun sevdiği/zorlandığı kelimeler\n'}
-                  <Text style={styles.sectionSub}>(isteğe bağlı)</Text>
+                  {t('storyForm.favoritesTitle')}{' '}
+                  <Text style={styles.sectionSub}>{t('storyForm.optionalLower')}</Text>
                 </Text>
                 <NeoTagInput
-                  tags={specialWords}
-                  onTagsChange={setSpecialWords}
-                  placeholder="kelime yazın, enter’a basın"
-                />
-              </View>
-
-              <View style={styles.section}>
-                <Text style={styles.sectionTitle}>
-                  {'Sevdiği hayvanlar, karakterler\n'}
-                  <Text style={styles.sectionSub}>(isteğe bağlı)</Text>
-                </Text>
-                <NeoTagInput
-                  tags={favorites}
+              tags={favorites}
                   onTagsChange={setFavorites}
-                  placeholder="kelime yazın, enter’a basın"
+                  placeholder={t('storyForm.tagPlaceholder')}
                 />
               </View>
             </StepTransition>
@@ -582,24 +897,8 @@ export default function StoryFormScreen() {
           {step === 2 && (
             <StepTransition step={step} direction={direction}>
               <View style={styles.section}>
-                <Text style={styles.sectionTitle}>Hikaye perspektifi nasıl olsun?</Text>
-                <View style={styles.pillsWrap}>
-                  {PERSPECTIVE_OPTIONS.map(opt => (
-                    <AnimatedPillButton
-                      key={opt.value}
-                      label={opt.label}
-                      selected={perspective === opt.value}
-                      onPress={() =>
-                        setPerspective(opt.value as StoryFormData['perspective'])
-                      }
-                    />
-                  ))}
-                </View>
-              </View>
-
-              <View style={styles.section}>
                 <Text style={styles.sectionTitle}>
-                  Çocuğun adı hikayede olsun mu?
+                  {t('storyForm.childNameQuestion')}
                 </Text>
                 <View style={styles.pillsWrap}>
                   {INCLUDE_NAME_OPTIONS.map(opt => (
@@ -618,31 +917,139 @@ export default function StoryFormScreen() {
               </View>
 
               <View style={styles.section}>
-                <Text style={styles.sectionTitle}>Hikaye ne kadar uzun olsun?</Text>
-                <View style={styles.pillsWrap}>
-                  {LENGTH_OPTIONS.map(opt => (
-                    <AnimatedPillButton
-                      key={opt.value}
-                      label={opt.label}
-                      selected={length === opt.value}
-                      onPress={() => setLength(opt.value as StoryFormData['length'])}
-                    />
-                  ))}
+                <SectionTitleInfo
+                  title={t('storyForm.lengthQuestion')}
+                  items={[
+                    { label: t('storyForm.len_short'), value: t('storyForm.lengthInfoShortValue') },
+                    { label: t('storyForm.len_medium'), value: t('storyForm.lengthInfoMediumValue') },
+                    { label: t('storyForm.len_long'), value: t('storyForm.lengthInfoLongValue') },
+                  ]}
+                  infoAccessibilityLabel={t('storyForm.lengthHint')}
+                />
+                <View style={styles.lengthSliderWrap}>
+                  <StoryLengthSlider
+                    value={length as 'short' | 'medium' | 'long'}
+                    onChange={(v) => setLength(v as StoryFormData['length'])}
+                    labels={{
+                      short: t('storyForm.len_short'),
+                      medium: t('storyForm.len_medium'),
+                      long: t('storyForm.len_long'),
+                    }}
+                  />
                 </View>
               </View>
+
+              <View style={styles.section}>
+                <SectionTitleInfo
+                  title={t('storyForm.narrationToggle')}
+                  text={t('storyForm.narrationToggleHint')}
+                  infoAccessibilityLabel={t('storyForm.narrationToggleHint')}
+                />
+                <View style={styles.narrationVoiceStack}>
+                  <View style={[styles.narrationToggleWrap, { width: narrationToggleWidth }]}>
+                    <LibrarySourceToggle
+                      layout="inline"
+                      stretch
+                      value={includeNarration ? 'ready' : 'created'}
+                      onChange={(v) => setIncludeNarration(v === 'ready')}
+                      onLabel={t('storyForm.narrationPillYes')}
+                      offLabel={t('storyForm.narrationPillNo')}
+                    />
+                  </View>
+                  {features.grokNarrationVoiceSelectionEnabled ? (
+                    <View
+                      style={[
+                        styles.pillsWrap,
+                        styles.voiceClonePillRow,
+                        !includeNarration && styles.voiceClonePillRowDisabled,
+                      ]}
+                      pointerEvents={includeNarration ? 'auto' : 'none'}
+                    >
+                      <AnimatedPillButton
+                        label={t('storyForm.voiceCloneChip')}
+                        selected={includeNarration && narrationVoiceSource === 'clone'}
+                        onPress={() => {
+                          if (!includeNarration) return;
+                          if (narrationVoiceSource === 'clone') {
+                            setNarrationVoiceSource('default');
+                            return;
+                          }
+                          setShowVoiceClonePicker(true);
+                        }}
+                      />
+                    </View>
+                  ) : null}
+                </View>
+              </View>
+
+              {features.premiumStoryQualityEnabled ? (
+                <View style={styles.section}>
+                  <SectionTitleInfo
+                    title={t('storyForm.qualitySectionTitle')}
+                    dialogMaxWidthRatio={0.66}
+                    text={`${t('storyForm.qualityHigh')} ile ${String(t('storyForm.qualityInfoPremium')).replace(
+                      /^./,
+                      (ch) => ch.toLocaleLowerCase('tr-TR'),
+                    )}`}
+                    infoAccessibilityLabel={t('storyForm.qualitySectionTitle')}
+                  />
+                  <View style={styles.qualityToggleWrap}>
+                    <LibrarySourceToggle
+                      layout="inline"
+                      stretch
+                      trackTone="veni"
+                      value={quality === 'high' ? 'ready' : 'created'}
+                      onChange={(v) => setQuality(v === 'ready' ? 'high' : 'low')}
+                      onLabel={t('storyForm.qualityHigh')}
+                      offLabel={t('storyForm.qualityLow')}
+                    />
+                  </View>
+                </View>
+              ) : null}
             </StepTransition>
           )}
 
-          {/* Bottom breathing room for FAB */}
-          <View style={{ height: 120 }} />
+          {/* Bottom breathing room: last step — Veni maliyeti FAB üstü */}
+          <View style={{ height: step === 2 ? 140 : 120 }} />
         </ScrollView>
       </KeyboardAvoidingView>
+
+      {/* Seslendirme — üstte; Veni maliyeti FAB’lar arası ortada (step 3) */}
+      {step === 2 && (
+        <View style={styles.fabCenterCost} pointerEvents="none">
+          <StoryVeniCost amount={tokenCostThisStory} />
+        </View>
+      )}
 
       {/* Back FAB — visible on steps 2 and 3 */}
       {step > 0 && <AnimatedBackFAB onPress={handleBack} />}
 
       {/* Forward FAB */}
       <AnimatedFAB onPress={handleNext} />
+
+      <StoryGenerationConfirmModal
+        visible={showVeniConfirm}
+        veniAmount={tokenCostThisStory}
+        onCancel={() => setShowVeniConfirm(false)}
+        onContinue={handleConfirmGenerate}
+      />
+      <VoiceClonePromptModal
+        visible={showVoiceClonePrompt}
+        onCancel={() => setShowVoiceClonePrompt(false)}
+        onGoToVoiceClone={() => {
+          setShowVoiceClonePrompt(false);
+          rootNav.navigate('VoiceClone');
+        }}
+      />
+      <VoiceClonePickerModal
+        visible={showVoiceClonePicker}
+        onDismiss={() => setShowVoiceClonePicker(false)}
+        onPickConfirmed={() => setNarrationVoiceSource('clone')}
+        onGoToVoiceClone={() => {
+          setShowVoiceClonePicker(false);
+          rootNav.navigate('VoiceClone');
+        }}
+      />
     </SafeAreaView>
   );
 }
@@ -675,21 +1082,15 @@ const styles = StyleSheet.create({
     zIndex: 10,
   },
 
-  // ── Progress
+  // ── Progress bar (Figma 785:430)
   progressRow: {
-    flexDirection: 'row',
-    gap: 16,
-    paddingHorizontal: 32,
+    paddingHorizontal: 24,
     paddingTop: 100,
     paddingBottom: 20,
   },
-  progressSeg: {
-    flex: 1,
-    height: 3,
-    borderRadius: 999,
+  progressBar: {
+    width: '100%',
   },
-  progressOn: { backgroundColor: '#03594D' },
-  progressOff: { backgroundColor: '#D1D99B' },
 
   // ── Scroll content
   scrollContent: {
@@ -713,14 +1114,6 @@ const styles = StyleSheet.create({
     letterSpacing: -0.5,
     lineHeight: 30,
   },
-  pageNum: {
-    alignSelf: 'flex-end',
-    marginTop: 8,
-    fontFamily: 'MontserratAlternates_300Light',
-    fontSize: 18,
-    color: 'rgba(3,89,77,0.8)',
-  },
-
   // ── Section
   section: {
     marginBottom: 28,
@@ -736,6 +1129,100 @@ const styles = StyleSheet.create({
   sectionSub: {
     fontSize: 17,
     opacity: 0.9,
+  },
+  /** Tek kelime concept — dış ölçü AnimatedPillButton ile aynı (pillOuter / pillShadow / pillFront) */
+  conceptTagInputShell: {
+    paddingLeft: 2,
+    paddingBottom: 4,
+  },
+  conceptTagInputShadow: {
+    position: 'absolute',
+    top: 4,
+    left: 0,
+    right: 2,
+    bottom: 0,
+    backgroundColor: '#03594D',
+    borderRadius: 999,
+  },
+  conceptTagFront: {
+    backgroundColor: '#F9FAFB',
+    borderWidth: 1,
+    borderColor: '#03594D',
+    borderRadius: 999,
+    paddingHorizontal: 16,
+    paddingVertical: 12,
+    overflow: 'hidden',
+  },
+  conceptTagInputOuterBase: {
+    marginTop: 16,
+    alignSelf: 'center',
+  },
+  /** Boş / yazarken: sabit genişlik (placeholder görünürken) */
+  conceptTagInputOuterEditing: {
+    width: 150,
+  },
+  /** Chip gösterilirken: gölge + ön yüz, chip + padding kadar genişlik/yükseklik */
+  conceptTagInputOuterWithTag: {
+    alignItems: 'flex-start',
+    maxWidth: SCREEN_WIDTH - 48,
+  },
+  conceptTagFrontHugContent: {
+    alignSelf: 'flex-start',
+  },
+  /** Kelime onaylandıktan sonra dış halka padding’i daralır */
+  conceptTagFrontTagged: {
+    paddingHorizontal: 10,
+    paddingVertical: 6,
+  },
+  conceptTagChipsRowHug: {
+    flexWrap: 'nowrap',
+    flexShrink: 0,
+  },
+  conceptTagInlineInput: {
+    flex: 1,
+    minWidth: 72,
+    fontSize: 13,
+  },
+  conceptSuggestBox: {
+    marginTop: 8,
+    marginHorizontal: 0,
+    maxHeight: 220,
+    borderRadius: 14,
+    borderWidth: 1.5,
+    borderColor: '#03594D',
+    backgroundColor: '#F9FAFB',
+    overflow: 'hidden',
+    ...Platform.select({
+      ios: {
+        shadowColor: '#03594D',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.12,
+        shadowRadius: 4,
+      },
+      android: { elevation: 2 },
+      default: {},
+    }),
+  },
+  conceptSuggestRow: {
+    paddingVertical: 10,
+    paddingHorizontal: 14,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: 'rgba(3,89,77,0.2)',
+  },
+  conceptSuggestText: {
+    fontFamily: 'MontserratAlternates_500Medium',
+    fontSize: 14,
+    lineHeight: 20,
+    color: '#03594D',
+  },
+  customConceptError: {
+    marginTop: 8,
+    paddingHorizontal: 12,
+    fontFamily: 'MontserratAlternates_500Medium',
+    fontSize: 13,
+    lineHeight: 18,
+    color: '#C2410C',
+    textAlign: 'center',
   },
 
   // ── Neo-brutalist pill button
@@ -761,10 +1248,13 @@ const styles = StyleSheet.create({
     borderRadius: 999,
     borderWidth: 1,
     borderColor: '#03594D',
+    overflow: 'hidden',
   },
   pillText: {
     fontFamily: 'MontserratAlternates_400Regular',
-    fontSize: 13,
+    fontSize: 14,
+    textAlign: 'center',
+    flexShrink: 1,
   },
   pillsWrap: {
     flexDirection: 'row',
@@ -773,7 +1263,44 @@ const styles = StyleSheet.create({
     rowGap: 14,
     columnGap: 16,
   },
+  /** Story length slider — aynı yatay şerit (başlık genişliğiyle birebir) */
+  lengthSliderWrap: {
+    width: '100%',
+    marginTop: 4,
+  },
+  narrationVoiceStack: {
+    flexDirection: 'column',
+    alignItems: 'flex-start',
+    gap: 12,
+    width: '100%',
+    marginTop: 8,
+  },
+  voiceClonePillRow: {
+    width: '100%',
+    justifyContent: 'flex-start',
+  },
+  voiceClonePillRowDisabled: {
+    opacity: 0.42,
+  },
+  narrationToggleWrap: {
+    flexShrink: 0,
+  },
+  qualityToggleWrap: {
+    marginTop: 8,
+    width: '66%',
+  },
 
+  /** Veni sayı + ikon — ileri/geri FAB dairelerinin ortasında, aynı dikey bant */
+  fabCenterCost: {
+    position: 'absolute',
+    bottom: STORY_FORM_FAB_BOTTOM,
+    left: STORY_FORM_FAB_INNER_GAP,
+    right: STORY_FORM_FAB_INNER_GAP,
+    height: STORY_FORM_FAB_SIZE,
+    justifyContent: 'center',
+    alignItems: 'center',
+    zIndex: 21,
+  },
   // ── Neo-brutalist text input
   // Container: paddingLeft:8, paddingBottom:5 → front at (8,0), shadow at (0,5).
   // Shadow offset matches SVG: −8px left, +5px down (bottom-left, same direction as pills).
@@ -785,6 +1312,20 @@ const styles = StyleSheet.create({
     position: 'absolute',
     top: 5,
     left: 0,
+    right: 8,
+    bottom: 0,
+    backgroundColor: '#03594D',
+    borderRadius: 29,
+  },
+  /** Tag satırları (sevdiği hayvanlar vb.): soldaki yeşil gölge şeridini daraltır */
+  neoTagInputOuter: {
+    paddingLeft: 6,
+    paddingBottom: 5,
+  },
+  neoTagInputShadow: {
+    position: 'absolute',
+    top: 5,
+    left: 3,
     right: 8,
     bottom: 0,
     backgroundColor: '#03594D',

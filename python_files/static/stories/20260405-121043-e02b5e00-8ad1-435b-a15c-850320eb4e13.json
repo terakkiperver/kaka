@@ -1,0 +1,314 @@
+{
+  "story_id": "e02b5e00-8ad1-435b-a15c-850320eb4e13",
+  "profile_id": "mock-venus-001",
+  "story_text": "Once upon a time, in a cozy little cabin, a magical blanket named Snuggle lived on a soft, big bed. Snuggle was no ordinary blanket; it was woven with threads of kindness and sprinkled with tiny, twinkling stars.\n\nOne chilly winter day, a little girl named Lucy came to visit the cabin with her grandma. Lucy loved to play outside, but today it was too cold, and the wind howled like a wolf. Inside, the cabin was warm and filled with the smell of fresh cookies. Lucy felt a little sad because she missed the sunshine.\n\nAs Lucy sat on the bed with her teddy bear, Snuggle began to glow softly. Lucy looked at Snuggle and gasped. \"Wow! Look, Grandma! The blanket is glowing!\"\n\nGrandma smiled. \"That's Snuggle, the magical blanket. It makes people feel warm and happy,\" she said.\n\nLucy laid down on the bed, wrapping herself in Snuggle. Suddenly, the room turned into a beautiful forest. The walls sparkled with colorful flowers and friendly creatures peeked out to say hello.\n\nA tiny, colorful bird flew down and chirped, \"Hello, Lucy! Welcome to the land of kindness.\"\n\nLucy smiled wide. \"Hello, little bird! This is amazing!\"\n\nThe bird fluttered beside her and said, \"In this land, kindness is magic. Would you like to see how it works?\"\n\n\"Oh, yes, please!\" Lucy clapped her hands in delight.\n\nThe bird led Lucy to a gentle, smiling deer who couldn’t reach the sweet berries high on a tree. \"Can we help, Lucy?\" the bird asked.\n\nLucy nodded eagerly. \"We can share the berries! I’ll pick them down.\"\n\nWith Snuggle’s help, Lucy reached up and picked the berries, giving them to the deer. His eyes sparkled with gratitude, and he bowed gracefully.\n\n\"Thank you, Lucy,\" the deer said warmly. \"You have a kind heart.\"\n\nJust then, Lucy’s vision faded from the magical forest back to the cozy cabin. Snuggle twinkled kindly around her.\n\n\"Wow, Grandma!\" Lucy exclaimed, \"The magical blanket showed me how beautiful kindness can be!\"\n\nGrandma hugged Lucy close. \"Yes, my dear,\" she whispered, \"kindness brings joy, just like you did for the deer.\"\n\nLucy snuggled into her grandma’s arms, feeling happy and warm inside. And from that day on, Lucy knew that kindness was truly the most magical thing of all.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": true,
+  "created_at": "2026-04-05T12:10:43.028981+00:00",
+  "generation_origin": "sifirdan",
+  "title": "The Magical Blanket's Kindness",
+  "preference_snapshot": {
+    "main_purpose": "Emotional Growth",
+    "concept_value": "Kindness",
+    "foreign_words": "none",
+    "favorites": [],
+    "perspective": "third_person",
+    "length": "short",
+    "story_setting": "home"
+  },
+  "diagnostic_id": "22a4b0b7",
+  "static_file_stem": "20260405-121043-e02b5e00-8ad1-435b-a15c-850320eb4e13",
+  "story_text_url": "http://10.22.255.51:8083/story-text/20260405-121043-e02b5e00-8ad1-435b-a15c-850320eb4e13.txt",
+  "story_text_filename": "20260405-121043-e02b5e00-8ad1-435b-a15c-850320eb4e13.txt",
+  "prompt_filename": "20260405-121043-e02b5e00-8ad1-435b-a15c-850320eb4e13.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260405-121043-e02b5e00-8ad1-435b-a15c-850320eb4e13.jpg",
+  "audio_filename": "20260405-121043-e02b5e00-8ad1-435b-a15c-850320eb4e13.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a950820/I5ciyYsma35HpfXICTOCK.jpg",
+  "audio_timeline": [
+    {
+      "text": "Once upon a time, in a cozy little cabin, a magical blanket named Snuggle lived on a soft, big bed.",
+      "startMs": 0,
+      "endMs": 8980,
+      "index": 0
+    },
+    {
+      "text": "Snuggle was no ordinary blanket; it was woven with threads of kindness and sprinkled with tiny, twinkling stars.",
+      "startMs": 8980,
+      "endMs": 17027,
+      "index": 1
+    },
+    {
+      "text": "One chilly winter day, a little girl named Lucy came to visit the cabin with her grandma.",
+      "startMs": 17027,
+      "endMs": 24575,
+      "index": 2
+    },
+    {
+      "text": "Lucy loved to play outside, but today it was too cold, and the wind howled like a wolf.",
+      "startMs": 24575,
+      "endMs": 32622,
+      "index": 3
+    },
+    {
+      "text": "Inside, the cabin was warm and filled with the smell of fresh cookies.",
+      "startMs": 32622,
+      "endMs": 38435,
+      "index": 4
+    },
+    {
+      "text": "Lucy felt a little sad because she missed the sunshine.",
+      "startMs": 38435,
+      "endMs": 42881,
+      "index": 5
+    },
+    {
+      "text": "As Lucy sat on the bed with her teddy bear, Snuggle began to glow softly.",
+      "startMs": 42881,
+      "endMs": 49561,
+      "index": 6
+    },
+    {
+      "text": "Lucy looked at Snuggle and gasped.",
+      "startMs": 49561,
+      "endMs": 52272,
+      "index": 7
+    },
+    {
+      "text": "\"Wow!",
+      "startMs": 52272,
+      "endMs": 52944,
+      "index": 8
+    },
+    {
+      "text": "Look, Grandma!",
+      "startMs": 52944,
+      "endMs": 53985,
+      "index": 9
+    },
+    {
+      "text": "The blanket is glowing!\"",
+      "startMs": 53985,
+      "endMs": 55958,
+      "index": 10
+    },
+    {
+      "text": "Grandma smiled.",
+      "startMs": 55958,
+      "endMs": 56934,
+      "index": 11
+    },
+    {
+      "text": "\"That's Snuggle, the magical blanket.",
+      "startMs": 56934,
+      "endMs": 59406,
+      "index": 12
+    },
+    {
+      "text": "It makes people feel warm and happy,\"",
+      "startMs": 59406,
+      "endMs": 62637,
+      "index": 13
+    },
+    {
+      "text": "she said.",
+      "startMs": 62637,
+      "endMs": 63613,
+      "index": 14
+    },
+    {
+      "text": "Lucy laid down on the bed, wrapping herself in Snuggle.",
+      "startMs": 63613,
+      "endMs": 68124,
+      "index": 15
+    },
+    {
+      "text": "Suddenly, the room turned into a beautiful forest.",
+      "startMs": 68124,
+      "endMs": 71768,
+      "index": 16
+    },
+    {
+      "text": "The walls sparkled with colorful flowers and friendly creatures peeked out to say hello.",
+      "startMs": 71768,
+      "endMs": 77949,
+      "index": 17
+    },
+    {
+      "text": "A tiny, colorful bird flew down and chirped, \"Hello, Lucy!",
+      "startMs": 77949,
+      "endMs": 82721,
+      "index": 18
+    },
+    {
+      "text": "Welcome to the land of kindness.\"",
+      "startMs": 82721,
+      "endMs": 85562,
+      "index": 19
+    },
+    {
+      "text": "Lucy smiled wide.",
+      "startMs": 85562,
+      "endMs": 86971,
+      "index": 20
+    },
+    {
+      "text": "\"Hello, little bird!",
+      "startMs": 86971,
+      "endMs": 88576,
+      "index": 21
+    },
+    {
+      "text": "This is amazing!\"",
+      "startMs": 88576,
+      "endMs": 90116,
+      "index": 22
+    },
+    {
+      "text": "The bird fluttered beside her and said, \"In this land, kindness is magic.",
+      "startMs": 90116,
+      "endMs": 96124,
+      "index": 23
+    },
+    {
+      "text": "Would you like to see how it works?\"",
+      "startMs": 96124,
+      "endMs": 99833,
+      "index": 24
+    },
+    {
+      "text": "\"Oh, yes, please!\"",
+      "startMs": 99833,
+      "endMs": 101503,
+      "index": 25
+    },
+    {
+      "text": "Lucy clapped her hands in delight.",
+      "startMs": 101503,
+      "endMs": 104214,
+      "index": 26
+    },
+    {
+      "text": "The bird led Lucy to a gentle, smiling deer who couldn’t reach the sweet berries high on a tree.",
+      "startMs": 104214,
+      "endMs": 112630,
+      "index": 27
+    },
+    {
+      "text": "\"Can we help, Lucy?\"",
+      "startMs": 112630,
+      "endMs": 114668,
+      "index": 28
+    },
+    {
+      "text": "the bird asked.",
+      "startMs": 114668,
+      "endMs": 116077,
+      "index": 29
+    },
+    {
+      "text": "Lucy nodded eagerly.",
+      "startMs": 116077,
+      "endMs": 117486,
+      "index": 30
+    },
+    {
+      "text": "\"We can share the berries!",
+      "startMs": 117486,
+      "endMs": 119893,
+      "index": 31
+    },
+    {
+      "text": "I’ll pick them down.\"",
+      "startMs": 119893,
+      "endMs": 121866,
+      "index": 32
+    },
+    {
+      "text": "With Snuggle’s help, Lucy reached up and picked the berries, giving them to the deer.",
+      "startMs": 121866,
+      "endMs": 128611,
+      "index": 33
+    },
+    {
+      "text": "His eyes sparkled with gratitude, and he bowed gracefully.",
+      "startMs": 128611,
+      "endMs": 132688,
+      "index": 34
+    },
+    {
+      "text": "\"Thank you, Lucy,\"",
+      "startMs": 132688,
+      "endMs": 134249,
+      "index": 35
+    },
+    {
+      "text": "the deer said warmly.",
+      "startMs": 134249,
+      "endMs": 136092,
+      "index": 36
+    },
+    {
+      "text": "\"You have a kind heart.\"",
+      "startMs": 136092,
+      "endMs": 138499,
+      "index": 37
+    },
+    {
+      "text": "Just then, Lucy’s vision faded from the magical forest back to the cozy cabin.",
+      "startMs": 138499,
+      "endMs": 144746,
+      "index": 38
+    },
+    {
+      "text": "Snuggle twinkled kindly around her.",
+      "startMs": 144746,
+      "endMs": 147023,
+      "index": 39
+    },
+    {
+      "text": "\"Wow, Grandma!\"",
+      "startMs": 147023,
+      "endMs": 148194,
+      "index": 40
+    },
+    {
+      "text": "Lucy exclaimed, \"The magical blanket showed me how beautiful kindness can be!\"",
+      "startMs": 148194,
+      "endMs": 153703,
+      "index": 41
+    },
+    {
+      "text": "Grandma hugged Lucy close.",
+      "startMs": 153703,
+      "endMs": 155546,
+      "index": 42
+    },
+    {
+      "text": "\"Yes, my dear,\"",
+      "startMs": 155546,
+      "endMs": 157107,
+      "index": 43
+    },
+    {
+      "text": "she whispered, \"kindness brings joy, just like you did for the deer.\"",
+      "startMs": 157107,
+      "endMs": 162681,
+      "index": 44
+    },
+    {
+      "text": "Lucy snuggled into her grandma’s arms, feeling happy and warm inside.",
+      "startMs": 162681,
+      "endMs": 167626,
+      "index": 45
+    },
+    {
+      "text": "And from that day on, Lucy knew that kindness was truly the most magical thing of all.",
+      "startMs": 167626,
+      "endMs": 175200,
+      "index": 46
+    }
+  ],
+  "audio_duration_ms": 175200
+}

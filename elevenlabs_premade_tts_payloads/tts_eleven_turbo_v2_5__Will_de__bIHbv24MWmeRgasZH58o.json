@@ -1,0 +1,12 @@
+{
+  "text": "Es war einmal ein kleines Kaninchen, das in den Wald hopste. Die Blätter raschelten und die Vögel sangen leise. \"Wie wunderbar es hier ist!\" flüsterte das Kaninchen. Dann sah es ein leuchtendes Licht…",
+  "language_code": "de",
+  "model_id": "eleven_turbo_v2_5",
+  "voice_settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.75,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 0.92
+  }
+}

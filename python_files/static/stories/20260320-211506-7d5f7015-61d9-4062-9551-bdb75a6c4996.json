@@ -1,0 +1,232 @@
+{
+  "story_id": "7d5f7015-61d9-4062-9551-bdb75a6c4996",
+  "profile_id": "mock-venus-001",
+  "story_text": "Benim adım Elif ve bugün yatmak için hazırlanırken, kocaman penceremden dışarı bakıyordum. Ay, gökyüzünde parlak bir lamba gibi parlıyordu. Annem odama geldi ve \"Elif, hadi birlikte Ay'a bir maceraya çıkalım,\" dedi.\n\nTatlı bir rüzgar odaya doldu ve gözlerimizi kapatıp hayal ettik. Bir de baktık ki, yıldızlardan bir yol yapmışız Ay'a doğru. Elimi annemin eline sıkıca tuttum ve ikimiz birlikte, yıldızların yolunda yürümeye başladık.\n\nAy’a vardığımızda, yumuşacık bir ışık her yeri aydınlatıyordu. Ayda yaşayan sevimli tavşancıkla tanıştık. Tavşancık biraz üzgündü. \"Neden üzgünsün?\" diye sordum.\n\nTavşancık, \"Geceleri yalnız hissediyorum,\" dedi.\n\nAnnemle göz göze geldik ve birlikte tavşancığı neşelendirmeye karar verdik. Elimizdeki yıldız tozlarından küçük bir kalp çizdik. \"Bu kalp hep seninle olacak, seni yalnız hissettiğinde hatırlayacaksın,\" dedik.\n\nTavşancık gülümsedi ve \"Teşekkür ederim, bu benim için çok değerli,\" dedi. Bunun üzerine, tavşancık bize güzel bir çay ikram etti. Sıcak çayın kokusu içimizi ısıttı.\n\nVakit geçerken, bir bakmışız ki Ay’ın kenarına oturmuşuz, dünya uzaktan mavi ve güzel görünüyordu. Annem sakince, \"Artık geri dönme vakti geldi,\" dedi.\n\nTavşancıkla vedalaştık, ve ona her zaman arkadaş olduğunu söyleyerek yıldız yolundan yavaşça geri döndük. Elimi annemin eline sıkıca tuttum ve kendimi güvende hissettim.\n\nOdamıza dönerken, yatağıma girdim. Annem yorganımı nazikçe üzerime örttü ve \"Elif, her zaman kalbinde sevgi olduğunda, asla yalnız kalmazsın,\" dedi.\n\nGözlerim kapanırken, tavşancık ve yıldızların ışığı aklımda parlıyordu. Uykuya dalarken kalbim yumuşak ve rahattı. Annemin sesiyle uyandım, \"Tatlı rüyalar Elif,\" diyordu.\n\nVe ben de gülümsedim, çünkü biliyordum ki sevgi ve iyilik her zaman yanımdaydı.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-03-20T21:15:06.900080+00:00",
+  "generation_origin": "sifirdan",
+  "diagnostic_id": "95012bed",
+  "static_file_stem": "20260320-211506-7d5f7015-61d9-4062-9551-bdb75a6c4996",
+  "story_text_url": "http://10.12.247.252:8083/story-text/20260320-211506-7d5f7015-61d9-4062-9551-bdb75a6c4996.txt",
+  "story_text_filename": "20260320-211506-7d5f7015-61d9-4062-9551-bdb75a6c4996.txt",
+  "prompt_filename": "20260320-211506-7d5f7015-61d9-4062-9551-bdb75a6c4996.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260320-211506-7d5f7015-61d9-4062-9551-bdb75a6c4996.jpg",
+  "audio_filename": "20260320-211506-7d5f7015-61d9-4062-9551-bdb75a6c4996.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a92f8e3/kxcJn3Wz7Jp0mYfMzcGhv.jpg",
+  "audio_timeline": [
+    {
+      "text": "Benim adım Elif ve bugün yatmak için hazırlanırken, kocaman penceremden dışarı bakıyordum.",
+      "startMs": 0,
+      "endMs": 7535,
+      "index": 0
+    },
+    {
+      "text": "Ay, gökyüzünde parlak bir lamba gibi parlıyordu.",
+      "startMs": 7535,
+      "endMs": 12031,
+      "index": 1
+    },
+    {
+      "text": "Annem odama geldi ve \"Elif, hadi birlikte Ay'a bir maceraya çıkalım,\"",
+      "startMs": 12031,
+      "endMs": 19080,
+      "index": 2
+    },
+    {
+      "text": "dedi.",
+      "startMs": 19080,
+      "endMs": 19839,
+      "index": 3
+    },
+    {
+      "text": "Tatlı bir rüzgar odaya doldu ve gözlerimizi kapatıp hayal ettik.",
+      "startMs": 19839,
+      "endMs": 26067,
+      "index": 4
+    },
+    {
+      "text": "Bir de baktık ki, yıldızlardan bir yol yapmışız Ay'a doğru.",
+      "startMs": 26067,
+      "endMs": 32386,
+      "index": 5
+    },
+    {
+      "text": "Elimi annemin eline sıkıca tuttum ve ikimiz birlikte, yıldızların yolunda yürümeye başladık.",
+      "startMs": 32386,
+      "endMs": 39921,
+      "index": 6
+    },
+    {
+      "text": "Ay’a vardığımızda, yumuşacık bir ışık her yeri aydınlatıyordu.",
+      "startMs": 39921,
+      "endMs": 45025,
+      "index": 7
+    },
+    {
+      "text": "Ayda yaşayan sevimli tavşancıkla tanıştık.",
+      "startMs": 45025,
+      "endMs": 48215,
+      "index": 8
+    },
+    {
+      "text": "Tavşancık biraz üzgündü.",
+      "startMs": 48215,
+      "endMs": 50189,
+      "index": 9
+    },
+    {
+      "text": "\"Neden üzgünsün?\"",
+      "startMs": 50189,
+      "endMs": 51738,
+      "index": 10
+    },
+    {
+      "text": "diye sordum.",
+      "startMs": 51738,
+      "endMs": 53105,
+      "index": 11
+    },
+    {
+      "text": "Tavşancık, \"Geceleri yalnız hissediyorum,\"",
+      "startMs": 53105,
+      "endMs": 55900,
+      "index": 12
+    },
+    {
+      "text": "dedi.",
+      "startMs": 55900,
+      "endMs": 56659,
+      "index": 13
+    },
+    {
+      "text": "Annemle göz göze geldik ve birlikte tavşancığı neşelendirmeye karar verdik.",
+      "startMs": 56659,
+      "endMs": 62887,
+      "index": 14
+    },
+    {
+      "text": "Elimizdeki yıldız tozlarından küçük bir kalp çizdik.",
+      "startMs": 62887,
+      "endMs": 67292,
+      "index": 15
+    },
+    {
+      "text": "\"Bu kalp hep seninle olacak, seni yalnız hissettiğinde hatırlayacaksın,\"",
+      "startMs": 67292,
+      "endMs": 73125,
+      "index": 16
+    },
+    {
+      "text": "dedik.",
+      "startMs": 73125,
+      "endMs": 73884,
+      "index": 17
+    },
+    {
+      "text": "Tavşancık gülümsedi ve \"Teşekkür ederim, bu benim için çok değerli,\"",
+      "startMs": 73884,
+      "endMs": 80325,
+      "index": 18
+    },
+    {
+      "text": "dedi.",
+      "startMs": 80325,
+      "endMs": 81084,
+      "index": 19
+    },
+    {
+      "text": "Bunun üzerine, tavşancık bize güzel bir çay ikram etti.",
+      "startMs": 81084,
+      "endMs": 86796,
+      "index": 20
+    },
+    {
+      "text": "Sıcak çayın kokusu içimizi ısıttı.",
+      "startMs": 86796,
+      "endMs": 89986,
+      "index": 21
+    },
+    {
+      "text": "Vakit geçerken, bir bakmışız ki Ay’ın kenarına oturmuşuz, dünya uzaktan mavi ve güzel görünüyordu.",
+      "startMs": 89986,
+      "endMs": 98827,
+      "index": 22
+    },
+    {
+      "text": "Annem sakince, \"Artık geri dönme vakti geldi,\"",
+      "startMs": 98827,
+      "endMs": 103445,
+      "index": 23
+    },
+    {
+      "text": "dedi.",
+      "startMs": 103445,
+      "endMs": 104204,
+      "index": 24
+    },
+    {
+      "text": "Tavşancıkla vedalaştık, ve ona her zaman arkadaş olduğunu söyleyerek yıldız yolundan yavaşça geri döndük.",
+      "startMs": 104204,
+      "endMs": 112954,
+      "index": 25
+    },
+    {
+      "text": "Elimi annemin eline sıkıca tuttum ve kendimi güvende hissettim.",
+      "startMs": 112954,
+      "endMs": 118575,
+      "index": 26
+    },
+    {
+      "text": "Odamıza dönerken, yatağıma girdim.",
+      "startMs": 118575,
+      "endMs": 121248,
+      "index": 27
+    },
+    {
+      "text": "Annem yorganımı nazikçe üzerime örttü ve \"Elif, her zaman kalbinde sevgi olduğunda, asla yalnız kalmazsın,\"",
+      "startMs": 121248,
+      "endMs": 130818,
+      "index": 28
+    },
+    {
+      "text": "dedi.",
+      "startMs": 130818,
+      "endMs": 131577,
+      "index": 29
+    },
+    {
+      "text": "Gözlerim kapanırken, tavşancık ve yıldızların ışığı aklımda parlıyordu.",
+      "startMs": 131577,
+      "endMs": 136681,
+      "index": 30
+    },
+    {
+      "text": "Uykuya dalarken kalbim yumuşak ve rahattı.",
+      "startMs": 136681,
+      "endMs": 140478,
+      "index": 31
+    },
+    {
+      "text": "Annemin sesiyle uyandım, \"Tatlı rüyalar Elif,\"",
+      "startMs": 140478,
+      "endMs": 144488,
+      "index": 32
+    },
+    {
+      "text": "diyordu.",
+      "startMs": 144488,
+      "endMs": 145247,
+      "index": 33
+    },
+    {
+      "text": "Ve ben de gülümsedim, çünkü biliyordum ki sevgi ve iyilik her zaman yanımdaydı.",
+      "startMs": 145247,
+      "endMs": 153408,
+      "index": 34
+    }
+  ],
+  "audio_duration_ms": 153408
+}

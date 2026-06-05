@@ -1,0 +1,41 @@
+# Env (never commit API keys — rotate if leaked)
+.env
+secrets/
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+python_files/.venv/
+.modal_local_deps/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Native (managed by CNG / prebuild)
+ios/
+android/
+
+# Native
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# OS / IDE
+.DS_Store
+*.log
+
+# Local ElevenLabs batch TTS output (run_all_tts_parallel.sh)
+elevenlabs_premade_tts_payloads/out/
+elevenlabs_premade_tts_payloads/out_en/
+elevenlabs_premade_tts_payloads/out_de/
+
+elevenlabs_premade_tts_payloads/out_es/
+
+# Local xAI Grok TTS bitrate sweep (scripts/grok-tts-bitrate-sweep.mjs)
+grok_bitrate_tests/

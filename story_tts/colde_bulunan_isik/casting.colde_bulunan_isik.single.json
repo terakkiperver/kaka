@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "language_code": "tr",
+    "model_id": "eleven_multilingual_v2",
+    "read_aloud_style": "calm",
+    "gap_ms": 350,
+    "concurrency": 4,
+    "mode": "single_narrator",
+    "output": "story_tts/colde_bulunan_isik/colde_bulunan_isik_single_narrator.mp3"
+  },
+  "voices": {
+    "Anlatıcı": {
+      "role": "narrator",
+      "gender": "female",
+      "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+      "source_key": "PREMADE_NARRATOR_TR_MAYA",
+      "voice_settings": {
+        "stability": 0.6,
+        "style": 0.23,
+        "speed": 1,
+        "similarity_boost": 0.75,
+        "use_speaker_boost": true
+      }
+    }
+  },
+  "script": [
+    {
+      "idx": 1,
+      "speaker": "Anlatıcı",
+      "text": "Çölde Bulunan Işık\n\nKavurucu bir çöl gecesiydi. Çölfaresi kumların arasında tohum arıyordu.\n\nBir yerlerde, kumun altında, tohumlar vardı. Ve onları bulmak için çölfaresinin kazması gerekiyordu.\n\nHOPP!\n\nVe tekrar . . .\n\nTekrar . . .\n\nBulduğu şey tohuma benzemiyordu.\n\nPeki ama bu neydi?\n\nKimse bu tuhaf şeyin ne olduğunu bilmiyordu. Akrep, \"Bence bu bir fener,\" dedi.\n\nÇölfaresi minik patisiyle fenerin üstündeki düğmeye hafifçe bastı.\n\nKLİK\n\n\"Kutu ışık saçıyor!\" diye çığlık attı akrep şaşkınlıkla.\n\nÇevredeki bütün canlılar fenerin etrafına toplandı. Karanlıkta bir anda altın sarısı bir ışık parlamıştı.\n\nÇöl tilkisi kulaklarını dikti, kertenkele gözlerini kırpıştırdı, baykuş kanatlarını açtı.\n\nBu, çok büyüleyiciydi. Herkes kendini çok özel hissetmeye başlamıştı.\n\nHer gece feneri yakmaya başladılar.\n\nBazen ışık uzun gölgeler yarattı.\n\nBazen kumda dans eden desenler çizdi.\n\nBazen de ışığın etrafında HALKA OLUP DÖNMEK istediler!\n\nVe her gece fenerin ışığı çölü aydınlattı.\n\nTa ki bir gece fener sönene kadar.\n\nHayvanlar feneri dürttüler.\n\nÇölfaresi feneri kuma gömmeyi . . . ve sonra kazıp çıkarmayı denedi.\n\nBelki de fener çok ısınmıştı. Çölfaresi onu serinletmeye çalıştı.\n\nÇölfaresi feneri tekrar kuma gömmeyi . . . ve sonra kazıp çıkarmayı denedi.\n\nAncak hiçbir şey fenerin tekrar yanmasını sağlayamadı.\n\nDerken bir şey oldu.\n\nÇölfaresi başını kaldırdı. Gökyüzünde bir şey parlıyordu . . .\n\nBir yıldız. Sonra bir tane daha. Sonra binlercesi . . .\n\nÇölfaresinin gözleri kocaman açıldı. Kuyruğu havaya kalktı.\n\nBir patisi yukarı uzandı, sonra diğer patisi . . .\n\nÇölfaresinin bütün vücudu, gökyüzündeki yıldızların parıltısıyla canlandı.\n\nArdından bütün hayvanlar gökyüzüne baktılar.\n\nAyın gümüş ışığını . . .\n\nÇöl rüzgârının ıslık çalışını . . .\n\nKumun gece serinliğindeki yumuşaklığını . . .\n\nUzaktan gelen bir çakalın sesini . . .\n\nHayvanlar etraflarındaki her şeye dikkat etmeye başladılar.\n\nKaktüs çiçeklerinin gece açan kokusuna, kayan yıldızlara . . .\n\n. . . muhteşem gökyüzüne . . .\n\nVe o geceden sonra her gece, hayvanlar yuvalarına çekilip başlarını kaldırdıklarında, yıldızların ışığıyla huzura erdiler.\n\nBu, harikaydı."
+    }
+  ]
+}

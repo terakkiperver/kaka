@@ -1,0 +1,113 @@
+[gently] Deniz, doğum günü için gelen yeni oyuncak trenini halının üzerine kurmuştu. Tam çalıştıracakken küçük kardeşi Lina koşarak içeri girdi ve trenin en sevdiği vagonunu kapıp kaçtı.
+
+[warmly] O sırada annesi salona girdi. "Aman ne güzel olmuş Lina, bak vagonu nasıl da taşıyorsun!" dedi gülümseyerek.
+
+[frustrated] Deniz birden içinde bir şeyin sıkıştığını hissetti. Annesi neden hep Lina'ya gülümsüyordu? Öfkeyle ayağa kalkarken trenin rayına bastı ve raylar paramparça oldu.
+
+[surprised] Annesi, "Deniz!" dedi şaşkınlıkla.
+
+[embarrassed] Deniz trenin kırıldığını ve herkesin ona baktığını fark edince utandı. Sonra göğsünde tuhaf, ekşi bir his büyüdü. Karnı düğümlendi, yüzü yandı, gözleri doldu. Hemen koridora doğru koştu.
+
+[sad] Boy aynasının önünden geçerken aniden durdu. Daha önce kendisini hiç böyle görmemişti. Yüzü asık, kaşları çatık, gözleri kıskançlıkla parlıyordu. [crying] "Bu ben değilim," diyerek hıçkırdı. Arka kapıdan çıkarak bahçeye fırladı ve kendini yere attı. Gözyaşları yanaklarından süzülürken yerde debeleniyordu.
+
+[calm] "Bu gürültü de ne?" diye sordu bir ses sakince.
+
+[curious] Deniz başını kaldırıp baktığında, çiçeklerin arasından usul usul yaklaşan Kaplumbağa'yı fark etti.
+
+[hesitant] Kirli elleriyle yüzündeki yaşları sildi. "Benden korkmuyor musun?" diye sordu. "Bu halimden yani?"
+
+[warmly] Kaplumbağa, "Sen Deniz'sin. Seni tanıyorum," dedi.
+
+[sad] "Ama ben şimdi çok kötü bir şey hissediyorum," diye homurdandı Deniz.
+
+[playfully] Kaplumbağa, "Biraz da kirlisin," dedi.
+
+[confused] "Bunu sen mi söylüyorsun?" dedi Deniz onun çamurlu kabuğunu göstererek.
+
+[laughs] İkisi de aynı anda gülmeye başladı.
+
+[gentle] Kaplumbağa, "Peki, sorunun nedir tam olarak?" diye sordu.
+
+[sighs] Deniz burnunu çekti ve anlatmaya başladı. [sad] "Annem Lina'ya gülümsedi. Bana değil. İçimde ekşi bir şey büyüdü ve ben... ben treni kırdım. Aynada kendimi tanıyamadım. Aynada gördüğüm başkasıydı."
+
+[thoughtful] Kaplumbağa, "Aynada gördüğün sensin. İçinde kıskançlık duygusu büyüyen bir Deniz," dedi.
+
+[curious] "Kıskançlık mı?" dedi Deniz. "Bu nedir?"
+
+[thoughtful] "Kıskançlık, sevdiğin birinin ilgisini başkasıyla paylaşmak zorunda kaldığında ortaya çıkan bir duygudur," diye açıkladı Kaplumbağa. "Onu göremeyiz ama hissederiz."
+
+[frustrated] "Onu hiç sevmedim," dedi Deniz. "İçimi ekşitiyor."
+
+[calm] Kaplumbağa anlatmaya devam etti: "Kıskandığında vücudunda bazı değişiklikler olabilir. Karnın düğümlenebilir, yüzün yanabilir, göğsünde sıkışma hissedebilirsin."
+
+[honest] "Lina benim oyuncağımı aldığında ya da annem ona daha çok gülümsediğinde öyle oluyorum," dedi Deniz. "Ama bu durumdan hoşlanmıyorum."
+
+[thoughtful] Kaplumbağa devam etti: "Memnun olmadığımız duyguları engelleyemeyiz. Onlar bizim bir parçamız. Ama tüm duygularımız aynı değildir. Örneğin neşe ve merak, kıskançlıktan farklıdır."
+
+[cheerfully] Deniz başını salladı. "Evet, neşe ve merak bize kendimizi iyi hissettiren duygular." Babası ve Lina ile birlikte müzeyi ziyaret ettikleri günü hatırlayınca gülümsedi.
+
+[warmly] Kaplumbağa devam etti: "Biliyor musun, ben de bazen kötü bir şey hissedince kabuğuma çekilirim. İçeride biraz beklerim, sonra kendimi daha hazır hissedince tekrar dışarı çıkarım."
+
+[curious] "Kabuğun olması güzel olmalı," dedi Deniz. "Kötü hissettiğinde saklanabiliyorsun."
+
+[gentle] "Saklanmak için değil," dedi Kaplumbağa gülümseyerek. "Sakinleşmek için. Sonra her zaman geri çıkarım."
+
+[relieved] Deniz bunu düşününce rahatladı. "Sırt üstü uzanır mısın?" dedi Kaplumbağa.
+
+[calm] Deniz sırt üstü uzandı. Güneş'in sıcaklığını yüzünde hissetti.
+
+[softly] "Şimdi derin bir nefes al," dedi Kaplumbağa.
+
+[slowly] Deniz derin bir nefes aldı ve nefesini yavaşça verdiğinde içindeki ekşi hissin hafiflediğini fark etti.
+
+[gentle] "Kendini daha iyi hissediyor musun?" diye sordu Kaplumbağa.
+
+[calm] Kendini daha iyi hisseden Deniz başını salladı.
+
+[thoughtful] Kaplumbağa, "Bazen birinin senden daha iyi yaptığı bir şey oluyor mu?" diye sordu yavaşça.
+
+[hesitant] Deniz düşündü. "Lina benden daha güzel resim yapıyor. Bunu gördüğümde içim cız ediyor."
+
+[reassuring] "İşte o his de kıskançlık," dedi Kaplumbağa. "Ama biliyor musun, Lina senin kuleleri ne kadar yüksek yaptığına hayran kalıyor."
+
+[surprised] Deniz şaşırdı. "Gerçekten mi?"
+
+[thoughtful] "Bazen başkalarının da bizi kıskandığını fark etmeyiz," dedi Kaplumbağa.
+
+[curious] "Peki bu duyguyu ne yapacağım?" diye sordu Deniz.
+
+[reassuring] "Önce onu tanıyacaksın," dedi Kaplumbağa. "Sonra kendine şunu hatırlatacaksın: Annenin Lina'ya gülümsemesi, seni daha az sevdiği anlamına gelmez. Sevgi, paylaştıkça azalmaz."
+
+[hopeful] "Yani annemde herkese yetecek kadar sevgi var, öyle mi?" diye sordu Deniz.
+
+[warmly] "Kesinlikle öyle," diye onayladı Kaplumbağa. "Tıpkı Güneş'in herkesi aynı anda ısıtması gibi."
+
+[thoughtful] Deniz, "Hissettiğim duyguların tümü, benim ben olmamı sağlıyor, değil mi?" dedi.
+
+[gentle] "Çok doğru," dedi Kaplumbağa. "Bu arada şimdi, annenin buraya doğru geldiğini hissediyorum."
+
+[curious] "Bunu nasıl anladın?" diye sordu Deniz arkasına dönüp bakarken.
+
+[warmly] Kaplumbağa, Deniz'e gülümsedi: "Şunu sakın unutma: Hoşuna gitmeyen duyguları yok edemezsin ama onlarla nasıl başa çıkacağını öğrenebilirsin. Seni mutlu eden güzel duyguları da büyütebilirsin."
+
+[tenderly] Deniz'in annesi şefkatle yanına geldi. "Hâlâ üzgün müsün?" diye sordu.
+
+[honest] Deniz çekinerek gülümsedi: "Lina'ya gülümsediğinde içimde ekşi bir şey hissettim. Treni kırdığım için özür dilerim."
+
+[reassuring] "Tren önemli değil," dedi annesi. "Ben senin üzülmenden korktum." Sonra ekledi: "Lina'ya gülümsedim ama biliyor musun, kalbimde sana da aynı büyüklükte bir yer var. Sevgi bölünmez, çoğalır."
+
+[curious] "Kıskançlık da bir duygu, değil mi?" diye sordu Deniz.
+
+[warmly] "Evet," diye cevap verdi annesi. "Tıpkı neşe, üzüntü ya da merak gibi. Hepsi seni sen yapan şeyler." Sonra çimlere Deniz'in yanına oturdu, başını okşadı ve ona sımsıkı sarıldı.
+
+[cheerfully] "Duygularımızı tanıyıp onlara göre davranabiliriz," dedi Deniz annesine ve gülmeye başladı.
+
+[curious] "Neden gülüyorsun?" diye sordu annesi.
+
+[happy] "Şu an içimde harika bir his var," dedi Deniz.
+
+[whispers] Annesi, "Ben de seni çok seviyorum," diye fısıldadı kulağına.
+
+[warmly] "Kaplumbağa'yı da çok seviyorum," dedi Deniz.
+
+[calm] Kaplumbağa o sırada çoktan çiçeklerin arasına doğru, usul usul gitmiş bile...

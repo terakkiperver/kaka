@@ -1,0 +1,386 @@
+{
+  "story_id": "6f1206ff-0463-4e23-addf-762c480b8b2f",
+  "profile_id": "mock-venus-001",
+  "story_text": "Şehrin tam ortasında, her sabah uyanınca tramvayların zınng diye geçtiği, fırınların tatlı koku yaydığı, insanların gülerek merhaba dediği bir meydan vardı. Bu meydanda küçük bir dükkan duruyordu. Dükkanın sahibi Mia adında sevimli bir periydi.\n\nMia'nın elinde her zaman büyülü bir sepet taşırdı. Sepet altın rengi parıldardı ve içi hiç boşalmazdı. Sabahları Mia meydana çıkar, 'Good morning!' diye seslenirdi herkese. Kuşlar dal dal uçuşurdu, çiçekçi amca şapkasını kaldırırdı.\n\nBir gün meydana küçük bir kedi geldi. Patileri titriyordu. Gözleri büyük ve sarıydı, tam ay gibi. Kedi bir köşeye büzüldü.\n\nMia hemen sepetine uzandı. İçinden taze bir ekmek çıkardı. Ekmeği yavaşça kedinin önüne koydu. Kedi önce çekindi... sonra kokladı... sonra yedi! Mia güldü. 'You are welcome, little one,' dedi.\n\nO sırada meydandan iki çocuk koşarak geçti. Ellerinde tek bir balon vardı, mavi renkte. Biri tutuyordu, diğeri uzanıyordu. Balonun ipi gide gide gerildi... ve çocuklar yere düştü. İkisi de ağlamak üzereydi.\n\nMia koştu. Sepetten iki tane balon çıktı! Biri mavi, biri kırmızı. 'Blue and red!' dedi Mia neşeyle. Çocuklar şaşırdı. Sonra güldüler. Her birinin elinde artık bir balon vardı. Birlikte zıplayarak gittiler.\n\nAkşam oldu. Meydan yavaş yavaş sessizleşti. Tramvaylar son seferini yaptı, zınng... Fırının ışıkları söndü. Çiçekçi amca sepetini topladı.\n\nMia sihirli sepetine baktı. Sepet küçülmüştü biraz. Ama Mia mutluydu. Çünkü sabah sarı gözlü kedi artık dükkanın önünde uyuyordu. Ve uzaktan iki balonun sesi geliyordu, fıs fıs...\n\nMia sepeti bırakmadan önce içine baktı. En dipte tek bir şey kalmıştı. Küçük, sıcak, altın rengi bir ışık. Hâlâ yanıyordu.\n\nMia güldümsedi. 'It's okay,' dedi kendi kendine. Ve sepeti nazikçe dükkanın kapısına astı. Sabah olunca sepet yine dolacaktı. Çünkü bu büyülü şehirde, her verilenin yerine mutlaka yeni bir şey gelirdi.\n\nMeydan uyurken bile nefes alıyordu. Ve Mia da, kedisi de, çocuklar da... hepsi sıcacık uyudu o gece.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-06T13:07:31.165025+00:00",
+  "generation_origin": "sifirdan",
+  "title": "Sihirli Sepet",
+  "preference_snapshot": {
+    "main_purpose": "Teaching English",
+    "concept_value": "Sharing",
+    "foreign_words": "phrases",
+    "favorites": [],
+    "perspective": "third_person",
+    "length": "short",
+    "story_setting": "city"
+  },
+  "diagnostic_id": "37d3227c",
+  "static_file_stem": "20260406-130731-6f1206ff-0463-4e23-addf-762c480b8b2f",
+  "story_text_url": "http://192.168.1.209:8083/story-text/20260406-130731-6f1206ff-0463-4e23-addf-762c480b8b2f.txt",
+  "story_text_filename": "20260406-130731-6f1206ff-0463-4e23-addf-762c480b8b2f.txt",
+  "prompt_filename": "20260406-130731-6f1206ff-0463-4e23-addf-762c480b8b2f.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260406-130731-6f1206ff-0463-4e23-addf-762c480b8b2f.jpg",
+  "audio_filename": "20260406-130731-6f1206ff-0463-4e23-addf-762c480b8b2f.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a952b35/hASHHMJBoF6xEEmbCJWfy.jpg",
+  "audio_timeline": [
+    {
+      "text": "Şehrin tam ortasında, her sabah uyanınca tramvayların zınng diye geçtiği, fırınların tatlı koku yaydığı, insanların gülerek merhaba dediği bir meydan vardı.",
+      "startMs": 0,
+      "endMs": 12323,
+      "index": 0
+    },
+    {
+      "text": "Bu meydanda küçük bir dükkan duruyordu.",
+      "startMs": 12323,
+      "endMs": 15872,
+      "index": 1
+    },
+    {
+      "text": "Dükkanın sahibi Mia adında sevimli bir periydi.",
+      "startMs": 15872,
+      "endMs": 19989,
+      "index": 2
+    },
+    {
+      "text": "Mia'nın elinde her zaman büyülü bir sepet taşırdı.",
+      "startMs": 19989,
+      "endMs": 24674,
+      "index": 3
+    },
+    {
+      "text": "Sepet altın rengi parıldardı ve içi hiç boşalmazdı.",
+      "startMs": 24674,
+      "endMs": 29359,
+      "index": 4
+    },
+    {
+      "text": "Sabahları Mia meydana çıkar, 'Good morning!'",
+      "startMs": 29359,
+      "endMs": 32993,
+      "index": 5
+    },
+    {
+      "text": "diye seslenirdi herkese.",
+      "startMs": 32993,
+      "endMs": 34838,
+      "index": 6
+    },
+    {
+      "text": "Kuşlar dal dal uçuşurdu, çiçekçi amca şapkasını kaldırırdı.",
+      "startMs": 34838,
+      "endMs": 39608,
+      "index": 7
+    },
+    {
+      "text": "Bir gün meydana küçük bir kedi geldi.",
+      "startMs": 39608,
+      "endMs": 43725,
+      "index": 8
+    },
+    {
+      "text": "Patileri titriyordu.",
+      "startMs": 43725,
+      "endMs": 45002,
+      "index": 9
+    },
+    {
+      "text": "Gözleri büyük ve sarıydı, tam ay gibi.",
+      "startMs": 45002,
+      "endMs": 49204,
+      "index": 10
+    },
+    {
+      "text": "Kedi bir köşeye büzüldü.",
+      "startMs": 49204,
+      "endMs": 51617,
+      "index": 11
+    },
+    {
+      "text": "Mia hemen sepetine uzandı.",
+      "startMs": 51617,
+      "endMs": 54030,
+      "index": 12
+    },
+    {
+      "text": "İçinden taze bir ekmek çıkardı.",
+      "startMs": 54030,
+      "endMs": 57011,
+      "index": 13
+    },
+    {
+      "text": "Ekmeği yavaşça kedinin önüne koydu.",
+      "startMs": 57011,
+      "endMs": 59992,
+      "index": 14
+    },
+    {
+      "text": "Kedi önce çekindi...",
+      "startMs": 59992,
+      "endMs": 62405,
+      "index": 15
+    },
+    {
+      "text": "sonra kokladı...",
+      "startMs": 62405,
+      "endMs": 64250,
+      "index": 16
+    },
+    {
+      "text": "sonra yedi!",
+      "startMs": 64250,
+      "endMs": 65527,
+      "index": 17
+    },
+    {
+      "text": "Mia güldü.",
+      "startMs": 65527,
+      "endMs": 66804,
+      "index": 18
+    },
+    {
+      "text": "'You are welcome, little one,'",
+      "startMs": 66804,
+      "endMs": 69813,
+      "index": 19
+    },
+    {
+      "text": "dedi.",
+      "startMs": 69813,
+      "endMs": 70522,
+      "index": 20
+    },
+    {
+      "text": "O sırada meydandan iki çocuk koşarak geçti.",
+      "startMs": 70522,
+      "endMs": 74639,
+      "index": 21
+    },
+    {
+      "text": "Ellerinde tek bir balon vardı, mavi renkte.",
+      "startMs": 74639,
+      "endMs": 78841,
+      "index": 22
+    },
+    {
+      "text": "Biri tutuyordu, diğeri uzanıyordu.",
+      "startMs": 78841,
+      "endMs": 81339,
+      "index": 23
+    },
+    {
+      "text": "Balonun ipi gide gide gerildi...",
+      "startMs": 81339,
+      "endMs": 84888,
+      "index": 24
+    },
+    {
+      "text": "ve çocuklar yere düştü.",
+      "startMs": 84888,
+      "endMs": 87301,
+      "index": 25
+    },
+    {
+      "text": "İkisi de ağlamak üzereydi.",
+      "startMs": 87301,
+      "endMs": 89714,
+      "index": 26
+    },
+    {
+      "text": "Mia koştu.",
+      "startMs": 89714,
+      "endMs": 90991,
+      "index": 27
+    },
+    {
+      "text": "Sepetten iki tane balon çıktı!",
+      "startMs": 90991,
+      "endMs": 93972,
+      "index": 28
+    },
+    {
+      "text": "Biri mavi, biri kırmızı.",
+      "startMs": 93972,
+      "endMs": 96470,
+      "index": 29
+    },
+    {
+      "text": "'Blue and red!'",
+      "startMs": 96470,
+      "endMs": 98315,
+      "index": 30
+    },
+    {
+      "text": "dedi Mia neşeyle.",
+      "startMs": 98315,
+      "endMs": 100160,
+      "index": 31
+    },
+    {
+      "text": "Çocuklar şaşırdı.",
+      "startMs": 100160,
+      "endMs": 101437,
+      "index": 32
+    },
+    {
+      "text": "Sonra güldüler.",
+      "startMs": 101437,
+      "endMs": 102714,
+      "index": 33
+    },
+    {
+      "text": "Her birinin elinde artık bir balon vardı.",
+      "startMs": 102714,
+      "endMs": 106831,
+      "index": 34
+    },
+    {
+      "text": "Birlikte zıplayarak gittiler.",
+      "startMs": 106831,
+      "endMs": 108676,
+      "index": 35
+    },
+    {
+      "text": "Akşam oldu.",
+      "startMs": 108676,
+      "endMs": 109953,
+      "index": 36
+    },
+    {
+      "text": "Meydan yavaş yavaş sessizleşti.",
+      "startMs": 109953,
+      "endMs": 112366,
+      "index": 37
+    },
+    {
+      "text": "Tramvaylar son seferini yaptı, zınng...",
+      "startMs": 112366,
+      "endMs": 116000,
+      "index": 38
+    },
+    {
+      "text": "Fırının ışıkları söndü.",
+      "startMs": 116000,
+      "endMs": 117845,
+      "index": 39
+    },
+    {
+      "text": "Çiçekçi amca sepetini topladı.",
+      "startMs": 117845,
+      "endMs": 120258,
+      "index": 40
+    },
+    {
+      "text": "Mia sihirli sepetine baktı.",
+      "startMs": 120258,
+      "endMs": 122671,
+      "index": 41
+    },
+    {
+      "text": "Sepet küçülmüştü biraz.",
+      "startMs": 122671,
+      "endMs": 124516,
+      "index": 42
+    },
+    {
+      "text": "Ama Mia mutluydu.",
+      "startMs": 124516,
+      "endMs": 126361,
+      "index": 43
+    },
+    {
+      "text": "Çünkü sabah sarı gözlü kedi artık dükkanın önünde uyuyordu.",
+      "startMs": 126361,
+      "endMs": 131614,
+      "index": 44
+    },
+    {
+      "text": "Ve uzaktan iki balonun sesi geliyordu, fıs fıs...",
+      "startMs": 131614,
+      "endMs": 136952,
+      "index": 45
+    },
+    {
+      "text": "Mia sepeti bırakmadan önce içine baktı.",
+      "startMs": 136952,
+      "endMs": 140501,
+      "index": 46
+    },
+    {
+      "text": "En dipte tek bir şey kalmıştı.",
+      "startMs": 140501,
+      "endMs": 144050,
+      "index": 47
+    },
+    {
+      "text": "Küçük, sıcak, altın rengi bir ışık.",
+      "startMs": 144050,
+      "endMs": 147769,
+      "index": 48
+    },
+    {
+      "text": "Hâlâ yanıyordu.",
+      "startMs": 147769,
+      "endMs": 149046,
+      "index": 49
+    },
+    {
+      "text": "Mia güldümsedi.",
+      "startMs": 149046,
+      "endMs": 150323,
+      "index": 50
+    },
+    {
+      "text": "'It's okay,'",
+      "startMs": 150323,
+      "endMs": 151544,
+      "index": 51
+    },
+    {
+      "text": "dedi kendi kendine.",
+      "startMs": 151544,
+      "endMs": 153389,
+      "index": 52
+    },
+    {
+      "text": "Ve sepeti nazikçe dükkanın kapısına astı.",
+      "startMs": 153389,
+      "endMs": 156938,
+      "index": 53
+    },
+    {
+      "text": "Sabah olunca sepet yine dolacaktı.",
+      "startMs": 156938,
+      "endMs": 159919,
+      "index": 54
+    },
+    {
+      "text": "Çünkü bu büyülü şehirde, her verilenin yerine mutlaka yeni bir şey gelirdi.",
+      "startMs": 159919,
+      "endMs": 166961,
+      "index": 55
+    },
+    {
+      "text": "Meydan uyurken bile nefes alıyordu.",
+      "startMs": 166961,
+      "endMs": 169942,
+      "index": 56
+    },
+    {
+      "text": "Ve Mia da, kedisi de, çocuklar da...",
+      "startMs": 169942,
+      "endMs": 174797,
+      "index": 57
+    },
+    {
+      "text": "hepsi sıcacık uyudu o gece.",
+      "startMs": 174797,
+      "endMs": 177816,
+      "index": 58
+    }
+  ],
+  "audio_duration_ms": 177816
+}

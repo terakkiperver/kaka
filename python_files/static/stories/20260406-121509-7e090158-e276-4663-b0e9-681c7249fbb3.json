@@ -1,0 +1,332 @@
+{
+  "story_id": "7e090158-e276-4663-b0e9-681c7249fbb3",
+  "profile_id": "mock-venus-001",
+  "story_text": "Ormanda, büyük bir meşe ağacının dibinde küçük bir peri yaşıyordu. Adı Lila'ydı. Lila'nın ellerinde sihirli bir tohum vardı — altın renginde, pırıl pırıl.\n\nLila tohumunu toprağa gömdü. Sonra bekledi.\n\nBir gün geçti. İki gün geçti. Hiçbir şey çıkmadı.\n\nLila diz çöktü ve toprağa baktı. \"Neden çıkmıyorsun?\" diye fısıldadı. Yapraklar hışırdadı... vıss, vıss. Sanki ağaçlar gülümsüyordu.\n\nÜçüncü gün, Lila ormandaki dereye gitti. Derenin sesi şırıl şırıldı, tatlı ve sakin. Lila su içti, etraftaki çiçeklere baktı, mis gibi toprak kokusunu içine çekti.\n\nDördüncü gün yağmur yağdı. Tıp tıp tıp... damlalar toprağa düştü.\n\nLila şemsiyesinin altında oturdu ve yağmuru izledi. İçi biraz sıkışık hissediyordu ama kalktı, gitti ve tohumuna su getirdi. Sonra tekrar oturup bekledi.\n\nBeşinci gün sabahı, güneş ağaçların arasından süzülürken... Lila dışarı çıktı. Toprağa baktı.\n\nOrada, minicik yeşil bir filiz vardı!\n\n\"Oh, wow!\" diye bağırdı Lila. Sesi bütün ormana yayıldı.\n\nFiliz kıvrılıp kıvrılıp büyüdü. Bir güne deydi, çiçek açtı — pembe, mor ve altın renginde.\n\nÇiçeğin ortasından küçük bir ışık parladı. Ve o ışıktan bir kelebek çıktı. Kanatları gökkuşağı gibi rengârenk, gözleri ise sweet bir şekilde kısıktı.\n\n\"Ben senin tohumunun içindeydim,\" dedi kelebek. \"Ama çıkmak için zamana ihtiyacım vardı.\"\n\nLila gülümsedi. Kelebeğin kanatları güneşte parıldadı.\n\nOrmanın sesi yeniden yükseldi. Yapraklar hışırdadı — vıss vıss. Derenin şırıltısı uzaktan geldi. Sıcak güneş ışığı Lila'nın yanaklarını ısıttı.\n\nLila kelebeğe uzandı. Kelebek usulca onun parmağına kondu.\n\nİkisi birlikte, ağaçların altında, sessizce oturdular. Happy bir şekilde. Birlikte.\n\nBazen en güzel şeyler, beklenilince gelir.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-06T12:15:09.645019+00:00",
+  "generation_origin": "sifirdan",
+  "title": "Tohumun Sırrı",
+  "preference_snapshot": {
+    "main_purpose": "Emotional Growth",
+    "concept_value": "Patience",
+    "foreign_words": "few",
+    "favorites": [],
+    "perspective": "third_person",
+    "length": "short",
+    "story_setting": "nature"
+  },
+  "diagnostic_id": "8ae72de6",
+  "static_file_stem": "20260406-121509-7e090158-e276-4663-b0e9-681c7249fbb3",
+  "story_text_url": "http://192.168.1.209:8083/story-text/20260406-121509-7e090158-e276-4663-b0e9-681c7249fbb3.txt",
+  "story_text_filename": "20260406-121509-7e090158-e276-4663-b0e9-681c7249fbb3.txt",
+  "prompt_filename": "20260406-121509-7e090158-e276-4663-b0e9-681c7249fbb3.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260406-121509-7e090158-e276-4663-b0e9-681c7249fbb3.jpg",
+  "audio_filename": "20260406-121509-7e090158-e276-4663-b0e9-681c7249fbb3.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a9529fb/t5tmYyBOxrJoLj4PFHd56.jpg",
+  "audio_timeline": [
+    {
+      "text": "Ormanda, büyük bir meşe ağacının dibinde küçük bir peri yaşıyordu.",
+      "startMs": 0,
+      "endMs": 6320,
+      "index": 0
+    },
+    {
+      "text": "Adı Lila'ydı.",
+      "startMs": 6320,
+      "endMs": 7687,
+      "index": 1
+    },
+    {
+      "text": "Lila'nın ellerinde sihirli bir tohum vardı — altın renginde, pırıl pırıl.",
+      "startMs": 7687,
+      "endMs": 14676,
+      "index": 2
+    },
+    {
+      "text": "Lila tohumunu toprağa gömdü.",
+      "startMs": 14676,
+      "endMs": 17258,
+      "index": 3
+    },
+    {
+      "text": "Sonra bekledi.",
+      "startMs": 17258,
+      "endMs": 18625,
+      "index": 4
+    },
+    {
+      "text": "Bir gün geçti.",
+      "startMs": 18625,
+      "endMs": 20600,
+      "index": 5
+    },
+    {
+      "text": "İki gün geçti.",
+      "startMs": 20600,
+      "endMs": 22575,
+      "index": 6
+    },
+    {
+      "text": "Hiçbir şey çıkmadı.",
+      "startMs": 22575,
+      "endMs": 24550,
+      "index": 7
+    },
+    {
+      "text": "Lila diz çöktü ve toprağa baktı.",
+      "startMs": 24550,
+      "endMs": 28348,
+      "index": 8
+    },
+    {
+      "text": "\"Neden çıkmıyorsun?\"",
+      "startMs": 28348,
+      "endMs": 29897,
+      "index": 9
+    },
+    {
+      "text": "diye fısıldadı.",
+      "startMs": 29897,
+      "endMs": 31264,
+      "index": 10
+    },
+    {
+      "text": "Yapraklar hışırdadı...",
+      "startMs": 31264,
+      "endMs": 33239,
+      "index": 11
+    },
+    {
+      "text": "vıss, vıss.",
+      "startMs": 33239,
+      "endMs": 34697,
+      "index": 12
+    },
+    {
+      "text": "Sanki ağaçlar gülümsüyordu.",
+      "startMs": 34697,
+      "endMs": 36672,
+      "index": 13
+    },
+    {
+      "text": "Üçüncü gün, Lila ormandaki dereye gitti.",
+      "startMs": 36672,
+      "endMs": 40561,
+      "index": 14
+    },
+    {
+      "text": "Derenin sesi şırıl şırıldı, tatlı ve sakin.",
+      "startMs": 40561,
+      "endMs": 45058,
+      "index": 15
+    },
+    {
+      "text": "Lila su içti, etraftaki çiçeklere baktı, mis gibi toprak kokusunu içine çekti.",
+      "startMs": 45058,
+      "endMs": 52685,
+      "index": 16
+    },
+    {
+      "text": "Dördüncü gün yağmur yağdı.",
+      "startMs": 52685,
+      "endMs": 55267,
+      "index": 17
+    },
+    {
+      "text": "Tıp tıp tıp...",
+      "startMs": 55267,
+      "endMs": 57849,
+      "index": 18
+    },
+    {
+      "text": "damlalar toprağa düştü.",
+      "startMs": 57849,
+      "endMs": 59824,
+      "index": 19
+    },
+    {
+      "text": "Lila şemsiyesinin altında oturdu ve yağmuru izledi.",
+      "startMs": 59824,
+      "endMs": 64230,
+      "index": 20
+    },
+    {
+      "text": "İçi biraz sıkışık hissediyordu ama kalktı, gitti ve tohumuna su getirdi.",
+      "startMs": 64230,
+      "endMs": 71158,
+      "index": 21
+    },
+    {
+      "text": "Sonra tekrar oturup bekledi.",
+      "startMs": 71158,
+      "endMs": 73740,
+      "index": 22
+    },
+    {
+      "text": "Beşinci gün sabahı, güneş ağaçların arasından süzülürken...",
+      "startMs": 73740,
+      "endMs": 78845,
+      "index": 23
+    },
+    {
+      "text": "Lila dışarı çıktı.",
+      "startMs": 78845,
+      "endMs": 80820,
+      "index": 24
+    },
+    {
+      "text": "Toprağa baktı.",
+      "startMs": 80820,
+      "endMs": 82187,
+      "index": 25
+    },
+    {
+      "text": "Orada, minicik yeşil bir filiz vardı!",
+      "startMs": 82187,
+      "endMs": 86076,
+      "index": 26
+    },
+    {
+      "text": "\"Oh, wow!\"",
+      "startMs": 86076,
+      "endMs": 87716,
+      "index": 27
+    },
+    {
+      "text": "diye bağırdı Lila.",
+      "startMs": 87716,
+      "endMs": 89691,
+      "index": 28
+    },
+    {
+      "text": "Sesi bütün ormana yayıldı.",
+      "startMs": 89691,
+      "endMs": 92273,
+      "index": 29
+    },
+    {
+      "text": "Filiz kıvrılıp kıvrılıp büyüdü.",
+      "startMs": 92273,
+      "endMs": 94855,
+      "index": 30
+    },
+    {
+      "text": "Bir güne deydi, çiçek açtı — pembe, mor ve altın renginde.",
+      "startMs": 94855,
+      "endMs": 101935,
+      "index": 31
+    },
+    {
+      "text": "Çiçeğin ortasından küçük bir ışık parladı.",
+      "startMs": 101935,
+      "endMs": 105733,
+      "index": 32
+    },
+    {
+      "text": "Ve o ışıktan bir kelebek çıktı.",
+      "startMs": 105733,
+      "endMs": 109531,
+      "index": 33
+    },
+    {
+      "text": "Kanatları gökkuşağı gibi rengârenk, gözleri ise sweet bir şekilde kısıktı.",
+      "startMs": 109531,
+      "endMs": 115851,
+      "index": 34
+    },
+    {
+      "text": "\"Ben senin tohumunun içindeydim,\"",
+      "startMs": 115851,
+      "endMs": 118555,
+      "index": 35
+    },
+    {
+      "text": "dedi kelebek.",
+      "startMs": 118555,
+      "endMs": 119922,
+      "index": 36
+    },
+    {
+      "text": "\"Ama çıkmak için zamana ihtiyacım vardı.\"",
+      "startMs": 119922,
+      "endMs": 123902,
+      "index": 37
+    },
+    {
+      "text": "Lila gülümsedi.",
+      "startMs": 123902,
+      "endMs": 125269,
+      "index": 38
+    },
+    {
+      "text": "Kelebeğin kanatları güneşte parıldadı.",
+      "startMs": 125269,
+      "endMs": 127851,
+      "index": 39
+    },
+    {
+      "text": "Ormanın sesi yeniden yükseldi.",
+      "startMs": 127851,
+      "endMs": 130433,
+      "index": 40
+    },
+    {
+      "text": "Yapraklar hışırdadı — vıss vıss.",
+      "startMs": 130433,
+      "endMs": 133684,
+      "index": 41
+    },
+    {
+      "text": "Derenin şırıltısı uzaktan geldi.",
+      "startMs": 133684,
+      "endMs": 136266,
+      "index": 42
+    },
+    {
+      "text": "Sıcak güneş ışığı Lila'nın yanaklarını ısıttı.",
+      "startMs": 136266,
+      "endMs": 140064,
+      "index": 43
+    },
+    {
+      "text": "Lila kelebeğe uzandı.",
+      "startMs": 140064,
+      "endMs": 142039,
+      "index": 44
+    },
+    {
+      "text": "Kelebek usulca onun parmağına kondu.",
+      "startMs": 142039,
+      "endMs": 145229,
+      "index": 45
+    },
+    {
+      "text": "İkisi birlikte, ağaçların altında, sessizce oturdular.",
+      "startMs": 145229,
+      "endMs": 149209,
+      "index": 46
+    },
+    {
+      "text": "Happy bir şekilde.",
+      "startMs": 149209,
+      "endMs": 151184,
+      "index": 47
+    },
+    {
+      "text": "Birlikte.",
+      "startMs": 151184,
+      "endMs": 151943,
+      "index": 48
+    },
+    {
+      "text": "Bazen en güzel şeyler, beklenilince gelir.",
+      "startMs": 151943,
+      "endMs": 155856,
+      "index": 49
+    }
+  ],
+  "audio_duration_ms": 155856
+}

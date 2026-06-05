@@ -1,0 +1,202 @@
+{
+  "story_id": "c43f57dd-e855-441c-9b34-9cb7d5dc1d56",
+  "profile_id": "mock-venus-001",
+  "story_text": "In a land of twinkling stars and fluffy clouds, there was a magical village called Celestia. In Celestia lived a brave little girl named Venus. Her best friend was Kuromi, a playful little character with big ears and a cheeky smile. Kuromi loved to explore with Venus, and they spent their days having fun adventures.\n\nOne sunny morning, Venus and Kuromi decided to visit the enchanted forest to find the rainbow butterfly. This butterfly could only be seen once a year, and it was said to bring good luck to anyone who spotted it.\n\nAs they entered the forest, Venus and Kuromi saw sparkling streams, colorful flowers, and friendly creatures. Venus waved to a rabbit and said, “Merhaba!” which means “Hello” in Turkish. The rabbit wiggled its ears in reply and hopped off playfully.\n\nSuddenly, they heard a soft whimpering sound. They followed the sound and found a tiny bird with a wing stuck under a branch. Venus felt a flutter of worry but remembered what her mother used to say: “You can do anything if you have courage.”\n\nWith Kuromi’s help, Venus gently lifted the branch. The little bird fluttered its wings and sang a happy song of freedom. “Teşekkür ederim!” it chirped, which means “Thank you.” Venus and Kuromi smiled wide, knowing they had done a brave deed.\n\nAs they continued their adventure, the sky began to fill with colors. They saw the rainbow butterfly fluttering near a golden tree. It was even more beautiful than they imagined! The butterfly danced around them, spreading sparkles in the air like magic.\n\n“Look, Kuromi!” Venus exclaimed. “We found it because we were courageous!”\n\nThe butterfly landed briefly on Venus’s hand, its delicate wings shimmering. Venus felt a warm glow inside, like a comforting hug, knowing she was brave and kind.\n\nAs they made their way home, the sun began to set, painting the sky with pinks and oranges. “Good job, Venus!” Kuromi said with a chuckle. “We had a gerçek macera,” using the Turkish phrase for “real adventure.”\n\nThat night, Venus snuggled into bed, feeling happy and proud. She had learned that with courage, she could help others and discover magical things. And with Kuromi by her side, every day was a new adventure.\n\nAs Venus closed her eyes, she whispered, “İyi geceler,” meaning “Good night,” ready for more dreams and more journeys.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-03T08:53:35.716340+00:00",
+  "generation_origin": "sifirdan",
+  "diagnostic_id": "694f56be",
+  "static_file_stem": "20260403-085335-c43f57dd-e855-441c-9b34-9cb7d5dc1d56",
+  "story_text_url": "http://192.168.1.209:8083/story-text/20260403-085335-c43f57dd-e855-441c-9b34-9cb7d5dc1d56.txt",
+  "story_text_filename": "20260403-085335-c43f57dd-e855-441c-9b34-9cb7d5dc1d56.txt",
+  "prompt_filename": "20260403-085335-c43f57dd-e855-441c-9b34-9cb7d5dc1d56.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260403-085335-c43f57dd-e855-441c-9b34-9cb7d5dc1d56.jpg",
+  "audio_filename": "20260403-085335-c43f57dd-e855-441c-9b34-9cb7d5dc1d56.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a94c001/CuXIO7lym8WNxU3O0YlTf.jpg",
+  "audio_timeline": [
+    {
+      "text": "In a land of twinkling stars and fluffy clouds, there was a magical village called Celestia.",
+      "startMs": 0,
+      "endMs": 6995,
+      "index": 0
+    },
+    {
+      "text": "In Celestia lived a brave little girl named Venus.",
+      "startMs": 6995,
+      "endMs": 10940,
+      "index": 1
+    },
+    {
+      "text": "Her best friend was Kuromi, a playful little character with big ears and a cheeky smile.",
+      "startMs": 10940,
+      "endMs": 17935,
+      "index": 2
+    },
+    {
+      "text": "Kuromi loved to explore with Venus, and they spent their days having fun adventures.",
+      "startMs": 17935,
+      "endMs": 24077,
+      "index": 3
+    },
+    {
+      "text": "One sunny morning, Venus and Kuromi decided to visit the enchanted forest to find the rainbow butterfly.",
+      "startMs": 24077,
+      "endMs": 31498,
+      "index": 4
+    },
+    {
+      "text": "This butterfly could only be seen once a year, and it was said to bring good luck to anyone who spotted it.",
+      "startMs": 31498,
+      "endMs": 41052,
+      "index": 5
+    },
+    {
+      "text": "As they entered the forest, Venus and Kuromi saw sparkling streams, colorful flowers, and friendly creatures.",
+      "startMs": 41052,
+      "endMs": 48175,
+      "index": 6
+    },
+    {
+      "text": "Venus waved to a rabbit and said, “Merhaba!” which means “Hello” in Turkish.",
+      "startMs": 48175,
+      "endMs": 54125,
+      "index": 7
+    },
+    {
+      "text": "The rabbit wiggled its ears in reply and hopped off playfully.",
+      "startMs": 54125,
+      "endMs": 58923,
+      "index": 8
+    },
+    {
+      "text": "Suddenly, they heard a soft whimpering sound.",
+      "startMs": 58923,
+      "endMs": 62079,
+      "index": 9
+    },
+    {
+      "text": "They followed the sound and found a tiny bird with a wing stuck under a branch.",
+      "startMs": 62079,
+      "endMs": 69010,
+      "index": 10
+    },
+    {
+      "text": "Venus felt a flutter of worry but remembered what her mother used to say: “You can do anything if you have courage.”",
+      "startMs": 69010,
+      "endMs": 78670,
+      "index": 11
+    },
+    {
+      "text": "With Kuromi’s help, Venus gently lifted the branch.",
+      "startMs": 78670,
+      "endMs": 82252,
+      "index": 12
+    },
+    {
+      "text": "The little bird fluttered its wings and sang a happy song of freedom.",
+      "startMs": 82252,
+      "endMs": 87903,
+      "index": 13
+    },
+    {
+      "text": "“Teşekkür ederim!” it chirped, which means “Thank you.” Venus and Kuromi smiled wide, knowing they had done a brave deed.",
+      "startMs": 87903,
+      "endMs": 97009,
+      "index": 14
+    },
+    {
+      "text": "As they continued their adventure, the sky began to fill with colors.",
+      "startMs": 97009,
+      "endMs": 102297,
+      "index": 15
+    },
+    {
+      "text": "They saw the rainbow butterfly fluttering near a golden tree.",
+      "startMs": 102297,
+      "endMs": 106668,
+      "index": 16
+    },
+    {
+      "text": "It was even more beautiful than they imagined!",
+      "startMs": 106668,
+      "endMs": 110186,
+      "index": 17
+    },
+    {
+      "text": "The butterfly danced around them, spreading sparkles in the air like magic.",
+      "startMs": 110186,
+      "endMs": 115474,
+      "index": 18
+    },
+    {
+      "text": "“Look, Kuromi!” Venus exclaimed.",
+      "startMs": 115474,
+      "endMs": 117585,
+      "index": 19
+    },
+    {
+      "text": "“We found it because we were courageous!”",
+      "startMs": 117585,
+      "endMs": 120805,
+      "index": 20
+    },
+    {
+      "text": "The butterfly landed briefly on Venus’s hand, its delicate wings shimmering.",
+      "startMs": 120805,
+      "endMs": 125667,
+      "index": 21
+    },
+    {
+      "text": "Venus felt a warm glow inside, like a comforting hug, knowing she was brave and kind.",
+      "startMs": 125667,
+      "endMs": 132726,
+      "index": 22
+    },
+    {
+      "text": "As they made their way home, the sun began to set, painting the sky with pinks and oranges.",
+      "startMs": 132726,
+      "endMs": 140638,
+      "index": 23
+    },
+    {
+      "text": "“Good job, Venus!” Kuromi said with a chuckle.",
+      "startMs": 140638,
+      "endMs": 144455,
+      "index": 24
+    },
+    {
+      "text": "“We had a gerçek macera,” using the Turkish phrase for “real adventure.”",
+      "startMs": 144455,
+      "endMs": 149871,
+      "index": 25
+    },
+    {
+      "text": "That night, Venus snuggled into bed, feeling happy and proud.",
+      "startMs": 149871,
+      "endMs": 154370,
+      "index": 26
+    },
+    {
+      "text": "She had learned that with courage, she could help others and discover magical things.",
+      "startMs": 154370,
+      "endMs": 160512,
+      "index": 27
+    },
+    {
+      "text": "And with Kuromi by her side, every day was a new adventure.",
+      "startMs": 160512,
+      "endMs": 165800,
+      "index": 28
+    },
+    {
+      "text": "As Venus closed her eyes, she whispered, “İyi geceler,” meaning “Good night,” ready for more dreams and more journeys.",
+      "startMs": 165800,
+      "endMs": 174408,
+      "index": 29
+    }
+  ],
+  "audio_duration_ms": 174408
+}

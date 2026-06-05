@@ -1,27 +1,36 @@
-import React, { useEffect, useRef } from 'react';
-import { View, Animated, Easing, ActivityIndicator, StyleSheet, TouchableOpacity } from 'react-native';
+import React, { useEffect, useRef, useCallback } from 'react';
+import { View, Animated, Easing, StyleSheet, TouchableOpacity } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
-import { NavigationContainer, useIsFocused } from '@react-navigation/native';
+import { useTranslation } from 'react-i18next';
+import { NavigationContainer, useFocusEffect } from '@react-navigation/native';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { createStackNavigator, TransitionPresets } from '@react-navigation/stack';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 
 import { useAuthStore } from '../store/authStore';
+import { useTokenStore } from '../store/tokenStore';
 import { useProfileStore } from '../store/profileStore';
+import { useSubscriptionStore } from '../store/subscriptionStore';
+import { useHomeTourStore } from '../store/homeTourStore';
 import { colors, typography } from '../config/designSystem';
+import HomeTourOverlay from '../components/home/HomeTourOverlay';
 
 // Screens
+import SplashAnimScreen from '../screens/SplashAnimScreen';
+import VeniSplashContainer from '../screens/VeniSplashContainer';
 import AuthScreen from '../screens/AuthScreen';
+import ProfileSetupScreen from '../screens/ProfileSetupScreen';
 import HomeScreen from '../screens/HomeScreen';
-import ProfileCreateScreen from '../screens/profile/ProfileCreateScreen';
 import ProfileEditScreen from '../screens/profile/ProfileEditScreen';
-import StoryChoiceScreen from '../screens/story/StoryChoiceScreen';
 import StoryFormScreen from '../screens/story/StoryFormScreen';
-import CustomizeStoryScreen from '../screens/story/CustomizeStoryScreen';
 import StoryGeneratingScreen from '../screens/story/StoryGeneratingScreen';
 import StoryReaderScreen from '../screens/story/StoryReaderScreen';
 import StoryLibraryScreen from '../screens/story/StoryLibraryScreen';
 import AccountScreen from '../screens/account/AccountScreen';
 import SubscriptionScreen from '../screens/account/SubscriptionScreen';
+import SoundsScreen from '../screens/SoundsScreen';
+import TokenPurchaseScreen from '../screens/TokenPurchaseScreen';
+import VoiceCloneScreen from '../screens/account/VoiceCloneScreen';
 
 import {
   RootStackParamList,
@@ -30,131 +39,183 @@ import {
   LibraryStackParamList,
   AccountStackParamList,
 } from '../types';
+import i18n from '../i18n';
 
-const RootStack = createStackNavigator<RootStackParamList>();
+const RootStack = createNativeStackNavigator<RootStackParamList>();
 const Tab = createBottomTabNavigator<MainTabParamList>();
 const HomeStack = createStackNavigator<HomeStackParamList>();
-const LibraryStack = createStackNavigator<LibraryStackParamList>();
-const AccountStack = createStackNavigator<AccountStackParamList>();
+const LibraryStack = createNativeStackNavigator<LibraryStackParamList>();
+const AccountStack = createNativeStackNavigator<AccountStackParamList>();
 
-const screenOptions = {
-  headerStyle: { backgroundColor: colors.accent },
-  headerTintColor: colors.primary,
-  headerTitleStyle: { fontWeight: '700' as const, fontSize: typography.fontSize.base },
-};
-
-// ─── Custom transitions ───────────────────────────────────────────────────────
-
-const springConfig = {
-  animation: 'spring' as const,
-  config: { stiffness: 300, damping: 28, mass: 0.8, overshootClamping: false, restDisplacementThreshold: 0.01, restSpeedThreshold: 0.01 },
-};
-
-// Snappy spring slide-from-right for forward navigation
-const SpringSlideFromRight = {
-  ...TransitionPresets.SlideFromRightIOS,
-  transitionSpec: { open: springConfig, close: springConfig },
-};
-
-// Fade + subtle scale-up for StoryReader (content reveal)
-const FadeScale = {
-  cardStyleInterpolator: ({ current }: any) => ({
+// T3 — Lift: 20px rise + fade + tiny back-easing overshoot
+const liftTransition = {
+  cardStyleInterpolator: ({ current: { progress } }: any) => ({
     cardStyle: {
-      opacity: current.progress,
-      transform: [{
-        scale: current.progress.interpolate({ inputRange: [0, 1], outputRange: [0.97, 1] }),
-      }],
+      opacity: progress,
+      transform: [
+        {
+          translateY: progress.interpolate({
+            inputRange: [0, 1],
+            outputRange: [20, 0],
+          }),
+        },
+      ],
     },
+    overlayStyle: { opacity: 0 },
   }),
   transitionSpec: {
-    open: { animation: 'timing' as const, config: { duration: 220 } },
-    close: { animation: 'timing' as const, config: { duration: 180 } },
+    open: {
+      animation: 'timing' as const,
+      config: { duration: 640, easing: Easing.out(Easing.back(1.2)) },
+    },
+    close: {
+      animation: 'timing' as const,
+      config: { duration: 500, easing: Easing.in(Easing.ease) },
+    },
   },
 };
 
-// Spring modal slide-up for Account screen
-const modalSpringConfig = {
-  animation: 'spring' as const,
-  config: { stiffness: 260, damping: 28, mass: 1, overshootClamping: false, restDisplacementThreshold: 0.01, restSpeedThreshold: 0.01 },
-};
-const ModalSlideUp = {
-  ...TransitionPresets.ModalSlideFromBottomIOS,
-  transitionSpec: { open: modalSpringConfig, close: modalSpringConfig },
-};
-
-// Fade-only transition used for StoryChoice
-const FadeOnly350 = {
-  cardStyleInterpolator: ({ current }: any) => ({
-    cardStyle: {
-      opacity: current.progress,
-    },
-  }),
-  transitionSpec: {
-    open: { animation: 'timing' as const, config: { duration: 350, easing: Easing.inOut(Easing.ease) } },
-    close: { animation: 'timing' as const, config: { duration: 350, easing: Easing.inOut(Easing.ease) } },
-  },
-};
+// ─── Stack navigators (native iOS transitions) ──────────────────────────────
 
 function HomeNavigator() {
   return (
-    <HomeStack.Navigator screenOptions={screenOptions}>
+    <HomeStack.Navigator
+      screenOptions={{
+        headerStyle: { backgroundColor: '#FAFBF7' },
+        headerTintColor: colors.primary,
+        headerTitleStyle: { fontWeight: '700', fontSize: typography.fontSize.base },
+        ...TransitionPresets.SlideFromRightIOS,
+      }}
+    >
       <HomeStack.Screen name="Home" component={HomeScreen} options={{ headerShown: false }} />
-      <HomeStack.Screen name="ProfileCreate" component={ProfileCreateScreen} options={{ title: 'Yeni Profil', ...SpringSlideFromRight }} />
-      <HomeStack.Screen name="ProfileEdit" component={ProfileEditScreen} options={{ title: 'Profil Düzenle', ...SpringSlideFromRight }} />
-      <HomeStack.Screen name="StoryChoice" component={StoryChoiceScreen} options={{ headerShown: false, ...FadeOnly350 }} />
-      <HomeStack.Screen name="StoryForm" component={StoryFormScreen} options={{ headerShown: false, ...SpringSlideFromRight }} />
-      <HomeStack.Screen name="CustomizeStory" component={CustomizeStoryScreen} options={{ headerShown: false, ...SpringSlideFromRight }} />
-      <HomeStack.Screen name="StoryGenerating" component={StoryGeneratingScreen} options={{ headerShown: false, ...SpringSlideFromRight }} />
-      <HomeStack.Screen name="StoryReader" component={StoryReaderScreen} options={{ title: 'Hikayeniz', ...FadeScale }} />
+      <HomeStack.Screen
+        name="ProfileCreate"
+        component={ProfileSetupScreen}
+        options={{ headerShown: false }}
+      />
+      <HomeStack.Screen
+        name="ProfileEdit"
+        component={ProfileEditScreen}
+        options={{ title: i18n.t('nav.editProfile') }}
+      />
+      <HomeStack.Screen
+        name="StoryForm"
+        component={StoryFormScreen}
+        options={{ headerShown: false, ...liftTransition }}
+      />
+      <HomeStack.Screen name="StoryGenerating" component={StoryGeneratingScreen} options={{ headerShown: false }} />
+      <HomeStack.Screen
+        name="StoryReader"
+        component={StoryReaderScreen}
+        options={{ headerShown: false, ...liftTransition }}
+      />
     </HomeStack.Navigator>
   );
 }
 
 function LibraryNavigator() {
   return (
-    <LibraryStack.Navigator screenOptions={screenOptions}>
+    <LibraryStack.Navigator
+      screenOptions={{
+        headerStyle: { backgroundColor: colors.accent },
+        headerTintColor: colors.primary,
+        headerTitleStyle: { fontWeight: '700', fontSize: typography.fontSize.base },
+        contentStyle: { backgroundColor: '#FAFBF7' },
+        animation: 'default',
+      }}
+    >
       <LibraryStack.Screen name="Library" component={StoryLibraryScreen} options={{ headerShown: false }} />
-      <LibraryStack.Screen name="StoryReader" component={StoryReaderScreen} options={{ title: 'Hikayeniz', ...FadeScale }} />
+      <LibraryStack.Screen
+        name="StoryReader"
+        component={StoryReaderScreen}
+        options={{ headerShown: false, animation: 'fade' }}
+      />
     </LibraryStack.Navigator>
   );
 }
 
-function withTabCrossfade(WrappedComponent: React.ComponentType<any>) {
-  return function TabCrossfadeScreen(props: any) {
-    const isFocused = useIsFocused();
-    const opacity = useRef(new Animated.Value(isFocused ? 1 : 0)).current;
+function AccountNavigator() {
+  return (
+    <AccountStack.Navigator
+      screenOptions={{
+        headerStyle: { backgroundColor: colors.accent },
+        headerTintColor: colors.primary,
+        headerTitleStyle: { fontWeight: '700', fontSize: typography.fontSize.base },
+      }}
+    >
+      <AccountStack.Screen name="Account" component={AccountScreen} options={{ headerShown: false }} />
+      <AccountStack.Screen
+        name="Subscription"
+        component={SubscriptionScreen}
+        options={{ title: i18n.t('nav.premium') }}
+      />
+    </AccountStack.Navigator>
+  );
+}
 
-    useEffect(() => {
-      Animated.timing(opacity, {
-        toValue: isFocused ? 1 : 0,
-        duration: 350,
-        easing: Easing.inOut(Easing.ease),
-        useNativeDriver: true,
-      }).start();
-    }, [isFocused, opacity]);
+// ─── T1: Bloom — scale up from 0.94 + fade (Home) ───────────────────────────
+
+function withBloom<P extends object>(WrappedComponent: React.ComponentType<P>) {
+  return function BloomWrapper(props: P) {
+    const progress = useRef(new Animated.Value(0)).current;
+
+    useFocusEffect(
+      useCallback(() => {
+        progress.setValue(0);
+        Animated.timing(progress, {
+          toValue: 1,
+          duration: 760,
+          easing: Easing.out(Easing.cubic),
+          useNativeDriver: true,
+        }).start();
+      }, [])
+    );
+
+    const opacity = progress;
+    const scale = progress.interpolate({ inputRange: [0, 1], outputRange: [0.94, 1] });
 
     return (
-      <Animated.View
-        style={[tabTransitionStyles.scene, { opacity }]}
-        pointerEvents={isFocused ? 'auto' : 'none'}
-      >
+      <Animated.View style={{ flex: 1, backgroundColor: '#FAFBF7', opacity, transform: [{ scale }] }}>
         <WrappedComponent {...props} />
       </Animated.View>
     );
   };
 }
 
-const HomeNavigatorCrossfade = withTabCrossfade(HomeNavigator);
-const LibraryNavigatorCrossfade = withTabCrossfade(LibraryNavigator);
+// ─── T2: Dissolve — settle down from 1.03 + fade (Library) ──────────────────
 
-function AccountNavigator() {
-  return (
-    <AccountStack.Navigator screenOptions={screenOptions}>
-      <AccountStack.Screen name="Account" component={AccountScreen} options={{ headerShown: false }} />
-      <AccountStack.Screen name="Subscription" component={SubscriptionScreen} options={{ title: 'Premium' }} />
-    </AccountStack.Navigator>
-  );
+function withDissolve<P extends object>(
+  WrappedComponent: React.ComponentType<P>,
+  backgroundColor: string
+) {
+  return function DissolveWrapper(props: P) {
+    const progress = useRef(new Animated.Value(0)).current;
+
+    useFocusEffect(
+      useCallback(() => {
+        progress.setValue(0);
+        Animated.timing(progress, {
+          toValue: 1,
+          duration: 700,
+          easing: Easing.out(Easing.ease),
+          useNativeDriver: true,
+        }).start();
+      }, [])
+    );
+
+    const opacity = progress;
+    const scale = progress.interpolate({ inputRange: [0, 1], outputRange: [1.03, 1] });
+
+    return (
+      <Animated.View style={{ flex: 1, backgroundColor, opacity, transform: [{ scale }] }}>
+        <WrappedComponent {...props} />
+      </Animated.View>
+    );
+  };
 }
+
+const HomeNavigatorFade = withDissolve(HomeNavigator, '#FAFBF7');
+const LibraryNavigatorFade = withDissolve(LibraryNavigator, '#FAFBF7');
 
 // ─── Solar SVG Icons ─────────────────────────────────────────────────────────
 
@@ -212,10 +273,72 @@ function LibraryIcon({ size = 24, color }: { size?: number; color: string }) {
   );
 }
 
+function AnimatedNavCircleButton({
+  onPress,
+  selected,
+  children,
+  circleSize = 56,
+}: {
+  onPress: () => void;
+  selected?: boolean;
+  children: React.ReactNode;
+  circleSize?: number;
+}) {
+  const anim = useRef(new Animated.Value(selected ? 1 : 0)).current;
+
+  useEffect(() => {
+    Animated.spring(anim, {
+      toValue: selected ? 1 : 0,
+      useNativeDriver: true,
+      speed: 22,
+      bounciness: 9,
+    }).start();
+  }, [anim, selected]);
+
+  const onPressIn = () =>
+    Animated.timing(anim, { toValue: 1, duration: 90, useNativeDriver: true }).start();
+
+  const onPressOut = () =>
+    Animated.spring(anim, {
+      toValue: selected ? 1 : 0,
+      useNativeDriver: true,
+      speed: 22,
+      bounciness: 9,
+    }).start();
+
+  const translateX = anim.interpolate({ inputRange: [0, 1], outputRange: [0, -2] });
+  const translateY = anim.interpolate({ inputRange: [0, 1], outputRange: [0, 4] });
+
+  return (
+    <TouchableOpacity
+      onPress={onPress}
+      onPressIn={onPressIn}
+      onPressOut={onPressOut}
+      activeOpacity={1}
+      style={[navStyles.navBtnOuter, { width: circleSize + 2, height: circleSize + 4 }]}
+    >
+      <View style={[navStyles.navBtnShadow, { width: circleSize, height: circleSize }]} />
+      <Animated.View
+        style={[
+          navStyles.navBtnFront,
+          { width: circleSize, height: circleSize, transform: [{ translateX }, { translateY }] },
+          selected && navStyles.navBtnFrontPressed,
+        ]}
+      >
+        {children}
+      </Animated.View>
+    </TouchableOpacity>
+  );
+}
+
 // ─── Floating Navigation Bar ─────────────────────────────────────────────────
 
 function FloatingNavBar({ state, navigation, insets }: any) {
   const { profiles } = useProfileStore();
+  const registerTarget = useHomeTourStore((s) => s.registerTarget);
+  const createRef = useRef<View>(null);
+  const libraryRef = useRef<View>(null);
+
   const activeTab = state.routes[state.index].name;
   const activeRoute = state.routes[state.index];
   const stackState = activeRoute.state;
@@ -225,6 +348,21 @@ function FloatingNavBar({ state, navigation, insets }: any) {
   };
   const currentScreenName = stackState?.routes?.[stackState.index ?? 0]?.name ?? TAB_ROOTS[activeTab];
   const isDeepInStack = currentScreenName !== TAB_ROOTS[activeTab];
+  const onHomeRoot = activeTab === 'HomeTab' && currentScreenName === 'Home';
+
+  useEffect(() => {
+    if (!onHomeRoot) return;
+    const id = setTimeout(() => {
+      createRef.current?.measureInWindow((x, y, width, height) => {
+        if (width > 0 && height > 0) registerTarget('create', { x, y, width, height });
+      });
+      libraryRef.current?.measureInWindow((x, y, width, height) => {
+        if (width > 0 && height > 0) registerTarget('library', { x, y, width, height });
+      });
+    }, 300);
+    return () => clearTimeout(id);
+  }, [onHomeRoot, registerTarget]);
+
   if (isDeepInStack) return null;
 
   const onPressCreate = () => {
@@ -232,7 +370,7 @@ function FloatingNavBar({ state, navigation, insets }: any) {
       navigation.navigate('HomeTab', { screen: 'ProfileCreate' });
     } else {
       navigation.navigate('HomeTab', {
-        screen: 'StoryChoice',
+        screen: 'StoryForm',
         params: {
           profileId: profiles[0].profile_id,
           profileName: profiles[0].child_name,
@@ -244,52 +382,54 @@ function FloatingNavBar({ state, navigation, insets }: any) {
   const bottomOffset = Math.max(insets?.bottom ?? 0, 16) + 24;
 
   return (
-    // pointerEvents="box-none" lets touches pass through the invisible wrapper
-    // so the screens behind the nav remain interactive
     <View
       pointerEvents="box-none"
       style={[navStyles.wrapper, { bottom: bottomOffset }]}
     >
-      <View style={navStyles.pill}>
-        {/* Home — solar:home-2-linear */}
-        <TouchableOpacity
-          onPress={() => navigation.navigate('HomeTab')}
-          style={[navStyles.btn, activeTab === 'HomeTab' && navStyles.btnActive]}
-          activeOpacity={0.75}
+      <View
+        style={[
+          navStyles.pill,
+          { backgroundColor: 'rgba(250, 251, 247, 0.4)' },
+        ]}
+      >
+        <AnimatedNavCircleButton
+          onPress={() => navigation.navigate('HomeTab', { screen: 'Home' })}
+          selected={activeTab === 'HomeTab'}
+          circleSize={52}
         >
           <HomeIcon
             size={24}
-            color={activeTab === 'HomeTab' ? colors.primary : 'rgba(3,89,77,0.45)'}
+            color={activeTab === 'HomeTab' ? '#83EEA6' : 'rgba(3,89,77,0.7)'}
           />
-        </TouchableOpacity>
+        </AnimatedNavCircleButton>
 
-        {/* Create — solar:add-linear, elevated */}
-        <TouchableOpacity
-          onPress={onPressCreate}
-          style={[navStyles.btn, navStyles.createBtn]}
-          activeOpacity={0.8}
-        >
-          <AddIcon size={32} color="#ffffff" />
-        </TouchableOpacity>
+        <View ref={createRef} collapsable={false}>
+          <AnimatedNavCircleButton
+            onPress={onPressCreate}
+            circleSize={60}
+          >
+            <AddIcon size={30} color={colors.primary} />
+          </AnimatedNavCircleButton>
+        </View>
 
-        {/* Library — solar:book-bookmark-linear */}
-        <TouchableOpacity
-          onPress={() => navigation.navigate('LibraryTab')}
-          style={[navStyles.btn, activeTab === 'LibraryTab' && navStyles.btnActive]}
-          activeOpacity={0.75}
-        >
-          <LibraryIcon
-            size={24}
-            color={activeTab === 'LibraryTab' ? colors.primary : 'rgba(3,89,77,0.45)'}
-          />
-        </TouchableOpacity>
+        <View ref={libraryRef} collapsable={false}>
+          <AnimatedNavCircleButton
+            onPress={() => navigation.navigate('LibraryTab', { screen: 'Library' })}
+            selected={activeTab === 'LibraryTab'}
+            circleSize={52}
+          >
+            <LibraryIcon
+              size={24}
+              color={activeTab === 'LibraryTab' ? '#83EEA6' : 'rgba(3,89,77,0.7)'}
+            />
+          </AnimatedNavCircleButton>
+        </View>
       </View>
     </View>
   );
 }
 
 const navStyles = StyleSheet.create({
-  // Absolutely positioned — floats over screen content like the HTML `absolute bottom-10`
   wrapper: {
     position: 'absolute',
     left: 0,
@@ -297,101 +437,137 @@ const navStyles = StyleSheet.create({
     alignItems: 'center',
     zIndex: 100,
   },
-  // Matches HTML: `bg-[#83EEA6] rounded-full p-1.5 flex justify-between border border-white/20`
   pill: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    backgroundColor: colors.accent,
     borderRadius: 100,
-    padding: 6,
-    width: 280,
+    paddingHorizontal: 10,
+    paddingVertical: 8,
+    width: 304,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.2)',
-    // Ambient shadow (approximates the `blur-2xl` from HTML)
+    borderColor: 'rgba(255,255,255,0.25)',
     shadowColor: '#000000',
     shadowOffset: { width: 0, height: 16 },
-    shadowOpacity: 0.4,
+    shadowOpacity: 0.28,
     shadowRadius: 28,
     elevation: 18,
   },
-  // Home + Library buttons: `w-12 h-12`
-  btn: {
-    width: 48,
-    height: 48,
-    borderRadius: 100,
+  navBtnOuter: {
+    paddingLeft: 2,
+    paddingBottom: 4,
+  },
+  navBtnShadow: {
+    position: 'absolute',
+    top: 4,
+    left: 0,
+    backgroundColor: '#03594D',
+    borderRadius: 999,
+  },
+  navBtnFront: {
+    borderRadius: 999,
+    borderWidth: 1,
+    borderColor: '#03594D',
+    backgroundColor: '#83EEA6',
     alignItems: 'center',
     justifyContent: 'center',
   },
-  btnActive: {
-    backgroundColor: 'rgba(3,89,77,0.1)',
-  },
-  // Center button: `w-14 h-14 -mt-2 bg-[#03594D] shadow-lg`
-  createBtn: {
-    width: 56,
-    height: 56,
-    backgroundColor: colors.primary,
-    marginTop: -8,
-    shadowColor: colors.primary,
-    shadowOffset: { width: 0, height: 6 },
-    shadowOpacity: 0.5,
-    shadowRadius: 12,
-    elevation: 12,
+  navBtnFrontPressed: {
+    backgroundColor: '#03594D',
   },
 });
 
-const tabTransitionStyles = StyleSheet.create({
-  scene: {
-    ...StyleSheet.absoluteFillObject,
-    width: '100%',
-    height: '100%',
-  },
-});
 
 // ─── Main Tabs ────────────────────────────────────────────────────────────────
 
 function MainTabs() {
   return (
-    <Tab.Navigator
-      tabBar={(props) => <FloatingNavBar {...props} />}
-      screenOptions={{ headerShown: false, lazy: false, animation: 'none' }}
-    >
-      <Tab.Screen name="HomeTab" component={HomeNavigatorCrossfade} />
-      <Tab.Screen name="LibraryTab" component={LibraryNavigatorCrossfade} />
-    </Tab.Navigator>
-  );
-}
-
-function SplashScreen() {
-  return (
-    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.accent }}>
-      <ActivityIndicator size="large" color={colors.primary} />
+    <View style={{ flex: 1 }}>
+      <Tab.Navigator
+        tabBar={(props) => <FloatingNavBar {...props} />}
+        screenOptions={({ route }) => ({
+          headerShown: false,
+          animation: 'none',
+          sceneStyle: {
+            backgroundColor: '#FAFBF7',
+          },
+        })}
+      >
+        <Tab.Screen name="HomeTab" component={HomeNavigatorFade} />
+        <Tab.Screen name="LibraryTab" component={LibraryNavigatorFade} />
+      </Tab.Navigator>
+      <HomeTourOverlay />
     </View>
   );
 }
 
 export default function AppNavigator() {
-  const { session, loading, initialize } = useAuthStore();
+  const { initialize } = useAuthStore();
+  const authUserId = useAuthStore((s) => s.user?.id);
+  const hydrateTokens = useTokenStore((s) => s.hydrate);
+  const initRevenueCat = useSubscriptionStore((s) => s.initialize);
+  const syncRevenueCatIdentity = useSubscriptionStore((s) => s.syncRevenueCatIdentity);
+  const { i18n: i18nInstance } = useTranslation();
 
   useEffect(() => {
     initialize();
-  }, []);
+    void initRevenueCat();
+  }, [initialize, initRevenueCat]);
 
-  if (loading) return <SplashScreen />;
+  useEffect(() => {
+    if (!authUserId) return;
+    void hydrateTokens();
+  }, [authUserId, hydrateTokens]);
+
+  useEffect(() => {
+    void syncRevenueCatIdentity();
+  }, [authUserId, syncRevenueCatIdentity]);
 
   return (
-    <NavigationContainer>
+    <NavigationContainer key={i18nInstance.language}>
       <RootStack.Navigator screenOptions={{ headerShown: false }}>
-        {true /* DEV: bypass auth */ ? (
-          <RootStack.Screen name="Main" component={MainTabs} />
-        ) : (
-          <RootStack.Screen name="Auth" component={AuthScreen} />
-        )}
-        {/* Account slides up as a modal over everything */}
+        {/* Splash = short brand anim → VeniSplash = intro + pager */}
+        <RootStack.Screen name="Splash" component={SplashAnimScreen} />
+        <RootStack.Screen
+          name="VeniSplash"
+          component={VeniSplashContainer}
+          options={{ animation: 'fade', animationDuration: 400 }}
+        />
+        <RootStack.Screen
+          name="Onboarding"
+          component={VeniSplashContainer}
+          options={{ animation: 'fade', animationDuration: 700 }}
+        />
+        <RootStack.Screen name="Auth" component={AuthScreen} />
+        <RootStack.Screen
+          name="ProfileSetup"
+          component={ProfileSetupScreen}
+          options={{ animation: 'slide_from_bottom' }}
+        />
+        <RootStack.Screen name="Main" component={MainTabs} />
+        <RootStack.Screen
+          name="Sounds"
+          component={SoundsScreen}
+          options={{ headerShown: false, animation: 'fade' }}
+        />
+        <RootStack.Screen
+          name="VoiceClone"
+          component={VoiceCloneScreen}
+          options={{ headerShown: false, animation: 'fade' }}
+        />
+        <RootStack.Screen
+          name="TokenPurchase"
+          component={TokenPurchaseScreen}
+          options={{
+            headerShown: false,
+            presentation: 'modal',
+            animation: 'slide_from_bottom',
+          }}
+        />
         <RootStack.Screen
           name="AccountTab"
           component={AccountNavigator}
-          options={{ ...ModalSlideUp, presentation: 'transparentModal', cardOverlayEnabled: true }}
+          options={{ presentation: 'modal', animation: 'slide_from_bottom' }}
         />
       </RootStack.Navigator>
     </NavigationContainer>

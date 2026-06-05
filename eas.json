@@ -1,6 +1,7 @@
 {
   "cli": {
-    "version": ">= 3.0.0"
+    "version": ">= 3.0.0",
+    "appVersionSource": "local"
   },
   "build": {
     "development": {
@@ -14,10 +15,18 @@
       }
     },
     "production": {
-      "autoIncrement": true
+      "autoIncrement": false
     }
   },
   "submit": {
-    "production": {}
+    "production": {
+      "ios": {
+        "ascAppId": "6761913204",
+        "appleTeamId": "SWQYQM69Q2",
+        "ascApiKeyPath": "./secrets/AuthKey_6R6VU4YUWX.p8",
+        "ascApiKeyId": "6R6VU4YUWX",
+        "ascApiKeyIssuerId": "f4960bde-0a6c-4e90-9da0-a2baeedf1394"
+      }
+    }
   }
 }

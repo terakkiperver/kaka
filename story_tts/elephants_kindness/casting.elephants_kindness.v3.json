@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "language_code": "en",
+    "model_id": "eleven_v3",
+    "read_aloud_style": "calm",
+    "gap_ms": 350,
+    "concurrency": 4,
+    "mode": "single_narrator",
+    "output": "story_tts/elephants_kindness/elephants_kindness_v3.mp3"
+  },
+  "voices": {
+    "Anlatıcı": {
+      "role": "narrator",
+      "gender": "male",
+      "voice_id": "pqHfZKP75CvOlQylNhV4",
+      "source_key": "PREMADE_NARRATOR_EN_BEN",
+      "voice_settings": {
+        "stability": 0.35,
+        "style": 0,
+        "speed": 0.8,
+        "similarity_boost": 0.75,
+        "use_speaker_boost": true
+      }
+    }
+  },
+  "script": [
+    {
+      "idx": 1,
+      "speaker": "Anlatıcı",
+      "text": "[calm] Elephant was invited for tea at the Sloth's house, on a gloomy, rainy day. Sloth let out a sigh: [sad] \"When it's this cold and gray, sleep just won't come my way.\"\n\n[gentle] Later that day, Llama crossed paths with Owl, who was sitting beneath a tree. [bored] \"I'm ever so bored,\" Llama complained, \"Would you mind playing a game with me?\"\n\n[warmly] Owl taught him a game, and they had such fun together. [cheerfully] \"You see,\" said Owl, \"there's plenty to do, even in the cloudiest weather!\"\n\n[curious] Llama looked out through the window — Giraffe was passing by his door.\n\n[frustrated] She sighed and bent her long, long neck, this way and that: \"No umbrella is ever the right size for me. I'm soaked in the rain, and that's that!\"\n\n[determined] Right away, Llama rolled up his sleeves and got straight to work. He built his friend a super umbrella that broke every record for length.\n\n[joyful] \"This is perfect!\" Giraffe cried with joy. \"I'm saved at last — no more getting soaked in the rain!\"\n\n[happy] Giraffe strolled along, enjoying her super umbrella, hopping and skipping through the puddles on the ground. Just then she heard a curious sound:\n\n[playfully] Splish, splash, splosh!\n\n[excited] Frog rode by on the crest of a wave — the pond had overflowed from the pouring rain.\n\n[helpful] Right away, Giraffe rolled up her sleeves and built a little pool inside Frog's home.\n\n[delighted] \"I love this pool!\" cried Frog with delight.\n\n[hurried] Frog hurried off to the market in a rush — there was no more of her favorite fly soup left at home. There she ran into Rabbit, and they began to chat. Her friend seemed a little sad somehow.\n\n[sad] \"I really miss the sunshine,\" said Rabbit. \"This gloomy weather darkens my heart.\" [reassuring] \"I'll paint you such a picture,\" Frog jumped in at once, \"you'll see — your sorrow will end, and your heart will glow again!\"\n\n[warmly] Frog and Rabbit went to show the painting to their very best friend, Elephant…\n\n[gentle] And along the way they gathered a lovely bouquet of beautiful flowers.\n\n[grateful] Elephant thanked them so much for the flowers, but then gazed up at the sky and sighed: [disappointed] \"I'd dreamed of a sunny picnic, but the rain still hasn't stopped.\"\n\n[thoughtful] Rabbit thought and thought, and scratched his head a bit, [excited] \"I've got it — I know just what to do!\" he cried.\n\n[quickly] Frog telephoned Giraffe… …who wrote a note and sent it to Llama.\n\n[calling out] Llama called out to Owl: \"Please spread the word to everyone — don't forget, all right?\"\n\n[whispers] Before long, everyone — except Elephant — had joined Rabbit's special plan.\n\n[cheerfully] Together they all went to Elephant's house. \"Let's have the picnic indoors!\" they said. Panda decorated the living room with flags, and Sloth spread rugs across the floor.\n\n[warmly] The friends had found new ways to show how much they cared for one another. But remember, it all…\n\n[gentle] …had begun by sharing the Elephant's kindness."
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "meta": {
+    "language_code": "tr",
+    "model_id": "eleven_multilingual_v2",
+    "read_aloud_style": "calm",
+    "gap_ms": 350,
+    "concurrency": 4,
+    "mode": "single_narrator",
+    "output": "story_tts/deniz_kiskanclik/deniz_kiskanclik_single_narrator.mp3"
+  },
+  "voices": {
+    "Anlatıcı": {
+      "role": "narrator",
+      "gender": "female",
+      "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+      "source_key": "PREMADE_NARRATOR_TR_MAYA",
+      "voice_settings": {
+        "stability": 0.6,
+        "style": 0.23,
+        "speed": 0.9,
+        "similarity_boost": 0.75,
+        "use_speaker_boost": true
+      }
+    },
+    "Anne": {
+      "role": "narrator",
+      "gender": "female",
+      "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+      "source_key": "PREMADE_NARRATOR_TR_MAYA",
+      "voice_settings": {
+        "stability": 0.6,
+        "style": 0.23,
+        "speed": 0.9,
+        "similarity_boost": 0.75,
+        "use_speaker_boost": true
+      }
+    },
+    "Deniz": {
+      "role": "narrator",
+      "gender": "female",
+      "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+      "source_key": "PREMADE_NARRATOR_TR_MAYA",
+      "voice_settings": {
+        "stability": 0.6,
+        "style": 0.23,
+        "speed": 0.9,
+        "similarity_boost": 0.75,
+        "use_speaker_boost": true
+      }
+    },
+    "Kaplumbağa": {
+      "role": "narrator",
+      "gender": "female",
+      "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+      "source_key": "PREMADE_NARRATOR_TR_MAYA",
+      "voice_settings": {
+        "stability": 0.6,
+        "style": 0.23,
+        "speed": 0.9,
+        "similarity_boost": 0.75,
+        "use_speaker_boost": true
+      }
+    }
+  },
+  "script": [
+    {
+      "idx": 1,
+      "speaker": "Anlatıcı",
+      "text": "Deniz, doğum günü için gelen yeni oyuncak trenini halının üzerine kurmuştu. Tam çalıştıracakken küçük kardeşi Lina koşarak içeri girdi ve trenin en sevdiği vagonunu kapıp kaçtı."
+    },
+    {
+      "idx": 2,
+      "speaker": "Anlatıcı",
+      "text": "O sırada annesi salona girdi."
+    },
+    {
+      "idx": 3,
+      "speaker": "Anne",
+      "text": "Aman ne güzel olmuş Lina, bak vagonu nasıl da taşıyorsun!"
+    },
+    {
+      "idx": 4,
+      "speaker": "Anlatıcı",
+      "text": "Deniz birden içinde bir şeyin sıkıştığını hissetti. Annesi neden hep Lina'ya gülümsüyordu? Öfkeyle ayağa kalkarken trenin rayına bastı ve raylar paramparça oldu."
+    },
+    {
+      "idx": 5,
+      "speaker": "Anne",
+      "text": "Deniz!"
+    },
+    {
+      "idx": 6,
+      "speaker": "Anlatıcı",
+      "text": "Deniz trenin kırıldığını ve herkesin ona baktığını fark edince utandı. Sonra göğsünde tuhaf, ekşi bir his büyüdü. Karnı düğümlendi, yüzü yandı, gözleri doldu. Hemen koridora doğru koştu. Boy aynasının önünden geçerken aniden durdu. Daha önce kendisini hiç böyle görmemişti. Yüzü asık, kaşları çatık, gözleri kıskançlıkla parlıyordu."
+    },
+    {
+      "idx": 7,
+      "speaker": "Deniz",
+      "text": "Bu ben değilim."
+    },
+    {
+      "idx": 8,
+      "speaker": "Anlatıcı",
+      "text": "Diyerek hıçkırdı. Arka kapıdan çıkarak bahçeye fırladı ve kendini yere attı. Gözyaşları yanaklarından süzülürken yerde debeleniyordu."
+    },
+    {
+      "idx": 9,
+      "speaker": "Kaplumbağa",
+      "text": "Bu gürültü de ne?"
+    },
+    {
+      "idx": 10,
+      "speaker": "Anlatıcı",
+      "text": "Deniz başını kaldırıp baktığında, çiçeklerin arasından usul usul yaklaşan Kaplumbağa'yı fark etti. Kirli elleriyle yüzündeki yaşları sildi."
+    },
+    {
+      "idx": 11,
+      "speaker": "Deniz",
+      "text": "Benden korkmuyor musun? Bu halimden yani?"
+    },
+    {
+      "idx": 12,
+      "speaker": "Kaplumbağa",
+      "text": "Sen Deniz'sin. Seni tanıyorum."
+    },
+    {
+      "idx": 13,
+      "speaker": "Deniz",
+      "text": "Ama ben şimdi çok kötü bir şey hissediyorum."
+    },
+    {
+      "idx": 14,
+      "speaker": "Kaplumbağa",
+      "text": "Biraz da kirlisin."
+    },
+    {
+      "idx": 15,
+      "speaker": "Deniz",
+      "text": "Bunu sen mi söylüyorsun?"
+    },
+    {
+      "idx": 16,
+      "speaker": "Anlatıcı",
+      "text": "Dedi Deniz, onun çamurlu kabuğunu göstererek. İkisi de aynı anda gülmeye başladı."
+    },
+    {
+      "idx": 17,
+      "speaker": "Kaplumbağa",
+      "text": "Peki, sorunun nedir tam olarak?"
+    },
+    {
+      "idx": 18,
+      "speaker": "Anlatıcı",
+      "text": "Deniz burnunu çekti ve anlatmaya başladı."
+    },
+    {
+      "idx": 19,
+      "speaker": "Deniz",
+      "text": "Annem Lina'ya gülümsedi. Bana değil. İçimde ekşi bir şey büyüdü ve ben... ben treni kırdım. Aynada kendimi tanıyamadım. Aynada gördüğüm başkasıydı."
+    },
+    {
+      "idx": 20,
+      "speaker": "Kaplumbağa",
+      "text": "Aynada gördüğün sensin. İçinde kıskançlık duygusu büyüyen bir Deniz."
+    },
+    {
+      "idx": 21,
+      "speaker": "Deniz",
+      "text": "Kıskançlık mı? Bu nedir?"
+    },
+    {
+      "idx": 22,
+      "speaker": "Kaplumbağa",
+      "text": "Kıskançlık, sevdiğin birinin ilgisini başkasıyla paylaşmak zorunda kaldığında ortaya çıkan bir duygudur. Onu göremeyiz ama hissederiz."
+    },
+    {
+      "idx": 23,
+      "speaker": "Deniz",
+      "text": "Onu hiç sevmedim. İçimi ekşitiyor."
+    },
+    {
+      "idx": 24,
+      "speaker": "Kaplumbağa",
+      "text": "Kıskandığında vücudunda bazı değişiklikler olabilir. Karnın düğümlenebilir, yüzün yanabilir, göğsünde sıkışma hissedebilirsin."
+    },
+    {
+      "idx": 25,
+      "speaker": "Deniz",
+      "text": "Lina benim oyuncağımı aldığında ya da annem ona daha çok gülümsediğinde öyle oluyorum. Ama bu durumdan hoşlanmıyorum."
+    },
+    {
+      "idx": 26,
+      "speaker": "Kaplumbağa",
+      "text": "Memnun olmadığımız duyguları engelleyemeyiz. Onlar bizim bir parçamız. Ama tüm duygularımız aynı değildir. Örneğin neşe ve merak, kıskançlıktan farklıdır."
+    },
+    {
+      "idx": 27,
+      "speaker": "Anlatıcı",
+      "text": "Deniz başını salladı."
+    },
+    {
+      "idx": 28,
+      "speaker": "Deniz",
+      "text": "Evet, neşe ve merak bize kendimizi iyi hissettiren duygular."
+    },
+    {
+      "idx": 29,
+      "speaker": "Anlatıcı",
+      "text": "Babası ve Lina ile birlikte müzeyi ziyaret ettikleri günü hatırlayınca gülümsedi."
+    },
+    {
+      "idx": 30,
+      "speaker": "Kaplumbağa",
+      "text": "Biliyor musun, ben de bazen kötü bir şey hissedince kabuğuma çekilirim. İçeride biraz beklerim, sonra kendimi daha hazır hissedince tekrar dışarı çıkarım."
+    },
+    {
+      "idx": 31,
+      "speaker": "Deniz",
+      "text": "Kabuğun olması güzel olmalı. Kötü hissettiğinde saklanabiliyorsun."
+    },
+    {
+      "idx": 32,
+      "speaker": "Kaplumbağa",
+      "text": "Saklanmak için değil. Sakinleşmek için. Sonra her zaman geri çıkarım."
+    },
+    {
+      "idx": 33,
+      "speaker": "Anlatıcı",
+      "text": "Deniz bunu düşününce rahatladı."
+    },
+    {
+      "idx": 34,
+      "speaker": "Kaplumbağa",
+      "text": "Sırt üstü uzanır mısın?"
+    },
+    {
+      "idx": 35,
+      "speaker": "Anlatıcı",
+      "text": "Deniz sırt üstü uzandı. Güneş'in sıcaklığını yüzünde hissetti."
+    },
+    {
+      "idx": 36,
+      "speaker": "Kaplumbağa",
+      "text": "Şimdi derin bir nefes al."
+    },
+    {
+      "idx": 37,
+      "speaker": "Anlatıcı",
+      "text": "Deniz derin bir nefes aldı ve nefesini yavaşça verdiğinde içindeki ekşi hissin hafiflediğini fark etti."
+    },
+    {
+      "idx": 38,
+      "speaker": "Kaplumbağa",
+      "text": "Kendini daha iyi hissediyor musun?"
+    },
+    {
+      "idx": 39,
+      "speaker": "Anlatıcı",
+      "text": "Kendini daha iyi hisseden Deniz başını salladı."
+    },
+    {
+      "idx": 40,
+      "speaker": "Kaplumbağa",
+      "text": "Bazen birinin senden daha iyi yaptığı bir şey oluyor mu?"
+    },
+    {
+      "idx": 41,
+      "speaker": "Anlatıcı",
+      "text": "Deniz düşündü."
+    },
+    {
+      "idx": 42,
+      "speaker": "Deniz",
+      "text": "Lina benden daha güzel resim yapıyor. Bunu gördüğümde içim cız ediyor."
+    },
+    {
+      "idx": 43,
+      "speaker": "Kaplumbağa",
+      "text": "İşte o his de kıskançlık. Ama biliyor musun, Lina senin kuleleri ne kadar yüksek yaptığına hayran kalıyor."
+    },
+    {
+      "idx": 44,
+      "speaker": "Deniz",
+      "text": "Gerçekten mi?"
+    },
+    {
+      "idx": 45,
+      "speaker": "Kaplumbağa",
+      "text": "Bazen başkalarının da bizi kıskandığını fark etmeyiz."
+    },
+    {
+      "idx": 46,
+      "speaker": "Deniz",
+      "text": "Peki bu duyguyu ne yapacağım?"
+    },
+    {
+      "idx": 47,
+      "speaker": "Kaplumbağa",
+      "text": "Önce onu tanıyacaksın. Sonra kendine şunu hatırlatacaksın: Annenin Lina'ya gülümsemesi, seni daha az sevdiği anlamına gelmez. Sevgi, paylaştıkça azalmaz."
+    },
+    {
+      "idx": 48,
+      "speaker": "Deniz",
+      "text": "Yani annemde herkese yetecek kadar sevgi var, öyle mi?"
+    },
+    {
+      "idx": 49,
+      "speaker": "Kaplumbağa",
+      "text": "Kesinlikle öyle. Tıpkı Güneş'in herkesi aynı anda ısıtması gibi."
+    },
+    {
+      "idx": 50,
+      "speaker": "Deniz",
+      "text": "Hissettiğim duyguların tümü, benim ben olmamı sağlıyor, değil mi?"
+    },
+    {
+      "idx": 51,
+      "speaker": "Kaplumbağa",
+      "text": "Çok doğru. Bu arada şimdi, annenin buraya doğru geldiğini hissediyorum."
+    },
+    {
+      "idx": 52,
+      "speaker": "Deniz",
+      "text": "Bunu nasıl anladın?"
+    },
+    {
+      "idx": 53,
+      "speaker": "Kaplumbağa",
+      "text": "Şunu sakın unutma: Hoşuna gitmeyen duyguları yok edemezsin ama onlarla nasıl başa çıkacağını öğrenebilirsin. Seni mutlu eden güzel duyguları da büyütebilirsin."
+    },
+    {
+      "idx": 54,
+      "speaker": "Anlatıcı",
+      "text": "Deniz'in annesi şefkatle yanına geldi."
+    },
+    {
+      "idx": 55,
+      "speaker": "Anne",
+      "text": "Hâlâ üzgün müsün?"
+    },
+    {
+      "idx": 56,
+      "speaker": "Deniz",
+      "text": "Lina'ya gülümsediğinde içimde ekşi bir şey hissettim. Treni kırdığım için özür dilerim."
+    },
+    {
+      "idx": 57,
+      "speaker": "Anne",
+      "text": "Tren önemli değil. Ben senin üzülmenden korktum. Lina'ya gülümsedim ama biliyor musun, kalbimde sana da aynı büyüklükte bir yer var. Sevgi bölünmez, çoğalır."
+    },
+    {
+      "idx": 58,
+      "speaker": "Deniz",
+      "text": "Kıskançlık da bir duygu, değil mi?"
+    },
+    {
+      "idx": 59,
+      "speaker": "Anne",
+      "text": "Evet. Tıpkı neşe, üzüntü ya da merak gibi. Hepsi seni sen yapan şeyler."
+    },
+    {
+      "idx": 60,
+      "speaker": "Anlatıcı",
+      "text": "Sonra çimlere Deniz'in yanına oturdu, başını okşadı ve ona sımsıkı sarıldı."
+    },
+    {
+      "idx": 61,
+      "speaker": "Deniz",
+      "text": "Duygularımızı tanıyıp onlara göre davranabiliriz."
+    },
+    {
+      "idx": 62,
+      "speaker": "Anlatıcı",
+      "text": "Dedi Deniz annesine ve gülmeye başladı."
+    },
+    {
+      "idx": 63,
+      "speaker": "Anne",
+      "text": "Neden gülüyorsun?"
+    },
+    {
+      "idx": 64,
+      "speaker": "Deniz",
+      "text": "Şu an içimde harika bir his var."
+    },
+    {
+      "idx": 65,
+      "speaker": "Anne",
+      "text": "Ben de seni çok seviyorum."
+    },
+    {
+      "idx": 66,
+      "speaker": "Deniz",
+      "text": "Kaplumbağa'yı da çok seviyorum."
+    },
+    {
+      "idx": 67,
+      "speaker": "Anlatıcı",
+      "text": "Kaplumbağa o sırada çoktan çiçeklerin arasına doğru, usul usul gitmiş bile..."
+    }
+  ]
+}

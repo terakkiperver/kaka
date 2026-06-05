@@ -10,9 +10,15 @@ interface Props {
   onPress: () => void;
   style?: ViewStyle;
   selected?: boolean;
+  accessibilityLabel?: string;
 }
 
-export default function AnimatedMenuButton({ onPress, style, selected = false }: Props) {
+export default function AnimatedMenuButton({
+  onPress,
+  style,
+  selected = false,
+  accessibilityLabel,
+}: Props) {
   const anim = useRef(new Animated.Value(selected ? 1 : 0)).current;
 
   useEffect(() => {
@@ -46,6 +52,8 @@ export default function AnimatedMenuButton({ onPress, style, selected = false }:
       onPressIn={handlePressIn}
       onPressOut={handlePressOut}
       activeOpacity={1}
+      accessibilityRole="button"
+      accessibilityLabel={accessibilityLabel}
       style={[styles.container, style]}
     >
       {/* Shadow layer — fixed */}

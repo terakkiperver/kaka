@@ -1,0 +1,4 @@
+TURKCE5	67890dc7af8b4d3a98e628bd5bd8a0e3	langs=['tr']	likes=0	tasks=1837	visibility=public
+haji	907b3452f0354225b9b20cf410cfd4a8	langs=['tr']	likes=0	tasks=1105	visibility=public
+Recep Tayyip Erdoğan 	b9b93c3896624637aa0fbaa764ba9667	langs=['tr']	likes=10	tasks=12252	visibility=public
+TÜRKÇE ERKEK SES	241fac3c0dd14046a1f31816d9cdcc6d	langs=['tr']	likes=1	tasks=1347	visibility=public

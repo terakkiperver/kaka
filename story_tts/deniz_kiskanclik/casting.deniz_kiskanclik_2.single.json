@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "language_code": "tr",
+    "model_id": "eleven_multilingual_v2",
+    "read_aloud_style": "calm",
+    "gap_ms": 350,
+    "concurrency": 4,
+    "mode": "single_narrator",
+    "output": "story_tts/deniz_kiskanclik/deniz_kiskanclik_2_single_narrator.mp3"
+  },
+  "voices": {
+    "Anlatıcı": {
+      "role": "narrator",
+      "gender": "female",
+      "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+      "source_key": "PREMADE_NARRATOR_TR_MAYA",
+      "voice_settings": {
+        "stability": 0.6,
+        "style": 0.23,
+        "speed": 0.9,
+        "similarity_boost": 0.75,
+        "use_speaker_boost": true
+      }
+    }
+  },
+  "script": [
+    {
+      "idx": 1,
+      "speaker": "Anlatıcı",
+      "text": "Deniz, doğum günü için gelen yeni oyuncak trenini halının üzerine kurmuştu. Tam çalıştıracakken küçük kardeşi Lina koşarak içeri girdi ve trenin en sevdiği vagonunu kapıp kaçtı.\nO sırada annesi salona girdi. \"Aman ne güzel olmuş Lina, bak vagonu nasıl da taşıyorsun!\" dedi gülümseyerek.\nDeniz birden içinde bir şeyin sıkıştığını hissetti. Annesi neden hep Lina'ya gülümsüyordu? Öfkeyle ayağa kalkarken trenin rayına bastı ve raylar paramparça oldu.\nAnnesi, \"Deniz!\" dedi şaşkınlıkla.\nDeniz trenin kırıldığını ve herkesin ona baktığını fark edince utandı. Sonra göğsünde tuhaf, ekşi bir his büyüdü. Karnı düğümlendi, yüzü yandı, gözleri doldu. Hemen koridora doğru koştu.\nBoy aynasının önünden geçerken aniden durdu. Daha önce kendisini hiç böyle görmemişti. Yüzü asık, kaşları çatık, gözleri kıskançlıkla parlıyordu. \"Bu ben değilim,\" diyerek hıçkırdı. Arka kapıdan çıkarak bahçeye fırladı ve kendini yere attı. Gözyaşları yanaklarından süzülürken yerde debeleniyordu.\n\"Bu gürültü de ne?\" diye sordu bir ses sakince.\nDeniz başını kaldırıp baktığında, çiçeklerin arasından usul usul yaklaşan Kaplumbağa'yı fark etti.\nKirli elleriyle yüzündeki yaşları sildi. \"Benden korkmuyor musun?\" diye sordu. \"Bu halimden yani?\"\nKaplumbağa, \"Sen Deniz'sin. Seni tanıyorum,\" dedi.\n\"Ama ben şimdi çok kötü bir şey hissediyorum,\" diye homurdandı Deniz.\nKaplumbağa, \"Biraz da kirlisin,\" dedi.\n\"Bunu sen mi söylüyorsun?\" dedi Deniz onun çamurlu kabuğunu göstererek.\nİkisi de aynı anda gülmeye başladı.\nKaplumbağa, \"Peki, sorunun nedir tam olarak?\" diye sordu.\nDeniz burnunu çekti ve anlatmaya başladı. \"Annem Lina'ya gülümsedi. Bana değil. İçimde ekşi bir şey büyüdü ve ben... ben treni kırdım. Aynada kendimi tanıyamadım. Aynada gördüğüm başkasıydı.\"\nKaplumbağa, \"Aynada gördüğün sensin. İçinde kıskançlık duygusu büyüyen bir Deniz,\" dedi.\n\"Kıskançlık mı?\" dedi Deniz. \"Bu nedir?\"\n\"Kıskançlık, sevdiğin birinin ilgisini başkasıyla paylaşmak zorunda kaldığında ortaya çıkan bir duygudur,\" diye açıkladı Kaplumbağa. \"Onu göremeyiz ama hissederiz.\"\n\"Onu hiç sevmedim,\" dedi Deniz. \"İçimi ekşitiyor.\"\nKaplumbağa anlatmaya devam etti: \"Kıskandığında vücudunda bazı değişiklikler olabilir. Karnın düğümlenebilir, yüzün yanabilir, göğsünde sıkışma hissedebilirsin.\"\n\"Lina benim oyuncağımı aldığında ya da annem ona daha çok gülümsediğinde öyle oluyorum,\" dedi Deniz. \"Ama bu durumdan hoşlanmıyorum.\"\nKaplumbağa devam etti: \"Memnun olmadığımız duyguları engelleyemeyiz. Onlar bizim bir parçamız. Ama tüm duygularımız aynı değildir. Örneğin neşe ve merak, kıskançlıktan farklıdır.\"\nDeniz başını salladı. \"Evet, neşe ve merak bize kendimizi iyi hissettiren duygular.\" Babası ve Lina ile birlikte müzeyi ziyaret ettikleri günü hatırlayınca gülümsedi.\nKaplumbağa devam etti: \"Biliyor musun, ben de bazen kötü bir şey hissedince kabuğuma çekilirim. İçeride biraz beklerim, sonra kendimi daha hazır hissedince tekrar dışarı çıkarım.\"\n\"Kabuğun olması güzel olmalı,\" dedi Deniz. \"Kötü hissettiğinde saklanabiliyorsun.\"\n\"Saklanmak için değil,\" dedi Kaplumbağa gülümseyerek. \"Sakinleşmek için. Sonra her zaman geri çıkarım.\"\nDeniz bunu düşününce rahatladı. \"Sırt üstü uzanır mısın?\" dedi Kaplumbağa.\nDeniz sırt üstü uzandı. Güneş'in sıcaklığını yüzünde hissetti.\n\"Şimdi derin bir nefes al,\" dedi Kaplumbağa.\nDeniz derin bir nefes aldı ve nefesini yavaşça verdiğinde içindeki ekşi hissin hafiflediğini fark etti.\n\"Kendini daha iyi hissediyor musun?\" diye sordu Kaplumbağa.\nKendini daha iyi hisseden Deniz başını salladı.\nKaplumbağa, \"Bazen birinin senden daha iyi yaptığı bir şey oluyor mu?\" diye sordu yavaşça.\nDeniz düşündü. \"Lina benden daha güzel resim yapıyor. Bunu gördüğümde içim cız ediyor.\"\n\"İşte o his de kıskançlık,\" dedi Kaplumbağa. \"Ama biliyor musun, Lina senin kuleleri ne kadar yüksek yaptığına hayran kalıyor.\"\nDeniz şaşırdı. \"Gerçekten mi?\"\n\"Bazen başkalarının da bizi kıskandığını fark etmeyiz,\" dedi Kaplumbağa.\n\"Peki bu duyguyu ne yapacağım?\" diye sordu Deniz.\n\"Önce onu tanıyacaksın,\" dedi Kaplumbağa. \"Sonra kendine şunu hatırlatacaksın: Annenin Lina'ya gülümsemesi, seni daha az sevdiği anlamına gelmez. Sevgi, paylaştıkça azalmaz.\"\n\"Yani annemde herkese yetecek kadar sevgi var, öyle mi?\" diye sordu Deniz.\n\"Kesinlikle öyle,\" diye onayladı Kaplumbağa. \"Tıpkı Güneş'in herkesi aynı anda ısıtması gibi.\"\nDeniz, \"Hissettiğim duyguların tümü, benim ben olmamı sağlıyor, değil mi?\" dedi.\n\"Çok doğru,\" dedi Kaplumbağa. \"Bu arada şimdi, annenin buraya doğru geldiğini hissediyorum.\"\n\"Bunu nasıl anladın?\" diye sordu Deniz arkasına dönüp bakarken.\nKaplumbağa, Deniz'e gülümsedi: \"Şunu sakın unutma: Hoşuna gitmeyen duyguları yok edemezsin ama onlarla nasıl başa çıkacağını öğrenebilirsin. Seni mutlu eden güzel duyguları da büyütebilirsin.\"\nDeniz'in annesi şefkatle yanına geldi. \"Hâlâ üzgün müsün?\" diye sordu.\nDeniz çekinerek gülümsedi: \"Lina'ya gülümsediğinde içimde ekşi bir şey hissettim. Treni kırdığım için özür dilerim.\"\n\"Tren önemli değil,\" dedi annesi. \"Ben senin üzülmenden korktum.\" Sonra ekledi: \"Lina'ya gülümsedim ama biliyor musun, kalbimde sana da aynı büyüklükte bir yer var. Sevgi bölünmez, çoğalır.\"\n\"Kıskançlık da bir duygu, değil mi?\" diye sordu Deniz.\n\"Evet,\" diye cevap verdi annesi. \"Tıpkı neşe, üzüntü ya da merak gibi. Hepsi seni sen yapan şeyler.\" Sonra çimlere Deniz'in yanına oturdu, başını okşadı ve ona sımsıkı sarıldı.\n\"Duygularımızı tanıyıp onlara göre davranabiliriz,\" dedi Deniz annesine ve gülmeye başladı.\n\"Neden gülüyorsun?\" diye sordu annesi.\n\"Şu an içimde harika bir his var,\" dedi Deniz.\nAnnesi, \"Ben de seni çok seviyorum,\" diye fısıldadı kulağına.\n\"Kaplumbağa'yı da çok seviyorum,\" dedi Deniz.\nKaplumbağa o sırada çoktan çiçeklerin arasına doğru, usul usul gitmiş bile..."
+    }
+  ]
+}

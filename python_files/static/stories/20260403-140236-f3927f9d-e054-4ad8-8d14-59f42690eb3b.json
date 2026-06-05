@@ -1,0 +1,313 @@
+{
+  "story_id": "f3927f9d-e054-4ad8-8d14-59f42690eb3b",
+  "profile_id": "mock-venus-001",
+  "story_text": "Había una vez, en un lejano reino llamado el Reino de los Sueños, una joven llamada Venus. Venus vivía con su madrastra y dos hermanastras que siempre le daban muchas tareas y nunca la dejaban jugar. Ellas no eran justas con Venus y, a menudo, se reían de su viejo vestido, que estaba lleno de remiendos.\n\nUn día, llegó una invitación mágica al castillo del Rey Estrella. El rey había decidido organizar un gran baile y todas las jóvenes del reino estaban invitadas. Venus soñaba con ir al baile y ver el brillo de las estrellas desde cerca, pero su madrastra dijo que solo sus hijas podían asistir.\n\nLa noche del baile, Venus sintió tristeza. Mientras sus hermanastras se preparaban, Venus fue al jardín, donde siempre encontraba consuelo entre las flores. \n\nDe repente, una suave brisa levantó una nube de polvo dorado y apareció un hada con alas brillantes.\n\n\"Hola, Venus,\" dijo el hada con una sonrisa dulce. \"Soy tu Hada Madrina. Sé cuánto deseas ir al baile.\"\n\nVenus la miró asombrada. \"¿Cómo voy a ir? No tengo un vestido bonito ni un carruaje.\"\n\nEl Hada Madrina agitó su varita mágica y, de pronto, el vestido viejo de Venus se transformó en uno de seda azul con destellos de luz. En sus pies había zapatos de cristal que brillaban como estrellitas. Al lado, una calabaza se convirtió en un bello carruaje dorado con cuatro caballos blancos.\n\n\"Pero, recuerda,\" advirtió el hada, \"debes volver antes de medianoche. Cuando el reloj dé las doce, todo volverá a ser como antes.\"\n\nVenus asintió emocionada. Pronto llegó al castillo donde el baile ya había comenzado. Las paredes brillaban gracias a las estrellas que estaban tan cerca. Venus danzó felizmente y todos se maravillaron al verla. Pero lo que más la emocionó fue ver cómo, al girar, las estrellas parecían bailar con ella.\n\nA medida que la noche pasaba, Venus se sintió parte de un sueño maravilloso. Sin embargo, mientras bailaba con el príncipe Estrella, escuchó las campanadas del reloj. Eran las doce menos cinco. Venus recordó la advertencia del Hada Madrina. Con un \"¡lo siento!\" apresurado, salió corriendo del castillo.\n\nMientras corría, uno de sus zapatos de cristal se soltó, pero no tuvo tiempo de recogerlo. Al llegar a casa, toda la magia había desaparecido y Venus estaba de nuevo con su viejo vestido, pero con el corazón lleno de felicidad y esperanza.\n\nAl día siguiente, el príncipe Estrella llegó al pueblo llevando el zapato de cristal que Venus había perdido. Iba casa por casa, buscándola. Cuando llegó a casa de Venus, sus hermanastras intentaron probarse el zapato, pero no les quedaba.\n\nFinalmente, Venus fue llamada. El príncipe le colocó el zapato y, ¡ajústó a la perfección! Las hermanastras quedaron asombradas, y la madrastra no pudo creerlo.\n\nEl príncipe sonrió a Venus y le dijo: \"Sabía que encontraría a la estrella que iluminó mi noche. ¿Venus, me acompañarías al reino de las estrellas?\"\n\nVenus asintió con una gran sonrisa. Así, Venus se mudó al castillo del príncipe Estrella, donde siempre jugaba y bailaba bajo la luz de las estrellas.\n\nY todos aprendieron que, en el Reino de los Sueños, la bondad y el amor siempre tienen un lugar especial.\n\nDesde entonces, Venus vivió feliz, rodeada de cariño y magia, con el corazón lleno de sueños que solo crecen y nunca se apagan.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-03T14:02:36.226976+00:00",
+  "generation_origin": "modifiye",
+  "title": "El Baile de Venus en el Reino de los Sueños",
+  "preference_snapshot": {
+    "main_purpose": "Customize: cinderella",
+    "concept_value": null,
+    "foreign_words": "none",
+    "favorites": [],
+    "perspective": "third_person",
+    "length": "medium"
+  },
+  "diagnostic_id": "6aa5f004",
+  "static_file_stem": "20260403-140236-f3927f9d-e054-4ad8-8d14-59f42690eb3b",
+  "story_text_url": "http://192.168.1.209:8083/story-text/20260403-140236-f3927f9d-e054-4ad8-8d14-59f42690eb3b.txt",
+  "story_text_filename": "20260403-140236-f3927f9d-e054-4ad8-8d14-59f42690eb3b.txt",
+  "prompt_filename": "20260403-140236-f3927f9d-e054-4ad8-8d14-59f42690eb3b.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260403-140236-f3927f9d-e054-4ad8-8d14-59f42690eb3b.jpg",
+  "audio_filename": "20260403-140236-f3927f9d-e054-4ad8-8d14-59f42690eb3b.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a94c740/dEDjrjw5Z3bGDcIBgphPt.jpg",
+  "audio_timeline": [
+    {
+      "text": "Había una vez, en un lejano reino llamado el Reino de los Sueños, una joven llamada Venus.",
+      "startMs": 0,
+      "endMs": 8102,
+      "index": 0
+    },
+    {
+      "text": "Venus vivía con su madrastra y dos hermanastras que siempre le daban muchas tareas y nunca la dejaban jugar.",
+      "startMs": 8102,
+      "endMs": 16989,
+      "index": 1
+    },
+    {
+      "text": "Ellas no eran justas con Venus y, a menudo, se reían de su viejo vestido, que estaba lleno de remiendos.",
+      "startMs": 16989,
+      "endMs": 26546,
+      "index": 2
+    },
+    {
+      "text": "Un día, llegó una invitación mágica al castillo del Rey Estrella.",
+      "startMs": 26546,
+      "endMs": 31809,
+      "index": 3
+    },
+    {
+      "text": "El rey había decidido organizar un gran baile y todas las jóvenes del reino estaban invitadas.",
+      "startMs": 31809,
+      "endMs": 39311,
+      "index": 4
+    },
+    {
+      "text": "Venus soñaba con ir al baile y ver el brillo de las estrellas desde cerca, pero su madrastra dijo que solo sus hijas podían asistir.",
+      "startMs": 39311,
+      "endMs": 51037,
+      "index": 5
+    },
+    {
+      "text": "La noche del baile, Venus sintió tristeza.",
+      "startMs": 51037,
+      "endMs": 54453,
+      "index": 6
+    },
+    {
+      "text": "Mientras sus hermanastras se preparaban, Venus fue al jardín, donde siempre encontraba consuelo entre las flores.",
+      "startMs": 54453,
+      "endMs": 62093,
+      "index": 7
+    },
+    {
+      "text": "De repente, una suave brisa levantó una nube de polvo dorado y apareció un hada con alas brillantes.",
+      "startMs": 62093,
+      "endMs": 70588,
+      "index": 8
+    },
+    {
+      "text": "\"Hola, Venus,\"",
+      "startMs": 70588,
+      "endMs": 71788,
+      "index": 9
+    },
+    {
+      "text": "dijo el hada con una sonrisa dulce.",
+      "startMs": 71788,
+      "endMs": 75135,
+      "index": 10
+    },
+    {
+      "text": "\"Soy tu Hada Madrina.",
+      "startMs": 75135,
+      "endMs": 77235,
+      "index": 11
+    },
+    {
+      "text": "Sé cuánto deseas ir al baile.\"",
+      "startMs": 77235,
+      "endMs": 80259,
+      "index": 12
+    },
+    {
+      "text": "Venus la miró asombrada.",
+      "startMs": 80259,
+      "endMs": 82221,
+      "index": 13
+    },
+    {
+      "text": "\"¿Cómo voy a ir?",
+      "startMs": 82221,
+      "endMs": 84321,
+      "index": 14
+    },
+    {
+      "text": "No tengo un vestido bonito ni un carruaje.\"",
+      "startMs": 84321,
+      "endMs": 88268,
+      "index": 15
+    },
+    {
+      "text": "El Hada Madrina agitó su varita mágica y, de pronto, el vestido viejo de Venus se transformó en uno de seda azul con destellos de luz.",
+      "startMs": 88268,
+      "endMs": 100525,
+      "index": 16
+    },
+    {
+      "text": "En sus pies había zapatos de cristal que brillaban como estrellitas.",
+      "startMs": 100525,
+      "endMs": 105719,
+      "index": 17
+    },
+    {
+      "text": "Al lado, una calabaza se convirtió en un bello carruaje dorado con cuatro caballos blancos.",
+      "startMs": 105719,
+      "endMs": 112829,
+      "index": 18
+    },
+    {
+      "text": "\"Pero, recuerda,\"",
+      "startMs": 112829,
+      "endMs": 114029,
+      "index": 19
+    },
+    {
+      "text": "advirtió el hada, \"debes volver antes de medianoche.",
+      "startMs": 114029,
+      "endMs": 118045,
+      "index": 20
+    },
+    {
+      "text": "Cuando el reloj dé las doce, todo volverá a ser como antes.\"",
+      "startMs": 118045,
+      "endMs": 123908,
+      "index": 21
+    },
+    {
+      "text": "Venus asintió emocionada.",
+      "startMs": 123908,
+      "endMs": 125408,
+      "index": 22
+    },
+    {
+      "text": "Pronto llegó al castillo donde el baile ya había comenzado.",
+      "startMs": 125408,
+      "endMs": 130140,
+      "index": 23
+    },
+    {
+      "text": "Las paredes brillaban gracias a las estrellas que estaban tan cerca.",
+      "startMs": 130140,
+      "endMs": 135334,
+      "index": 24
+    },
+    {
+      "text": "Venus danzó felizmente y todos se maravillaron al verla.",
+      "startMs": 135334,
+      "endMs": 139604,
+      "index": 25
+    },
+    {
+      "text": "Pero lo que más la emocionó fue ver cómo, al girar, las estrellas parecían bailar con ella.",
+      "startMs": 139604,
+      "endMs": 147706,
+      "index": 26
+    },
+    {
+      "text": "A medida que la noche pasaba, Venus se sintió parte de un sueño maravilloso.",
+      "startMs": 147706,
+      "endMs": 154354,
+      "index": 27
+    },
+    {
+      "text": "Sin embargo, mientras bailaba con el príncipe Estrella, escuchó las campanadas del reloj.",
+      "startMs": 154354,
+      "endMs": 160609,
+      "index": 28
+    },
+    {
+      "text": "Eran las doce menos cinco.",
+      "startMs": 160609,
+      "endMs": 163032,
+      "index": 29
+    },
+    {
+      "text": "Venus recordó la advertencia del Hada Madrina.",
+      "startMs": 163032,
+      "endMs": 166379,
+      "index": 30
+    },
+    {
+      "text": "Con un \"¡lo siento!\"",
+      "startMs": 166379,
+      "endMs": 168479,
+      "index": 31
+    },
+    {
+      "text": "apresurado, salió corriendo del castillo.",
+      "startMs": 168479,
+      "endMs": 170972,
+      "index": 32
+    },
+    {
+      "text": "Mientras corría, uno de sus zapatos de cristal se soltó, pero no tuvo tiempo de recogerlo.",
+      "startMs": 170972,
+      "endMs": 178612,
+      "index": 33
+    },
+    {
+      "text": "Al llegar a casa, toda la magia había desaparecido y Venus estaba de nuevo con su viejo vestido, pero con el corazón lleno de felicidad y esperanza.",
+      "startMs": 178612,
+      "endMs": 191331,
+      "index": 34
+    },
+    {
+      "text": "Al día siguiente, el príncipe Estrella llegó al pueblo llevando el zapato de cristal que Venus había perdido.",
+      "startMs": 191331,
+      "endMs": 199826,
+      "index": 35
+    },
+    {
+      "text": "Iba casa por casa, buscándola.",
+      "startMs": 199826,
+      "endMs": 202319,
+      "index": 36
+    },
+    {
+      "text": "Cuando llegó a casa de Venus, sus hermanastras intentaron probarse el zapato, pero no les quedaba.",
+      "startMs": 202319,
+      "endMs": 209959,
+      "index": 37
+    },
+    {
+      "text": "Finalmente, Venus fue llamada.",
+      "startMs": 209959,
+      "endMs": 211990,
+      "index": 38
+    },
+    {
+      "text": "El príncipe le colocó el zapato y, ¡ajústó a la perfección!",
+      "startMs": 211990,
+      "endMs": 217253,
+      "index": 39
+    },
+    {
+      "text": "Las hermanastras quedaron asombradas, y la madrastra no pudo creerlo.",
+      "startMs": 217253,
+      "endMs": 222054,
+      "index": 40
+    },
+    {
+      "text": "El príncipe sonrió a Venus y le dijo: \"Sabía que encontraría a la estrella que iluminó mi noche.",
+      "startMs": 222054,
+      "endMs": 230664,
+      "index": 41
+    },
+    {
+      "text": "¿Venus, me acompañarías al reino de las estrellas?\"",
+      "startMs": 230664,
+      "endMs": 234680,
+      "index": 42
+    },
+    {
+      "text": "Venus asintió con una gran sonrisa.",
+      "startMs": 234680,
+      "endMs": 237565,
+      "index": 43
+    },
+    {
+      "text": "Así, Venus se mudó al castillo del príncipe Estrella, donde siempre jugaba y bailaba bajo la luz de las estrellas.",
+      "startMs": 237565,
+      "endMs": 247052,
+      "index": 44
+    },
+    {
+      "text": "Y todos aprendieron que, en el Reino de los Sueños, la bondad y el amor siempre tienen un lugar especial.",
+      "startMs": 247052,
+      "endMs": 256539,
+      "index": 45
+    },
+    {
+      "text": "Desde entonces, Venus vivió feliz, rodeada de cariño y magia, con el corazón lleno de sueños que solo crecen y nunca se apagan.",
+      "startMs": 256539,
+      "endMs": 267504,
+      "index": 46
+    }
+  ],
+  "audio_duration_ms": 267504
+}

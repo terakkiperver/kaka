@@ -1,0 +1,184 @@
+{
+  "story_id": "84f6d9fb-0c92-4a92-a1a2-701e402b1799",
+  "profile_id": "mock-venus-001",
+  "story_text": "Benim adım Ece ve her akşam, annemle birlikte yatmaya hazırlanırım. Bir akşam, annem bana çok özel bir hikaye anlattı. Bu hikayeyi sizlerle paylaşmak istiyorum.\n\nBir zamanlar, küçük bir kasabada yaşayan bir sincap vardı. Adı Minik’ti ve çok sevimliydi. Her gün, ormanın içinde zıplayarak dolaşmaktan çok hoşlanırdı. Bir gün, Minik ormanda dolaşırken bir şey fark etti. Yağmur yağıyordu ve gökyüzü gri bulutlarla doluydu. Minik, “Ne kadar güzel bir gün!” diye düşündü. Çünkü yağmurla oynamayı çok severdi.\n\nMinik birdenbire bir ses duydu. Bu, minik bir kuştu. Kuş ıslanmış, kanatları titriyordu. Minik yanına gitti ve “Merhaba küçük kuş, sana nasıl yardımcı olabilirim?” diye sordu. Kuş üzgün bir şekilde, “Şu anda yuvama dönemiyorum, çünkü çok üşüyorum,” dedi.\n\nMinik biraz düşündü ve sonra parlak bir fikri oldu. “Gel, benimle birlikte büyük meşe ağacının altına gidelim. Orası kuru ve sıcak,” dedi. Kuş Minik’in teklifini kabul etti ve birlikte meşe ağacına gittiler. Orada, Minik kuşa sarıldı ve onu ısınmasına yardımcı oldu.\n\nYağmur durduğunda, kuş neşeyle kanatlarını çırptı. “Teşekkür ederim Minik, sen olmasaydın çok üşürdüm!” dedi. Minik gülümsedi, “Arkadaşlar birbirlerine yardım eder, değil mi?” dedi.\n\nBen de her gece Minik ve o minik kuş gibi iyi ve nazik olmayı düşünüyorum. Çünkü bu beni mutlu ediyor ve uyuduğumda tatlı rüyalar görmemi sağlıyor. Artık gözlerimi kapatıyorum ve yavaşça uykuya dalıyorum, biliyorum ki yarın yeni ve güzel bir gün olacak.\n\nİyi geceler, tatlı rüyalar!",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-03-20T21:22:38.232492+00:00",
+  "generation_origin": "sifirdan",
+  "diagnostic_id": "c4000818",
+  "static_file_stem": "20260320-212238-84f6d9fb-0c92-4a92-a1a2-701e402b1799",
+  "story_text_url": "http://10.12.247.252:8083/story-text/20260320-212238-84f6d9fb-0c92-4a92-a1a2-701e402b1799.txt",
+  "story_text_filename": "20260320-212238-84f6d9fb-0c92-4a92-a1a2-701e402b1799.txt",
+  "prompt_filename": "20260320-212238-84f6d9fb-0c92-4a92-a1a2-701e402b1799.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260320-212238-84f6d9fb-0c92-4a92-a1a2-701e402b1799.jpg",
+  "audio_filename": "20260320-212238-84f6d9fb-0c92-4a92-a1a2-701e402b1799.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a92f910/2yVOHGqnX_pZJFGK8yB4N.jpg",
+  "audio_timeline": [
+    {
+      "text": "Benim adım Ece ve her akşam, annemle birlikte yatmaya hazırlanırım.",
+      "startMs": 0,
+      "endMs": 5521,
+      "index": 0
+    },
+    {
+      "text": "Bir akşam, annem bana çok özel bir hikaye anlattı.",
+      "startMs": 5521,
+      "endMs": 10511,
+      "index": 1
+    },
+    {
+      "text": "Bu hikayeyi sizlerle paylaşmak istiyorum.",
+      "startMs": 10511,
+      "endMs": 13298,
+      "index": 2
+    },
+    {
+      "text": "Bir zamanlar, küçük bir kasabada yaşayan bir sincap vardı.",
+      "startMs": 13298,
+      "endMs": 18288,
+      "index": 3
+    },
+    {
+      "text": "Adı Minik’ti ve çok sevimliydi.",
+      "startMs": 18288,
+      "endMs": 21075,
+      "index": 4
+    },
+    {
+      "text": "Her gün, ormanın içinde zıplayarak dolaşmaktan çok hoşlanırdı.",
+      "startMs": 21075,
+      "endMs": 25534,
+      "index": 5
+    },
+    {
+      "text": "Bir gün, Minik ormanda dolaşırken bir şey fark etti.",
+      "startMs": 25534,
+      "endMs": 30524,
+      "index": 6
+    },
+    {
+      "text": "Yağmur yağıyordu ve gökyüzü gri bulutlarla doluydu.",
+      "startMs": 30524,
+      "endMs": 34373,
+      "index": 7
+    },
+    {
+      "text": "Minik, “Ne kadar güzel bir gün!” diye düşündü.",
+      "startMs": 34373,
+      "endMs": 39124,
+      "index": 8
+    },
+    {
+      "text": "Çünkü yağmurla oynamayı çok severdi.",
+      "startMs": 39124,
+      "endMs": 41911,
+      "index": 9
+    },
+    {
+      "text": "Minik birdenbire bir ses duydu.",
+      "startMs": 41911,
+      "endMs": 44698,
+      "index": 10
+    },
+    {
+      "text": "Bu, minik bir kuştu.",
+      "startMs": 44698,
+      "endMs": 47034,
+      "index": 11
+    },
+    {
+      "text": "Kuş ıslanmış, kanatları titriyordu.",
+      "startMs": 47034,
+      "endMs": 49370,
+      "index": 12
+    },
+    {
+      "text": "Minik yanına gitti ve “Merhaba küçük kuş, sana nasıl yardımcı olabilirim?” diye sordu.",
+      "startMs": 49370,
+      "endMs": 56776,
+      "index": 13
+    },
+    {
+      "text": "Kuş üzgün bir şekilde, “Şu anda yuvama dönemiyorum, çünkü çok üşüyorum,” dedi.",
+      "startMs": 56776,
+      "endMs": 63678,
+      "index": 14
+    },
+    {
+      "text": "Minik biraz düşündü ve sonra parlak bir fikri oldu.",
+      "startMs": 63678,
+      "endMs": 68589,
+      "index": 15
+    },
+    {
+      "text": "“Gel, benimle birlikte büyük meşe ağacının altına gidelim.",
+      "startMs": 68589,
+      "endMs": 73208,
+      "index": 16
+    },
+    {
+      "text": "Orası kuru ve sıcak,” dedi.",
+      "startMs": 73208,
+      "endMs": 76234,
+      "index": 17
+    },
+    {
+      "text": "Kuş Minik’in teklifini kabul etti ve birlikte meşe ağacına gittiler.",
+      "startMs": 76234,
+      "endMs": 81676,
+      "index": 18
+    },
+    {
+      "text": "Orada, Minik kuşa sarıldı ve onu ısınmasına yardımcı oldu.",
+      "startMs": 81676,
+      "endMs": 86666,
+      "index": 19
+    },
+    {
+      "text": "Yağmur durduğunda, kuş neşeyle kanatlarını çırptı.",
+      "startMs": 86666,
+      "endMs": 90064,
+      "index": 20
+    },
+    {
+      "text": "“Teşekkür ederim Minik, sen olmasaydın çok üşürdüm!” dedi.",
+      "startMs": 90064,
+      "endMs": 94815,
+      "index": 21
+    },
+    {
+      "text": "Minik gülümsedi, “Arkadaşlar birbirlerine yardım eder, değil mi?” dedi.",
+      "startMs": 94815,
+      "endMs": 100177,
+      "index": 22
+    },
+    {
+      "text": "Ben de her gece Minik ve o minik kuş gibi iyi ve nazik olmayı düşünüyorum.",
+      "startMs": 100177,
+      "endMs": 108273,
+      "index": 23
+    },
+    {
+      "text": "Çünkü bu beni mutlu ediyor ve uyuduğumda tatlı rüyalar görmemi sağlıyor.",
+      "startMs": 108273,
+      "endMs": 114246,
+      "index": 24
+    },
+    {
+      "text": "Artık gözlerimi kapatıyorum ve yavaşça uykuya dalıyorum, biliyorum ki yarın yeni ve güzel bir gün olacak.",
+      "startMs": 114246,
+      "endMs": 122953,
+      "index": 25
+    },
+    {
+      "text": "İyi geceler, tatlı rüyalar!",
+      "startMs": 122953,
+      "endMs": 125304,
+      "index": 26
+    }
+  ],
+  "audio_duration_ms": 125304
+}

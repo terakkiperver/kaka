@@ -1,4 +1,5 @@
-import React, { useEffect, useState, useRef, useCallback } from 'react';
+import React, { useEffect, useState, useRef, useCallback, useMemo } from 'react';
+import { useTranslation } from 'react-i18next';
 import {
   View,
   Text,
@@ -10,6 +11,7 @@ import {
   KeyboardAvoidingView,
   TextInput,
   Dimensions,
+  useWindowDimensions,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation, useRoute, RouteProp } from '@react-navigation/native';
@@ -17,33 +19,65 @@ import { StackNavigationProp } from '@react-navigation/stack';
 import Svg, { Path, Circle } from 'react-native-svg';
 import { HomeStackParamList, StoryFormData } from '../../types';
 import AnimatedMenuButton from '../../components/ui/AnimatedMenuButton';
+import VeniTokenHeaderButton from '../../components/ui/VeniTokenHeaderButton';
+import ProgressBar from '../../components/ui/ProgressBar';
+import StoryLengthSlider from '../../components/ui/StoryLengthSlider';
+import SectionTitleInfo from '../../components/ui/SectionTitleInfo';
+import { textInputStoryContentProps } from '../../utils/textInputLocaleProps';
+import { getStoryGenerationTokenCost } from '../../utils/storyTokenCost';
+import LibrarySourceToggle from '../../components/library/LibrarySourceToggle';
+import StoryVeniCost from '../../components/ui/StoryVeniCost';
+import {
+  STORY_FORM_FAB_BOTTOM,
+  STORY_FORM_FAB_INNER_GAP,
+  STORY_FORM_FAB_SIZE,
+} from '../../config/storyFormFabLayout';
+import StoryGenerationConfirmModal from '../../components/ui/StoryGenerationConfirmModal';
+import VoiceClonePromptModal from '../../components/ui/VoiceClonePromptModal';
+import VoiceClonePickerModal from '../../components/ui/VoiceClonePickerModal';
+import { features } from '../../config/features';
+import { hasStoryReferenceMp3 } from '../../voiceClone/storyReferenceAudio';
+import { narrationStretchToggleWidth } from './narrationToggleLayout';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
 type Nav = StackNavigationProp<HomeStackParamList>;
 type RouteType = RouteProp<HomeStackParamList, 'CustomizeStory'>;
 
-// ─── Preset tales ─────────────────────────────────────────────────────────────
+const PRESET_META = [
+  { id: 'cinderella', emoji: '👠' },
+  { id: 'threebears', emoji: '🐻' },
+  { id: 'redhood', emoji: '🐺' },
+  { id: 'sleepbeauty', emoji: '🌹' },
+  { id: 'rapunzel', emoji: '🏰' },
+] as const;
 
-const PRESET_TALES = [
-  { id: 'cinderella', title: 'Külkedisi', emoji: '👠', desc: 'Büyülü balo ve prenses' },
-  { id: 'threebears', title: 'Üç Ayı', emoji: '🐻', desc: 'Goldilocks ve üç ayı' },
-  { id: 'redhood', title: 'Kırmızı Başlıklı', emoji: '🐺', desc: 'Orman macerası' },
-  { id: 'sleepbeauty', title: 'Uyuyan Güzel', emoji: '🌹', desc: 'Büyülü uyku' },
-  { id: 'rapunzel', title: 'Rapunzel', emoji: '🏰', desc: 'Uzun saçlı prenses' },
-  { id: 'custom', title: 'Kendi Masalım', emoji: '✨', desc: 'Serbest tema' },
-];
-
-const PERSPECTIVE_OPTIONS = [
-  { value: 'first_person', label: 'içinde (ben/biz)' },
-  { value: 'third_person', label: 'dışarıdan (o)' },
-];
-
-const LENGTH_OPTIONS = [
-  { value: 'short', label: 'kısa' },
-  { value: 'medium', label: 'orta' },
-  { value: 'long', label: 'uzun' },
-];
+/** Stable i18n keys (avoids dynamic `preset_${id}` paths that can fail to resolve). */
+const PRESET_I18N: Record<
+  (typeof PRESET_META)[number]['id'],
+  { titleKey: string; descKey: string }
+> = {
+  cinderella: {
+    titleKey: 'customizeStory.presetCinderellaTitle',
+    descKey: 'customizeStory.presetCinderellaDesc',
+  },
+  threebears: {
+    titleKey: 'customizeStory.presetThreebearsTitle',
+    descKey: 'customizeStory.presetThreebearsDesc',
+  },
+  redhood: {
+    titleKey: 'customizeStory.presetRedhoodTitle',
+    descKey: 'customizeStory.presetRedhoodDesc',
+  },
+  sleepbeauty: {
+    titleKey: 'customizeStory.presetSleepbeautyTitle',
+    descKey: 'customizeStory.presetSleepbeautyDesc',
+  },
+  rapunzel: {
+    titleKey: 'customizeStory.presetRapunzelTitle',
+    descKey: 'customizeStory.presetRapunzelDesc',
+  },
+};
 
 // ─── StepTransition ───────────────────────────────────────────────────────────
 
@@ -107,12 +141,14 @@ function ChevronLeft() {
 // Full-width neo-brutalist card for tale selection.
 // Shadow at bottom-left (−4,+4). Selected: dark green fill.
 
+type TaleCard = { id: string; title: string; emoji: string; desc: string };
+
 function AnimatedTaleCard({
   tale,
   selected,
   onPress,
 }: {
-  tale: (typeof PRESET_TALES)[0];
+  tale: TaleCard;
   selected: boolean;
   onPress: () => void;
 }) {
@@ -138,8 +174,8 @@ function AnimatedTaleCard({
       bounciness: 9,
     }).start();
 
-  const translateX = anim.interpolate({ inputRange: [0, 1], outputRange: [0, -8] });
-  const translateY = anim.interpolate({ inputRange: [0, 1], outputRange: [0, 5] });
+  const translateX = anim.interpolate({ inputRange: [0, 1], outputRange: [0, -2] });
+  const translateY = anim.interpolate({ inputRange: [0, 1], outputRange: [0, 4] });
 
   return (
     <TouchableOpacity
@@ -162,9 +198,6 @@ function AnimatedTaleCard({
         <View style={styles.taleFrontText}>
           <Text style={[styles.taleTitle, { color: selected ? '#83EEA6' : '#03594D' }]}>
             {tale.title}
-          </Text>
-          <Text style={[styles.taleDesc, { color: selected ? 'rgba(131,238,166,0.75)' : 'rgba(3,89,77,0.6)' }]}>
-            {tale.desc}
           </Text>
         </View>
       </Animated.View>
@@ -248,9 +281,11 @@ function NeoTagInput({
   const [inputValue, setInputValue] = useState('');
   const inputRef = useRef<TextInput>(null);
 
+  const MAX_TAGS = 2;
+
   const addTag = () => {
     const trimmed = inputValue.trim();
-    if (trimmed && !tags.includes(trimmed)) {
+    if (trimmed && !tags.includes(trimmed) && tags.length < MAX_TAGS) {
       onTagsChange([...tags, trimmed]);
     }
     setInputValue('');
@@ -261,8 +296,8 @@ function NeoTagInput({
   };
 
   return (
-    <View style={styles.neoInputOuter}>
-      <View style={styles.neoInputShadow} />
+    <View style={styles.neoTagInputOuter}>
+      <View style={styles.neoTagInputShadow} />
       <TouchableOpacity
         activeOpacity={1}
         onPress={() => inputRef.current?.focus()}
@@ -280,17 +315,20 @@ function NeoTagInput({
               </TouchableOpacity>
             </View>
           ))}
-          <TextInput
-            ref={inputRef}
-            style={styles.tagInlineInput}
-            value={inputValue}
-            onChangeText={setInputValue}
-            placeholder={tags.length === 0 ? placeholder : ''}
-            placeholderTextColor="rgba(3,89,77,0.4)"
-            onSubmitEditing={addTag}
-            blurOnSubmit={false}
-            returnKeyType="done"
-          />
+          {tags.length < MAX_TAGS && (
+            <TextInput
+              ref={inputRef}
+              style={styles.tagInlineInput}
+              value={inputValue}
+              onChangeText={setInputValue}
+              placeholder={tags.length === 0 ? placeholder : ''}
+              placeholderTextColor="rgba(3,89,77,0.4)"
+              onSubmitEditing={addTag}
+              blurOnSubmit={false}
+              returnKeyType="done"
+              {...textInputStoryContentProps()}
+            />
+          )}
         </View>
       </TouchableOpacity>
     </View>
@@ -380,9 +418,24 @@ function AnimatedBackFAB({ onPress }: { onPress: () => void }) {
 // ─── Screen ───────────────────────────────────────────────────────────────────
 
 export default function CustomizeStoryScreen() {
+  const { t } = useTranslation();
   const navigation = useNavigation<Nav>();
   const rootNav = useNavigation<any>();
   const { params } = useRoute<RouteType>();
+
+  const PRESET_TALES = useMemo(
+    () =>
+      PRESET_META.map((p) => {
+        const keys = PRESET_I18N[p.id];
+        return {
+          id: p.id,
+          emoji: p.emoji,
+          title: t(keys.titleKey),
+          desc: t(keys.descKey),
+        };
+      }),
+    [t]
+  );
 
   const [step, setStep] = useState(0);
   const [direction, setDirection] = useState(1);
@@ -392,8 +445,32 @@ export default function CustomizeStoryScreen() {
 
   // Step 2
   const [favorites, setFavorites] = useState<string[]>([]);
-  const [perspective, setPerspective] = useState<StoryFormData['perspective']>('third_person');
-  const [length, setLength] = useState<StoryFormData['length']>('medium');
+  const [length, setLength] = useState<StoryFormData['length']>('short');
+  const [includeNarration, setIncludeNarration] = useState(true);
+  const [showVeniConfirm, setShowVeniConfirm] = useState(false);
+  const [showVoiceClonePrompt, setShowVoiceClonePrompt] = useState(false);
+  const [showVoiceClonePicker, setShowVoiceClonePicker] = useState(false);
+  const [narrationVoiceSource, setNarrationVoiceSource] = useState<'default' | 'clone'>('default');
+
+  useEffect(() => {
+    if (!includeNarration) setNarrationVoiceSource('default');
+  }, [includeNarration]);
+
+  const useCloneForCost =
+    features.grokNarrationVoiceSelectionEnabled &&
+    includeNarration &&
+    narrationVoiceSource === 'clone';
+
+  const tokenCostThisStory = useMemo(
+    () => getStoryGenerationTokenCost(length, includeNarration, 'low', useCloneForCost),
+    [length, includeNarration, useCloneForCost],
+  );
+
+  const { width: winW } = useWindowDimensions();
+  const narrationToggleWidth = useMemo(
+    () => narrationStretchToggleWidth(winW),
+    [winW],
+  );
 
   const goToStep = useCallback(
     (newStep: number) => {
@@ -415,12 +492,7 @@ export default function CustomizeStoryScreen() {
     navigation.pop();
   };
 
-  const handleNext = () => {
-    if (step === 0) {
-      if (!selectedTale) return;
-      goToStep(1);
-      return;
-    }
+  const navigateToGenerating = useCallback(() => {
     navigation.navigate('StoryGenerating', {
       profileId: params.profileId,
       formData: {
@@ -429,11 +501,50 @@ export default function CustomizeStoryScreen() {
         foreign_words: 'none',
         special_words: [],
         favorites,
-        perspective,
-        include_child_name: 'no',
+        include_child_name: 'yes',
         length,
+        include_narration: includeNarration,
+        use_cloned_narration_voice:
+          features.grokNarrationVoiceSelectionEnabled &&
+          includeNarration &&
+          narrationVoiceSource === 'clone',
       },
     });
+  }, [
+    navigation,
+    params.profileId,
+    selectedTale,
+    favorites,
+    length,
+    includeNarration,
+    narrationVoiceSource,
+  ]);
+
+  const handleNext = () => {
+    void (async () => {
+      if (step === 0) {
+        if (!selectedTale) return;
+        goToStep(1);
+        return;
+      }
+      if (
+        features.grokNarrationVoiceSelectionEnabled &&
+        includeNarration &&
+        narrationVoiceSource === 'clone'
+      ) {
+        const ok = await hasStoryReferenceMp3();
+        if (!ok) {
+          setShowVoiceClonePrompt(true);
+          return;
+        }
+      }
+      setShowVeniConfirm(true);
+    })();
+  };
+
+  const handleConfirmGenerate = () => {
+    setShowVeniConfirm(false);
+    navigateToGenerating();
   };
 
   return (
@@ -441,20 +552,17 @@ export default function CustomizeStoryScreen() {
       {/* Header */}
       <TouchableOpacity onPress={handleTopBack} activeOpacity={0.8} style={styles.backBtn}>
         <ChevronLeft />
-      </TouchableOpacity>
+                </TouchableOpacity>
       <AnimatedMenuButton
         onPress={() => rootNav.navigate('AccountTab')}
         style={styles.menuBtn}
       />
 
-      {/* Progress bar — 2 segments */}
+      <VeniTokenHeaderButton />
+
+      {/* Progress bar — Figma design */}
       <View style={styles.progressRow}>
-        {[0, 1].map(i => (
-          <View
-            key={i}
-            style={[styles.progressSeg, i <= step ? styles.progressOn : styles.progressOff]}
-          />
-        ))}
+        <ProgressBar progress={(step + 1) / 2} animated trackColor="#FCCDDC" style={styles.progressBar} />
       </View>
 
       <KeyboardAvoidingView
@@ -469,15 +577,14 @@ export default function CustomizeStoryScreen() {
         >
           {/* Title block */}
           <View style={styles.titleBlock}>
-            <Text style={styles.title}>HİKAYEYİ ÖZELLEŞTİR</Text>
-            <Text style={styles.pageNum}>{step + 1}/2</Text>
+            <Text style={styles.title}>{t('customizeStory.title')}</Text>
           </View>
 
           {/* ── Step 1: Select a tale ─────────────────────────────── */}
           {step === 0 && (
             <StepTransition step={step} direction={direction}>
               <View style={styles.section}>
-                <Text style={styles.sectionTitle}>Bir masal seçin</Text>
+                <Text style={styles.sectionTitle}>{t('customizeStory.selectTale')}</Text>
                 <View style={styles.talesWrap}>
                   {PRESET_TALES.map(tale => (
                     <AnimatedTaleCard
@@ -497,55 +604,125 @@ export default function CustomizeStoryScreen() {
             <StepTransition step={step} direction={direction}>
               <View style={styles.section}>
                 <Text style={styles.sectionTitle}>
-                  {'Sevdiği hayvanlar, karakterler\n'}
-                  <Text style={styles.sectionSub}>(isteğe bağlı)</Text>
+                  {t('customizeStory.favoritesTitle')}
+                  {'\n'}
+                  <Text style={styles.sectionSub}>{t('customizeStory.optionalLower')}</Text>
                 </Text>
                 <NeoTagInput
                   tags={favorites}
                   onTagsChange={setFavorites}
-                  placeholder="kelime yazın, enter'a basın"
+                  placeholder={t('customizeStory.tagPlaceholder')}
                 />
               </View>
 
               <View style={styles.section}>
-                <Text style={styles.sectionTitle}>Hikaye perspektifi nasıl olsun?</Text>
-                <View style={styles.pillsWrap}>
-                  {PERSPECTIVE_OPTIONS.map(opt => (
-                    <AnimatedPillButton
-                      key={opt.value}
-                      label={opt.label}
-                      selected={perspective === opt.value}
-                      onPress={() =>
-                        setPerspective(opt.value as StoryFormData['perspective'])
-                      }
-                    />
-                  ))}
+                <SectionTitleInfo
+                  title={t('customizeStory.lengthQuestion')}
+                  dialogMaxWidthRatio={0.66}
+                  items={[
+                    { label: t('storyForm.len_short'), value: t('storyForm.lengthInfoShortValue') },
+                    { label: t('storyForm.len_medium'), value: t('storyForm.lengthInfoMediumValue') },
+                    { label: t('storyForm.len_long'), value: t('storyForm.lengthInfoLongValue') },
+                  ]}
+                  infoAccessibilityLabel={t('customizeStory.lengthHint')}
+                />
+                <View style={styles.lengthSliderWrap}>
+                  <StoryLengthSlider
+                    value={length as 'short' | 'medium' | 'long'}
+                    onChange={(v) => setLength(v as StoryFormData['length'])}
+                    labels={{
+                      short: t('storyForm.len_short'),
+                      medium: t('storyForm.len_medium'),
+                      long: t('storyForm.len_long'),
+                    }}
+                  />
                 </View>
               </View>
 
               <View style={styles.section}>
-                <Text style={styles.sectionTitle}>Hikaye ne kadar uzun olsun?</Text>
-                <View style={styles.pillsWrap}>
-                  {LENGTH_OPTIONS.map(opt => (
-                    <AnimatedPillButton
-                      key={opt.value}
-                      label={opt.label}
-                      selected={length === opt.value}
-                      onPress={() => setLength(opt.value as StoryFormData['length'])}
+                <SectionTitleInfo
+                  title={t('storyForm.narrationToggle')}
+                  text={t('storyForm.narrationToggleHint')}
+                  infoAccessibilityLabel={t('storyForm.narrationToggleHint')}
+                />
+                <View style={styles.narrationVoiceStack}>
+                  <View style={[styles.narrationToggleWrap, { width: narrationToggleWidth }]}>
+                    <LibrarySourceToggle
+                      layout="inline"
+                      stretch
+                      value={includeNarration ? 'ready' : 'created'}
+                      onChange={(v) => setIncludeNarration(v === 'ready')}
+                      onLabel={t('storyForm.narrationPillYes')}
+                      offLabel={t('storyForm.narrationPillNo')}
                     />
-                  ))}
+                  </View>
+                  {features.grokNarrationVoiceSelectionEnabled ? (
+                    <View
+                      style={[
+                        styles.pillsWrap,
+                        styles.voiceClonePillRow,
+                        !includeNarration && styles.voiceClonePillRowDisabled,
+                      ]}
+                      pointerEvents={includeNarration ? 'auto' : 'none'}
+                    >
+                      <AnimatedPillButton
+                        label={t('storyForm.voiceCloneChip')}
+                        selected={includeNarration && narrationVoiceSource === 'clone'}
+                        onPress={() => {
+                          if (!includeNarration) return;
+                          if (narrationVoiceSource === 'clone') {
+                            setNarrationVoiceSource('default');
+                            return;
+                          }
+                          setShowVoiceClonePicker(true);
+                        }}
+                      />
+                    </View>
+                  ) : null}
                 </View>
               </View>
+
             </StepTransition>
           )}
+
+          <View style={{ height: step === 1 ? 140 : 120 }} />
         </ScrollView>
       </KeyboardAvoidingView>
 
-      {/* Forward FAB */}
-      <AnimatedFAB onPress={handleNext} />
+      {step === 1 ? (
+        <View style={styles.fabCenterCost} pointerEvents="none">
+          <StoryVeniCost amount={tokenCostThisStory} />
+        </View>
+      ) : null}
 
       {/* Back FAB — only on step 2 */}
       {step > 0 && <AnimatedBackFAB onPress={handleBack} />}
+
+      <AnimatedFAB onPress={handleNext} />
+
+      <StoryGenerationConfirmModal
+        visible={showVeniConfirm}
+        veniAmount={tokenCostThisStory}
+        onCancel={() => setShowVeniConfirm(false)}
+        onContinue={handleConfirmGenerate}
+      />
+      <VoiceClonePromptModal
+        visible={showVoiceClonePrompt}
+        onCancel={() => setShowVoiceClonePrompt(false)}
+        onGoToVoiceClone={() => {
+          setShowVoiceClonePrompt(false);
+          rootNav.navigate('VoiceClone');
+        }}
+      />
+      <VoiceClonePickerModal
+        visible={showVoiceClonePicker}
+        onDismiss={() => setShowVoiceClonePicker(false)}
+        onPickConfirmed={() => setNarrationVoiceSource('clone')}
+        onGoToVoiceClone={() => {
+          setShowVoiceClonePicker(false);
+          rootNav.navigate('VoiceClone');
+        }}
+      />
     </SafeAreaView>
   );
 }
@@ -572,26 +749,20 @@ const styles = StyleSheet.create({
     zIndex: 10,
   },
 
-  // ── Progress bar
+  // ── Progress bar (Figma design)
   progressRow: {
-    flexDirection: 'row',
-    gap: 8,
     paddingHorizontal: 24,
-    paddingTop: 120,
-    paddingBottom: 8,
+    paddingTop: 100,
+    paddingBottom: 20,
   },
-  progressSeg: {
-    flex: 1,
-    height: 3,
-    borderRadius: 999,
+  progressBar: {
+    width: '100%',
   },
-  progressOn: { backgroundColor: '#03594D' },
-  progressOff: { backgroundColor: '#D1D99B' },
 
   // ── Title block
   scrollContent: {
     paddingHorizontal: 24,
-    paddingBottom: 140,
+    paddingBottom: 32,
   },
   stepContainer: {
     width: '100%',
@@ -609,14 +780,6 @@ const styles = StyleSheet.create({
     letterSpacing: -0.5,
     lineHeight: 30,
   },
-  pageNum: {
-    alignSelf: 'flex-end',
-    marginTop: 8,
-    fontFamily: 'MontserratAlternates_300Light',
-    fontSize: 18,
-    color: 'rgba(3,89,77,0.8)',
-  },
-
   // ── Section
   section: {
     marginBottom: 28,
@@ -634,53 +797,56 @@ const styles = StyleSheet.create({
     opacity: 0.9,
   },
 
-  // ── Neo-brutalist tale card
-  // Matches SVG: front #FFFF95, #03594D border, pill rx≈29.
-  // Shadow offset: −8px left, +5px down (same direction as NeoTextInput).
-  // Container: paddingLeft:8, paddingBottom:5 → front at (8,0), shadow at (0,5).
+  // ── Animated tale cards (same geometry as AnimatedChoicePill)
   talesWrap: {
     gap: 14,
+    alignItems: 'center',
   },
   taleOuter: {
-    paddingLeft: 8,
-    paddingBottom: 5,
+    width: '100%',
+    maxWidth: 320,
+    paddingLeft: 2,
+    paddingBottom: 4,
   },
   taleShadow: {
     position: 'absolute',
-    top: 5,
+    top: 4,
     left: 0,
-    right: 8,
+    right: 2,
     bottom: 0,
     backgroundColor: '#03594D',
-    borderRadius: 40,
+    borderRadius: 999,
   },
   taleFront: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 16,
+    justifyContent: 'center',
     borderWidth: 1,
     borderColor: '#03594D',
-    borderRadius: 40,
+    borderRadius: 999,
     paddingHorizontal: 24,
-    paddingVertical: 16,
-    minHeight: 58,
+    paddingVertical: 12,
+    minHeight: 60,
   },
   taleEmoji: {
     fontSize: 28,
   },
   taleFrontText: {
     flex: 1,
+    alignItems: 'center',
   },
   taleTitle: {
-    fontFamily: 'MontserratAlternates_700Bold',
-    fontSize: 15,
+    fontFamily: 'MontserratAlternates_500Medium',
+    fontSize: 14,
     lineHeight: 20,
+    textAlign: 'center',
   },
   taleDesc: {
     fontFamily: 'MontserratAlternates_400Regular',
     fontSize: 12,
     lineHeight: 16,
     marginTop: 2,
+    textAlign: 'center',
   },
 
   // ── Neo-brutalist pill button
@@ -703,10 +869,13 @@ const styles = StyleSheet.create({
     borderRadius: 999,
     borderWidth: 1,
     borderColor: '#03594D',
+    overflow: 'hidden',
   },
   pillText: {
     fontFamily: 'MontserratAlternates_400Regular',
-    fontSize: 13,
+    fontSize: 14,
+    textAlign: 'center',
+    flexShrink: 1,
   },
   pillsWrap: {
     flexDirection: 'row',
@@ -715,16 +884,47 @@ const styles = StyleSheet.create({
     rowGap: 14,
     columnGap: 16,
   },
+  /** Story length slider — aynı yatay şerit (başlık genişliğiyle birebir) */
+  lengthSliderWrap: {
+    width: '100%',
+    marginTop: 4,
+  },
+  narrationVoiceStack: {
+    flexDirection: 'column',
+    alignItems: 'flex-start',
+    gap: 12,
+    width: '100%',
+    marginTop: 8,
+  },
+  voiceClonePillRow: {
+    width: '100%',
+    justifyContent: 'flex-start',
+  },
+  voiceClonePillRowDisabled: {
+    opacity: 0.42,
+  },
+  narrationToggleWrap: {
+    flexShrink: 0,
+  },
 
-  // ── Neo-brutalist tag input
-  neoInputOuter: {
-    paddingLeft: 8,
+  fabCenterCost: {
+    position: 'absolute',
+    bottom: STORY_FORM_FAB_BOTTOM,
+    left: STORY_FORM_FAB_INNER_GAP,
+    right: STORY_FORM_FAB_INNER_GAP,
+    height: STORY_FORM_FAB_SIZE,
+    justifyContent: 'center',
+    alignItems: 'center',
+    zIndex: 21,
+  },
+  neoTagInputOuter: {
+    paddingLeft: 6,
     paddingBottom: 5,
   },
-  neoInputShadow: {
+  neoTagInputShadow: {
     position: 'absolute',
     top: 5,
-    left: 0,
+    left: 3,
     right: 8,
     bottom: 0,
     backgroundColor: '#03594D',

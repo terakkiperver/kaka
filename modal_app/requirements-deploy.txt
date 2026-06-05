@@ -1,0 +1,4 @@
+# Packages needed on your laptop only so `modal deploy` can import the app file.
+# VoxCPM / torch / etc. are installed inside the Modal image (see voxcpm_tts.py).
+modal
+fastapi

@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 168">
+<circle id="Ellipse 2" cx="9.375" cy="10.625" r="9.375" fill="var(--fill-0, #03594D)"/>
+<circle id="Ellipse 1" cx="10.625" cy="9.375" r="8.875" fill="var(--fill-0, #FEC067)" stroke="var(--stroke-0, #03594D)"/>
+<g id="Play arrow">
+<path id="Vector" d="M8.125 6.1375V12.6125C8.125 13.1063 8.66875 13.4063 9.0875 13.1375L14.175 9.9C14.5625 9.65625 14.5625 9.09375 14.175 8.84375L9.0875 5.6125C8.66875 5.34375 8.125 5.64375 8.125 6.1375Z" fill="var(--fill-0, #03594D)"/>
+</g>
+</g>
+</svg>

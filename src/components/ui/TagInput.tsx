@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { View, Text, TextInput, TouchableOpacity, StyleSheet } from 'react-native';
 import { colors, spacing, borderRadius, typography } from '../../config/designSystem';
+import { textInputStoryContentProps } from '../../utils/textInputLocaleProps';
 
 interface Props {
   label?: string;
@@ -51,6 +52,7 @@ export default function TagInput({ label, placeholder, tags, onChange }: Props) 
           style={styles.textInput}
           returnKeyType="done"
           blurOnSubmit={false}
+          {...textInputStoryContentProps()}
         />
       </View>
     </View>

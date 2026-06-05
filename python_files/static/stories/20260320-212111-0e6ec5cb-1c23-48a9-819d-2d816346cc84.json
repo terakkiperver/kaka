@@ -1,0 +1,244 @@
+{
+  "story_id": "0e6ec5cb-1c23-48a9-819d-2d816346cc84",
+  "profile_id": "mock-venus-001",
+  "story_text": "Uyku Masalı: Dürüstlük Ormanı\n\nBir zamanlar, yemyeşil ağaçlarla dolu, neşeli kuşların şarkı söylediği bir orman vardı. Bu ormanda kocaman bir yatak dururdu ve biz, her akşam bu yatağa uzanarak uykuya dalardık. Ama bir gece, pırıl pırıl yıldızlar gökyüzünde parlamaya başladığında, yatağımızı bulmakta zorlandık.\n\nO sırada, yavaşça uçan bir kelebek yanımıza geldi. \"Merhaba küçükler,\" dedi gülümseyerek. \"Yatakta uyumak yerine, başka bir yerde mi oyalanıyorsunuz?\"\n\nBiz de ona yatağımızı kaybettiğimizi söyledik. Kelebek kanatlarını yavaşça çırptı ve \"Belki de bir rüzgar onu başka bir yere taşımıştır,\" dedi.\n\nOrmanın derinliklerine doğru ilerledik ve karşımıza tatlı bakışlarıyla bir kirpi çıktı. \"Yatağınızı arıyorsunuz, değil mi?\" diye sordu kirpi. Biz de başımızla onayladık. Kirpi, \"Ben de bir ipucu gördüm ama size söylemedim, biraz korktum,\" dedi yavaşça. \n\nBiz kirpiye, \"Dürüst olmak en iyisi. Bize yardım edersen, birlikte yatağımızı bulabiliriz,\" dedik. Kirpi gözlerini güldü ve \"Peki, dürüst olayım. Yastığınız şu büyük ağacın arkasında,\" diye fısıldadı.\n\nKirpinin gösterdiği yere gittik. Gerçekten de yastığımız oradaydı! Biz de kirpiye teşekkür ettik ve \"Bir daha dürüst ol. Dürüstlük her zaman iyidir,\" dedik.\n\nYorgun kelebek, biz ve kirpi birlikte yatağa doğru yürüdük. Yastığımızı yerine koyduk ve hep birlikte yatağa uzandık. Kelebek kanatlarıyla bize yumuşacık bir ninni fısıldadı, kirpi ise bir masal anlattı. Kendimizi çok huzurlu hissettik. \n\nYavaşça gözlerimizi kapadık ve uykuya daldık. Artık dürüstlüğün değerini öğrenmiştik ve bu bizim kalbimizi daha da yumuşattı. Ormanın güven verici kokusu ve dostlarımızın samimi gülümsemeleriyle sarıldığımız bu an, her şeyin çok güzel olduğunu hissettirdi.\n\nVe o an, her şey tam da olması gerektiği gibi hissettirdi: sıcacık, güvenli ve huzurlu... \n\nİyi geceler.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-03-20T21:21:11.276703+00:00",
+  "generation_origin": "sifirdan",
+  "diagnostic_id": "f42177ea",
+  "static_file_stem": "20260320-212111-0e6ec5cb-1c23-48a9-819d-2d816346cc84",
+  "story_text_url": "http://10.12.247.252:8083/story-text/20260320-212111-0e6ec5cb-1c23-48a9-819d-2d816346cc84.txt",
+  "story_text_filename": "20260320-212111-0e6ec5cb-1c23-48a9-819d-2d816346cc84.txt",
+  "prompt_filename": "20260320-212111-0e6ec5cb-1c23-48a9-819d-2d816346cc84.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260320-212111-0e6ec5cb-1c23-48a9-819d-2d816346cc84.jpg",
+  "audio_filename": "20260320-212111-0e6ec5cb-1c23-48a9-819d-2d816346cc84.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a92f907/5hZeEkvLTNdaHtjstEipf.jpg",
+  "audio_timeline": [
+    {
+      "text": "Uyku Masalı: Dürüstlük Ormanı",
+      "startMs": 0,
+      "endMs": 2259,
+      "index": 0
+    },
+    {
+      "text": "Bir zamanlar, yemyeşil ağaçlarla dolu, neşeli kuşların şarkı söylediği bir orman vardı.",
+      "startMs": 2259,
+      "endMs": 9174,
+      "index": 1
+    },
+    {
+      "text": "Bu ormanda kocaman bir yatak dururdu ve biz, her akşam bu yatağa uzanarak uykuya dalardık.",
+      "startMs": 9174,
+      "endMs": 17659,
+      "index": 2
+    },
+    {
+      "text": "Ama bir gece, pırıl pırıl yıldızlar gökyüzünde parlamaya başladığında, yatağımızı bulmakta zorlandık.",
+      "startMs": 17659,
+      "endMs": 24574,
+      "index": 3
+    },
+    {
+      "text": "O sırada, yavaşça uçan bir kelebek yanımıza geldi.",
+      "startMs": 24574,
+      "endMs": 29202,
+      "index": 4
+    },
+    {
+      "text": "\"Merhaba küçükler,\"",
+      "startMs": 29202,
+      "endMs": 30552,
+      "index": 5
+    },
+    {
+      "text": "dedi gülümseyerek.",
+      "startMs": 30552,
+      "endMs": 31791,
+      "index": 6
+    },
+    {
+      "text": "\"Yatakta uyumak yerine, başka bir yerde mi oyalanıyorsunuz?\"",
+      "startMs": 31791,
+      "endMs": 36585,
+      "index": 7
+    },
+    {
+      "text": "Biz de ona yatağımızı kaybettiğimizi söyledik.",
+      "startMs": 36585,
+      "endMs": 40028,
+      "index": 8
+    },
+    {
+      "text": "Kelebek kanatlarını yavaşça çırptı ve \"Belki de bir rüzgar onu başka bir yere taşımıştır,\"",
+      "startMs": 40028,
+      "endMs": 47990,
+      "index": 9
+    },
+    {
+      "text": "dedi.",
+      "startMs": 47990,
+      "endMs": 48678,
+      "index": 10
+    },
+    {
+      "text": "Ormanın derinliklerine doğru ilerledik ve karşımıza tatlı bakışlarıyla bir kirpi çıktı.",
+      "startMs": 48678,
+      "endMs": 54877,
+      "index": 11
+    },
+    {
+      "text": "\"Yatağınızı arıyorsunuz, değil mi?\"",
+      "startMs": 54877,
+      "endMs": 57466,
+      "index": 12
+    },
+    {
+      "text": "diye sordu kirpi.",
+      "startMs": 57466,
+      "endMs": 59256,
+      "index": 13
+    },
+    {
+      "text": "Biz de başımızla onayladık.",
+      "startMs": 59256,
+      "endMs": 61597,
+      "index": 14
+    },
+    {
+      "text": "Kirpi, \"Ben de bir ipucu gördüm ama size söylemedim, biraz korktum,\"",
+      "startMs": 61597,
+      "endMs": 68071,
+      "index": 15
+    },
+    {
+      "text": "dedi yavaşça.",
+      "startMs": 68071,
+      "endMs": 69310,
+      "index": 16
+    },
+    {
+      "text": "Biz kirpiye, \"Dürüst olmak en iyisi.",
+      "startMs": 69310,
+      "endMs": 73001,
+      "index": 17
+    },
+    {
+      "text": "Bize yardım edersen, birlikte yatağımızı bulabiliriz,\"",
+      "startMs": 73001,
+      "endMs": 76637,
+      "index": 18
+    },
+    {
+      "text": "dedik.",
+      "startMs": 76637,
+      "endMs": 77325,
+      "index": 19
+    },
+    {
+      "text": "Kirpi gözlerini güldü ve \"Peki, dürüst olayım.",
+      "startMs": 77325,
+      "endMs": 81567,
+      "index": 20
+    },
+    {
+      "text": "Yastığınız şu büyük ağacın arkasında,\"",
+      "startMs": 81567,
+      "endMs": 84570,
+      "index": 21
+    },
+    {
+      "text": "diye fısıldadı.",
+      "startMs": 84570,
+      "endMs": 85809,
+      "index": 22
+    },
+    {
+      "text": "Kirpinin gösterdiği yere gittik.",
+      "startMs": 85809,
+      "endMs": 88150,
+      "index": 23
+    },
+    {
+      "text": "Gerçekten de yastığımız oradaydı!",
+      "startMs": 88150,
+      "endMs": 90491,
+      "index": 24
+    },
+    {
+      "text": "Biz de kirpiye teşekkür ettik ve \"Bir daha dürüst ol.",
+      "startMs": 90491,
+      "endMs": 96304,
+      "index": 25
+    },
+    {
+      "text": "Dürüstlük her zaman iyidir,\"",
+      "startMs": 96304,
+      "endMs": 98756,
+      "index": 26
+    },
+    {
+      "text": "dedik.",
+      "startMs": 98756,
+      "endMs": 99444,
+      "index": 27
+    },
+    {
+      "text": "Yorgun kelebek, biz ve kirpi birlikte yatağa doğru yürüdük.",
+      "startMs": 99444,
+      "endMs": 104623,
+      "index": 28
+    },
+    {
+      "text": "Yastığımızı yerine koyduk ve hep birlikte yatağa uzandık.",
+      "startMs": 104623,
+      "endMs": 109169,
+      "index": 29
+    },
+    {
+      "text": "Kelebek kanatlarıyla bize yumuşacık bir ninni fısıldadı, kirpi ise bir masal anlattı.",
+      "startMs": 109169,
+      "endMs": 116001,
+      "index": 30
+    },
+    {
+      "text": "Kendimizi çok huzurlu hissettik.",
+      "startMs": 116001,
+      "endMs": 118342,
+      "index": 31
+    },
+    {
+      "text": "Yavaşça gözlerimizi kapadık ve uykuya daldık.",
+      "startMs": 118342,
+      "endMs": 121785,
+      "index": 32
+    },
+    {
+      "text": "Artık dürüstlüğün değerini öğrenmiştik ve bu bizim kalbimizi daha da yumuşattı.",
+      "startMs": 121785,
+      "endMs": 127984,
+      "index": 33
+    },
+    {
+      "text": "Ormanın güven verici kokusu ve dostlarımızın samimi gülümsemeleriyle sarıldığımız bu an, her şeyin çok güzel olduğunu hissettirdi.",
+      "startMs": 127984,
+      "endMs": 137572,
+      "index": 34
+    },
+    {
+      "text": "Ve o an, her şey tam da olması gerektiği gibi hissettirdi: sıcacık, güvenli ve huzurlu...",
+      "startMs": 137572,
+      "endMs": 146746,
+      "index": 35
+    },
+    {
+      "text": "İyi geceler.",
+      "startMs": 146746,
+      "endMs": 148008,
+      "index": 36
+    }
+  ],
+  "audio_duration_ms": 148008
+}

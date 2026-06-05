@@ -1,0 +1,76 @@
+# ElevenLabs TTS — tek örnek (TR / EN / DE / ES)
+# Önce: export ELEVENLABS_API_KEY='sk_...'
+#
+# Toplu:
+#   TR → out/      (Adam.mp3)
+#   EN → out_en/   (Adam_en.mp3)
+#   DE → out_de/   (Adam_de.mp3)
+#   ES → out_es/   (Adam_es.mp3)
+#   ./elevenlabs_premade_tts_payloads/run_all_tts_parallel.sh
+#   TTS_LANG=en ./elevenlabs_premade_tts_payloads/run_all_tts_parallel.sh
+#   TTS_LANG=de ./elevenlabs_premade_tts_payloads/run_all_tts_parallel.sh
+#   TTS_LANG=es ./elevenlabs_premade_tts_payloads/run_all_tts_parallel.sh
+#   MAX_PARALLEL=2 TTS_LANG=en ./elevenlabs_premade_tts_payloads/run_all_tts_parallel.sh
+#   MAX_PARALLEL=2 TTS_LANG=de ./elevenlabs_premade_tts_payloads/run_all_tts_parallel.sh
+#   MAX_PARALLEL=2 TTS_LANG=es ./elevenlabs_premade_tts_payloads/run_all_tts_parallel.sh
+#
+# Tek ses TR:
+curl -sS -w "\nHTTP %{http_code}\n" \
+  "https://api.elevenlabs.io/v1/text-to-speech/pNInz6obpgDQGcFmaJgB" \
+  -H "xi-api-key: ${ELEVENLABS_API_KEY}" \
+  -H "Content-Type: application/json" \
+  -d @elevenlabs_premade_tts_payloads/tts_eleven_turbo_v2_5__Adam__pNInz6obpgDQGcFmaJgB.json \
+  -o adam_ornek.mp3
+#
+# Tek ses EN:
+curl -sS -w "\nHTTP %{http_code}\n" \
+  "https://api.elevenlabs.io/v1/text-to-speech/pNInz6obpgDQGcFmaJgB" \
+  -H "xi-api-key: ${ELEVENLABS_API_KEY}" \
+  -H "Content-Type: application/json" \
+  -d @elevenlabs_premade_tts_payloads/tts_eleven_turbo_v2_5__Adam_en__pNInz6obpgDQGcFmaJgB.json \
+  -o adam_en_ornek.mp3
+#
+# Tek ses DE:
+curl -sS -w "\nHTTP %{http_code}\n" \
+  "https://api.elevenlabs.io/v1/text-to-speech/pNInz6obpgDQGcFmaJgB" \
+  -H "xi-api-key: ${ELEVENLABS_API_KEY}" \
+  -H "Content-Type: application/json" \
+  -d @elevenlabs_premade_tts_payloads/tts_eleven_turbo_v2_5__Adam_de__pNInz6obpgDQGcFmaJgB.json \
+  -o adam_de_ornek.mp3
+#
+# Tek ses ES:
+curl -sS -w "\nHTTP %{http_code}\n" \
+  "https://api.elevenlabs.io/v1/text-to-speech/pNInz6obpgDQGcFmaJgB" \
+  -H "xi-api-key: ${ELEVENLABS_API_KEY}" \
+  -H "Content-Type: application/json" \
+  -d @elevenlabs_premade_tts_payloads/tts_eleven_turbo_v2_5__Adam_es__pNInz6obpgDQGcFmaJgB.json \
+  -o adam_es_ornek.mp3
+
+  export ELEVENLABS_API_KEY='sk_07e8fd8e6fd646460c02bb71a80766a31ddc46662481c21c'
+TTS_LANG=es ./elevenlabs_premade_tts_payloads/run_all_tts_parallel.sh
+
+npx supabase functions deploy generate-story-low generate-story-high generate-audio-low --project-ref uaoceliprdmaenpamfzl
+npx supabase functions delete generate-story --project-ref uaoceliprdmaenpamfzl
+
+npx supabase functions delete generate-media --project-ref uaoceliprdmaenpamfzl
+
+pip install requests
+export FISH_API_KEY="sk_38003528-5c4b-476d-a01b-89355682c085"
+python fish_list_premade_voices.py
+
+export ELEVENLABS_API_KEY='sk_07e8fd8e6fd646460c02bb71a80766a31ddc46662481c21c'
+./elevenlabs_premade_tts_payloads/build_tr_casting.sh
+# Çıktı: elevenlabs_premade_tts_payloads/casting_tr/final/<role>.mp3 (8 dosya)
+
+npx supabase login
+npx supabase link --project-ref uaoceliprdmaenpamfzl
+
+OPENAI_API_KEY=sk-proj-2_wjXQ6QzBf_gqY9G7f2d_N7Bw5O_QKd1n4mT3N8L6Y1S5G8J2H4K7M9N1P3R5T7V9X1Z3B5D7F9H1J3L5N7P9R1T3V5X7Z9B1D3F5H7J9L1N3P5R7T9V1X3Z5B7D9F1H3J5L7N9P1R3T5V7X9Z1B3D5F7H9J1L3N5P7R9T1V3X5Z7B9D1F3H5J7L9N1P3R5T7V9X1Z3B5D7F9H1J3L5N7P9R1T3V5X7Z9B1D3F5H7J9L1N3P5R7T9V1X3Z5B7D9F1H3J5L7N9P1R3T5V7X9Z1B3D5F7H9J1L3N5P7R9T1V3X5Z7B9D1F3H5J7L9N1P3R5T7V9X1Z3B5D7F9H1J3L5N7P9R1T3V5X7Z9 npm run tts:openai-previews
+
+OPENAI_API_KEY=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 npm run tts:openai-previews:long
+
+npx supabase secrets set XAI_API_KEY="xai-vYUNWT9ksG7CySG5rxJfFf29qQ5OSfOXRK7faGYXiq2ibcuF52m2sU3KsRqvfokNUheLCQwgwWvzg3D2" --project-ref uaoceliprdmaenpamfzl
+
+cd /Users/ilyasc/Desktop/kaka/kaka_mobile
+export XAI_API_KEY='xai-vYUNWT9ksG7CySG5rxJfFf29qQ5OSfOXRK7faGYXiq2ibcuF52m2sU3KsRqvfokNUheLCQwgwWvzg3D2'   # xAI Console’dan
+npm run tts:xai-previews

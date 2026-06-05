@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "language_code": "tr",
+    "model_id": "eleven_v3",
+    "read_aloud_style": "calm",
+    "gap_ms": 350,
+    "concurrency": 4,
+    "mode": "single_narrator",
+    "output": "story_tts/sevginin_gucu/sevginin_gucu_v3_ogeday.mp3"
+  },
+  "voices": {
+    "Anlatıcı": {
+      "role": "narrator",
+      "gender": "male",
+      "voice_id": "bIHbv24MWmeRgasZH58o",
+      "source_key": "PREMADE_NARRATOR_TR_OGEDAY",
+      "voice_settings": {
+        "stability": 0.35,
+        "style": 0,
+        "speed": 0.72,
+        "similarity_boost": 0.75,
+        "use_speaker_boost": true
+      }
+    }
+  },
+  "script": [
+    {
+      "idx": 1,
+      "speaker": "Anlatıcı",
+      "text": "[calm] Yavru Yunus epeydir yüzüyormuş, güneşli, masmavi denizde. Birden sular kararmış, önündeki mercan yolunda.\n\n[thoughtful] Akşam yaklaşmış, yakında deniz kararacakmış. Yavru Yunus şaşırmış yolunu, sağdan mı yoksa soldan mıymış doğrusu?\n\n[gentle] Tüm güneş batarken, denizdeki dostları çıkagelmiş.\n\n[reassuring] \"Deniz yıldızlarından yardım istesene,\" demiş biri, \"onlar her şeyi bilirmiş.\"\n\n[warmly] \"Senin yolunu bir güzel aydınlatacak özel güçleri var. Ama sevgiye inanman şart, yoksa söner tüm ışıklar.\"\n\n[wonder] Kayanın üstünde parlayan bir deniz yıldızı belirip Yavru Yunus'u şaşırtmış.\n\n[whispers] Yıldız, \"Mutlu anlarını hatırla, gözlerini kapa, yuvanı düşün,\" diye fısıldamış.\n\n[softly] Yavru Yunus gözlerini yumup, annesiyle ilk kez denize açıldığı günü düşünmüş. Birlikte yüzmüşler, dalgaların üstünden zıplamışlar, sonra köpüklerin arasında dinlenmişler. Ne de güzel bir günmüş.\n\n[happy] \"Biz ışıldayıp parlarız, sen hatırladıkça sevdiğin şeyleri.\" Böyle demiş Deniz Yıldızı ve ışıl ışıl parlamış hepsi.\n\n[sad] Yavru Yunus yuvasını ne de çok özlemiş. Ah, sıcacık koyda dinlenmeyi nasıl da istemiş.\n\n[determined] O yüzden sımsıkı yummuş gözlerini. Demiş ki: \"Benim bütün anılarım sihirli!\"\n\n[warmly] Derken, Yavru Yunus içini ısıtan bir şey hatırlamış. Fırtınalı bir günde, babasıyla birlikte mercanların arasında saklambaç oynuyorlarmış.\n\n[reassuring] \"Seni yuvana götüreceğiz,\" demiş deniz yıldızı. \"Hatırladığın her güzellikte, sevginin gücüyle daha da çoğalacağız, hiç korku kalmasın içinde.\"\n\n[wonder] Sahiden de pek çok deniz yıldızı gelmiş, Yavru Yunus yüzerken. Parladıkça parlamışlar, o en güzel anlarını düşünürken.\n\n[confident] Yanında ışıldayan arkadaşları varken Yavru Yunus daha cesur, daha güçlüymüş. Karanlık bir mağaranın içinden, hiç korkmadan geçmiş.\n\n[curious] Sonra aniden, derinlerde süzülen büyük bir gölge görmüş. Kocaman yüzgeçleri varmış, sivri dişleri, parlayan da gözleri. Yavru Yunus titremiş: \"Bu ne olabilir ki?\"\n\n[scared] Bütün mutlu anlarını unutmuş, deniz yıldızlarının ışığı sönmüş. Yavru Yunus gölgeden korktuğu için, deniz karanlığa gömülmüş.\n\n[deep voice] UVUUU-UVUUU-UVUUU! \"Ben arkadaşın Balina,\" diye bir ses gelmiş derinlerden.\n\n[gentle] \"Unutma, yuvana gitmek istiyorsan, sevginin gücünü hiç çıkarmamalısın aklından.\"\n\n[determined] Yavru Yunus bütün gücüyle yuvasındaki en güzel anısını düşünmeye başlamış. Anne babasına sokulduğu anlarda asla yalnız olmazmış.\n\n[excited] HOOOOOOOP! Sihir yağmış sanki, deniz yıldızları tekrar parlamışlar. Yuvaya, sıcacık koya giden yolu aydınlatmışlar.\n\n[happy] İşte, koyun girişinde annesi ve babası bekliyormuş, yüzgeçlerini kocaman açmışlar. Yavru Yunus'a sokulup bir güzel sarılmışlar, sonra da hemen yanlarına almışlar.\n\n[cheerfully] \"Harika bir maceraydı,\" demiş Yavru Yunus, \"birçok yeni arkadaş buldum. Yuvama dönmeme yardım ettiler, sevginin gücünü de öğrenmiş oldum.\"\n\n[warmly] Yavru Yunus kalbindeki sevgiyle yuvasının yolunu bulmayı başarmış. Annesi babası yanındaymış, artık hiç ayrılmayacaklarmış."
+    }
+  ]
+}

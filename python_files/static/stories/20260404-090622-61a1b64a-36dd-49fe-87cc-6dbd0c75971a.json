@@ -1,0 +1,296 @@
+{
+  "story_id": "61a1b64a-36dd-49fe-87cc-6dbd0c75971a",
+  "profile_id": "mock-venus-001",
+  "story_text": "Bir zamanlar, sıcak ve rahat bir evde yaşayan küçük bir kız vardı. Adı Venus'tu. Evlerinde kitaplarla dolu kocaman bir oda vardı. Bu oda, sihirli bir köşeye sahipti. Orada eski bir kitap bulunurdu. Ne zaman açsan, içinden türlü türlü hikayeler çıkardı.\n\nBir gün, Venus odaya girdi ve sihirli kitabı açtı. Birden kitabın içinden beyaz bir güvercin uçuverdi. Güvercin, Venus’e bakarak, \"Hello!\" dedi. Venus şaşırdı ama güvercin o kadar dostça görünüyordu ki, korkmasına gerek yoktu.\n\nGüvercin, Venus’e, \"Benim adım Sparkle. Bizim ülkemizde herkes birbirine kindness gösterir, bu yüzden orası çok huzurlu,\" dedi.\n\nVenus merakla sordu, \"Kindness nasıl bir şeydir?\"\n\nSparkle, \"Kindness, başkalarına iyi davranmak, onların mutlu olmalarını sağlamak demektir,\" diye cevap verdi. \"Mesela, birine yardım ettiğinde veya güzel bir söz söylediğinde kindness yapmış olursun.\"\n\nVenus düşündü. \"Ben de mi böyle yapabilirim?\"\n\n\"Tabii ki!\" dedi Sparkle. \"Her kalpte bir parça kindness vardır. Hadi, seninle birlikte kindness tohumları ekelim.\"\n\nVenus, Sparkle’ın peşinden gitmeye karar verdi. Sparkle, küçük kanatlarıyla odanın köşesine uçtu ve sihirli bir çantadan birkaç tane parlak tohum çıkardı. \"Bu tohumları, başkalarına iyi davrandığın zaman ekebiliriz,\" dedi Sparkle.\n\nVenus hemen yanında duran peluş ayıya sarıldı. \"Bunun gibi mi?\" dedi.\n\nSparkle gülümseyerek, \"Evet! İşte bu bir kindness!\"\n\nVenus, gün boyunca çocukca kalbinde nice kindness tohumları ekmeye devam etti. Oyun oynarken, oyuncaklarını arkadaşlarıyla paylaştı. Kardeşi üzgün olduğunda onu neşelendirdi.\n\nGün sonunda, Sparkle, \"Well done!\" dedi. \"Senin kindness tohumların gün geçtikçe büyüyecek ve herkes için sıcak bir dünya oluşturacak.\"\n\nVenus, sıcak bir battaniyeye dolandı ve yavaşça gözlerini kapadı. Sparkle, ona iyi geceler dileyip sihirli kitabına geri döndü.\n\nVenus, kalbinde bir tatlılıkla uykuya daldı, çünkü kindness’ın gücünü öğrenmişti. Artık her sabah, yeni bir kindness doğuyordu.\n\nVe o gece, Venus derin bir huzur içinde uyudu, çünkü kindness’la dolup taşan kalpler, en güzel rüyalarla dolardı.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-04T09:06:22.525984+00:00",
+  "generation_origin": "sifirdan",
+  "title": "Venus ve Sihirli Güvercin",
+  "preference_snapshot": {
+    "main_purpose": "Emotional Growth",
+    "concept_value": "Kindness",
+    "foreign_words": "few",
+    "favorites": [],
+    "perspective": "third_person",
+    "length": "short",
+    "story_setting": "home"
+  },
+  "diagnostic_id": "7a9c1cb6",
+  "static_file_stem": "20260404-090622-61a1b64a-36dd-49fe-87cc-6dbd0c75971a",
+  "story_text_url": "http://127.0.0.1:8083/story-text/20260404-090622-61a1b64a-36dd-49fe-87cc-6dbd0c75971a.txt",
+  "story_text_filename": "20260404-090622-61a1b64a-36dd-49fe-87cc-6dbd0c75971a.txt",
+  "prompt_filename": "20260404-090622-61a1b64a-36dd-49fe-87cc-6dbd0c75971a.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260404-090622-61a1b64a-36dd-49fe-87cc-6dbd0c75971a.jpg",
+  "audio_filename": "20260404-090622-61a1b64a-36dd-49fe-87cc-6dbd0c75971a.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a94e20e/1vJRtRgja5gcI3vLdLtao.jpg",
+  "audio_timeline": [
+    {
+      "text": "Bir zamanlar, sıcak ve rahat bir evde yaşayan küçük bir kız vardı.",
+      "startMs": 0,
+      "endMs": 7364,
+      "index": 0
+    },
+    {
+      "text": "Adı Venus'tu.",
+      "startMs": 7364,
+      "endMs": 8700,
+      "index": 1
+    },
+    {
+      "text": "Evlerinde kitaplarla dolu kocaman bir oda vardı.",
+      "startMs": 8700,
+      "endMs": 13005,
+      "index": 2
+    },
+    {
+      "text": "Bu oda, sihirli bir köşeye sahipti.",
+      "startMs": 13005,
+      "endMs": 16806,
+      "index": 3
+    },
+    {
+      "text": "Orada eski bir kitap bulunurdu.",
+      "startMs": 16806,
+      "endMs": 19924,
+      "index": 4
+    },
+    {
+      "text": "Ne zaman açsan, içinden türlü türlü hikayeler çıkardı.",
+      "startMs": 19924,
+      "endMs": 24912,
+      "index": 5
+    },
+    {
+      "text": "Bir gün, Venus odaya girdi ve sihirli kitabı açtı.",
+      "startMs": 24912,
+      "endMs": 30494,
+      "index": 6
+    },
+    {
+      "text": "Birden kitabın içinden beyaz bir güvercin uçuverdi.",
+      "startMs": 30494,
+      "endMs": 34799,
+      "index": 7
+    },
+    {
+      "text": "Güvercin, Venus’e bakarak, \"Hello!\"",
+      "startMs": 34799,
+      "endMs": 37679,
+      "index": 8
+    },
+    {
+      "text": "dedi.",
+      "startMs": 37679,
+      "endMs": 38421,
+      "index": 9
+    },
+    {
+      "text": "Venus şaşırdı ama güvercin o kadar dostça görünüyordu ki, korkmasına gerek yoktu.",
+      "startMs": 38421,
+      "endMs": 45785,
+      "index": 10
+    },
+    {
+      "text": "Güvercin, Venus’e, \"Benim adım Sparkle.",
+      "startMs": 45785,
+      "endMs": 49259,
+      "index": 11
+    },
+    {
+      "text": "Bizim ülkemizde herkes birbirine kindness gösterir, bu yüzden orası çok huzurlu,\"",
+      "startMs": 49259,
+      "endMs": 56148,
+      "index": 12
+    },
+    {
+      "text": "dedi.",
+      "startMs": 56148,
+      "endMs": 56890,
+      "index": 13
+    },
+    {
+      "text": "Venus merakla sordu, \"Kindness nasıl bir şeydir?\"",
+      "startMs": 56890,
+      "endMs": 61463,
+      "index": 14
+    },
+    {
+      "text": "Sparkle, \"Kindness, başkalarına iyi davranmak, onların mutlu olmalarını sağlamak demektir,\"",
+      "startMs": 61463,
+      "endMs": 67936,
+      "index": 15
+    },
+    {
+      "text": "diye cevap verdi.",
+      "startMs": 67936,
+      "endMs": 69866,
+      "index": 16
+    },
+    {
+      "text": "\"Mesela, birine yardım ettiğinde veya güzel bir söz söylediğinde kindness yapmış olursun.\"",
+      "startMs": 69866,
+      "endMs": 77408,
+      "index": 17
+    },
+    {
+      "text": "Venus düşündü.",
+      "startMs": 77408,
+      "endMs": 78744,
+      "index": 18
+    },
+    {
+      "text": "\"Ben de mi böyle yapabilirim?\"",
+      "startMs": 78744,
+      "endMs": 82040,
+      "index": 19
+    },
+    {
+      "text": "\"Tabii ki!\"",
+      "startMs": 82040,
+      "endMs": 83554,
+      "index": 20
+    },
+    {
+      "text": "dedi Sparkle.",
+      "startMs": 83554,
+      "endMs": 84890,
+      "index": 21
+    },
+    {
+      "text": "\"Her kalpte bir parça kindness vardır.",
+      "startMs": 84890,
+      "endMs": 88780,
+      "index": 22
+    },
+    {
+      "text": "Hadi, seninle birlikte kindness tohumları ekelim.\"",
+      "startMs": 88780,
+      "endMs": 92759,
+      "index": 23
+    },
+    {
+      "text": "Venus, Sparkle’ın peşinden gitmeye karar verdi.",
+      "startMs": 92759,
+      "endMs": 96560,
+      "index": 24
+    },
+    {
+      "text": "Sparkle, küçük kanatlarıyla odanın köşesine uçtu ve sihirli bir çantadan birkaç tane parlak tohum çıkardı.",
+      "startMs": 96560,
+      "endMs": 105706,
+      "index": 25
+    },
+    {
+      "text": "\"Bu tohumları, başkalarına iyi davrandığın zaman ekebiliriz,\"",
+      "startMs": 105706,
+      "endMs": 110219,
+      "index": 26
+    },
+    {
+      "text": "dedi Sparkle.",
+      "startMs": 110219,
+      "endMs": 111555,
+      "index": 27
+    },
+    {
+      "text": "Venus hemen yanında duran peluş ayıya sarıldı.",
+      "startMs": 111555,
+      "endMs": 115860,
+      "index": 28
+    },
+    {
+      "text": "\"Bunun gibi mi?\"",
+      "startMs": 115860,
+      "endMs": 117968,
+      "index": 29
+    },
+    {
+      "text": "dedi.",
+      "startMs": 117968,
+      "endMs": 118710,
+      "index": 30
+    },
+    {
+      "text": "Sparkle gülümseyerek, \"Evet!",
+      "startMs": 118710,
+      "endMs": 120907,
+      "index": 31
+    },
+    {
+      "text": "İşte bu bir kindness!\"",
+      "startMs": 120907,
+      "endMs": 123609,
+      "index": 32
+    },
+    {
+      "text": "Venus, gün boyunca çocukca kalbinde nice kindness tohumları ekmeye devam etti.",
+      "startMs": 123609,
+      "endMs": 130379,
+      "index": 33
+    },
+    {
+      "text": "Oyun oynarken, oyuncaklarını arkadaşlarıyla paylaştı.",
+      "startMs": 130379,
+      "endMs": 133586,
+      "index": 34
+    },
+    {
+      "text": "Kardeşi üzgün olduğunda onu neşelendirdi.",
+      "startMs": 133586,
+      "endMs": 136704,
+      "index": 35
+    },
+    {
+      "text": "Gün sonunda, Sparkle, \"Well done!\"",
+      "startMs": 136704,
+      "endMs": 140178,
+      "index": 36
+    },
+    {
+      "text": "dedi.",
+      "startMs": 140178,
+      "endMs": 140920,
+      "index": 37
+    },
+    {
+      "text": "\"Senin kindness tohumların gün geçtikçe büyüyecek ve herkes için sıcak bir dünya oluşturacak.\"",
+      "startMs": 140920,
+      "endMs": 148967,
+      "index": 38
+    },
+    {
+      "text": "Venus, sıcak bir battaniyeye dolandı ve yavaşça gözlerini kapadı.",
+      "startMs": 148967,
+      "endMs": 154549,
+      "index": 39
+    },
+    {
+      "text": "Sparkle, ona iyi geceler dileyip sihirli kitabına geri döndü.",
+      "startMs": 154549,
+      "endMs": 160131,
+      "index": 40
+    },
+    {
+      "text": "Venus, kalbinde bir tatlılıkla uykuya daldı, çünkü kindness’ın gücünü öğrenmişti.",
+      "startMs": 160131,
+      "endMs": 166396,
+      "index": 41
+    },
+    {
+      "text": "Artık her sabah, yeni bir kindness doğuyordu.",
+      "startMs": 166396,
+      "endMs": 170791,
+      "index": 42
+    },
+    {
+      "text": "Ve o gece, Venus derin bir huzur içinde uyudu, çünkü kindness’la dolup taşan kalpler, en güzel rüyalarla dolardı.",
+      "startMs": 170791,
+      "endMs": 181920,
+      "index": 43
+    }
+  ],
+  "audio_duration_ms": 181920
+}

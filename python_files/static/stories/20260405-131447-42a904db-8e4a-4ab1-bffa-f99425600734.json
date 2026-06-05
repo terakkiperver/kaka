@@ -1,0 +1,248 @@
+{
+  "story_id": "42a904db-8e4a-4ab1-bffa-f99425600734",
+  "profile_id": "mock-venus-001",
+  "story_text": "Once upon a time, in a bustling city filled with honking cars and busy people, lived a cheerful girl named Venus. With her bright, curious eyes, Venus loved exploring the world around her.\n\nOne sunny morning, Venus skipped down to the park. The trees swayed gently in the breeze, and the swings creaked with laughter. As she played, she noticed something sparkling in the grass. It was a tiny, shimmering wand!\n\nVenus picked up the wand, and to her surprise, it spoke! \"Hello, Venus,\" it whispered softly. \"I can grant wishes, but remember, honesty is the greatest magic of all.\"\n\nWith wide eyes, Venus held the wand tightly. She thought of all the wonderful wishes she could make. Just then, her friend Max ran up, panting. \"Hey, Venus! Have you seen my missing marble? I can't find it anywhere.\"\n\nVenus thought about the wand, wondering if she could wish for Max's marble. But she remembered what the wand had said. Taking a deep breath, she told Max, \"I haven't seen your marble, but let's look for it together.\"\n\nThey searched high and low, under every bush and swing. Finally, near the park's sandy corner, they found Max's shiny marble glinting in the sunlight!\n\nMax beamed with joy. \"Thank you, Venus! You're the best!\" he shouted, bouncing with excitement.\n\nFeeling happy and proud, Venus realized she didn't need any wish for such a big smile. That warm feeling was better than magic.\n\nThe wand twinkled softly in her hand, \"Well done, Venus. Honest hearts shine the brightest.\"\n\nAs the day ended, Venus bid goodbye to Max and wandered home. The city lights twinkled like stars as she walked along the crowded street, the magical wand still whispering gently in her hand.\n\nThat evening, Venus gently placed the wand under her pillow. She knew it would continue to guide her and remind her why honesty mattered.\n\nAnd so, in the heart of the busy city, with its alleys and parks, Venus learned that being truthful was the most powerful magic of all. Her dreams that night were filled with twinkling stars and smiling faces, safe and warm in the glow of her honest heart.\n\nThe end.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-05T13:14:47.629324+00:00",
+  "generation_origin": "sifirdan",
+  "title": "Venus and the Whispering Wand",
+  "preference_snapshot": {
+    "main_purpose": "Emotional Growth",
+    "concept_value": "Honesty",
+    "foreign_words": "none",
+    "favorites": [],
+    "perspective": "third_person",
+    "length": "short",
+    "story_setting": "city"
+  },
+  "diagnostic_id": "770a12ea",
+  "static_file_stem": "20260405-131447-42a904db-8e4a-4ab1-bffa-f99425600734",
+  "story_text_url": "http://10.22.255.51:8083/story-text/20260405-131447-42a904db-8e4a-4ab1-bffa-f99425600734.txt",
+  "story_text_filename": "20260405-131447-42a904db-8e4a-4ab1-bffa-f99425600734.txt",
+  "prompt_filename": "20260405-131447-42a904db-8e4a-4ab1-bffa-f99425600734.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260405-131447-42a904db-8e4a-4ab1-bffa-f99425600734.jpg",
+  "audio_filename": "20260405-131447-42a904db-8e4a-4ab1-bffa-f99425600734.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a9509a1/bHCwQ-5O_zmdtT6EgT1YT.jpg",
+  "audio_timeline": [
+    {
+      "text": "Once upon a time, in a bustling city filled with honking cars and busy people, lived a cheerful girl named Venus.",
+      "startMs": 0,
+      "endMs": 9107,
+      "index": 0
+    },
+    {
+      "text": "With her bright, curious eyes, Venus loved exploring the world around her.",
+      "startMs": 9107,
+      "endMs": 14410,
+      "index": 1
+    },
+    {
+      "text": "One sunny morning, Venus skipped down to the park.",
+      "startMs": 14410,
+      "endMs": 18382,
+      "index": 2
+    },
+    {
+      "text": "The trees swayed gently in the breeze, and the swings creaked with laughter.",
+      "startMs": 18382,
+      "endMs": 24045,
+      "index": 3
+    },
+    {
+      "text": "As she played, she noticed something sparkling in the grass.",
+      "startMs": 24045,
+      "endMs": 28440,
+      "index": 4
+    },
+    {
+      "text": "It was a tiny, shimmering wand!",
+      "startMs": 28440,
+      "endMs": 31144,
+      "index": 5
+    },
+    {
+      "text": "Venus picked up the wand, and to her surprise, it spoke!",
+      "startMs": 31144,
+      "endMs": 36025,
+      "index": 6
+    },
+    {
+      "text": "\"Hello, Venus,\"",
+      "startMs": 36025,
+      "endMs": 37123,
+      "index": 7
+    },
+    {
+      "text": "it whispered softly.",
+      "startMs": 37123,
+      "endMs": 38496,
+      "index": 8
+    },
+    {
+      "text": "\"I can grant wishes, but remember, honesty is the greatest magic of all.\"",
+      "startMs": 38496,
+      "endMs": 44349,
+      "index": 9
+    },
+    {
+      "text": "With wide eyes, Venus held the wand tightly.",
+      "startMs": 44349,
+      "endMs": 47898,
+      "index": 10
+    },
+    {
+      "text": "She thought of all the wonderful wishes she could make.",
+      "startMs": 47898,
+      "endMs": 52229,
+      "index": 11
+    },
+    {
+      "text": "Just then, her friend Max ran up, panting.",
+      "startMs": 52229,
+      "endMs": 55842,
+      "index": 12
+    },
+    {
+      "text": "\"Hey, Venus!",
+      "startMs": 55842,
+      "endMs": 56983,
+      "index": 13
+    },
+    {
+      "text": "Have you seen my missing marble?",
+      "startMs": 56983,
+      "endMs": 59624,
+      "index": 14
+    },
+    {
+      "text": "I can't find it anywhere.\"",
+      "startMs": 59624,
+      "endMs": 61969,
+      "index": 15
+    },
+    {
+      "text": "Venus thought about the wand, wondering if she could wish for Max's marble.",
+      "startMs": 61969,
+      "endMs": 67632,
+      "index": 16
+    },
+    {
+      "text": "But she remembered what the wand had said.",
+      "startMs": 67632,
+      "endMs": 71118,
+      "index": 17
+    },
+    {
+      "text": "Taking a deep breath, she told Max, \"I haven't seen your marble, but let's look for it together.\"",
+      "startMs": 71118,
+      "endMs": 79147,
+      "index": 18
+    },
+    {
+      "text": "They searched high and low, under every bush and swing.",
+      "startMs": 79147,
+      "endMs": 83542,
+      "index": 19
+    },
+    {
+      "text": "Finally, near the park's sandy corner, they found Max's shiny marble glinting in the sunlight!",
+      "startMs": 83542,
+      "endMs": 90113,
+      "index": 20
+    },
+    {
+      "text": "Max beamed with joy.",
+      "startMs": 90113,
+      "endMs": 91909,
+      "index": 21
+    },
+    {
+      "text": "\"Thank you, Venus!",
+      "startMs": 91909,
+      "endMs": 93472,
+      "index": 22
+    },
+    {
+      "text": "You're the best!\"",
+      "startMs": 93472,
+      "endMs": 94972,
+      "index": 23
+    },
+    {
+      "text": "he shouted, bouncing with excitement.",
+      "startMs": 94972,
+      "endMs": 97254,
+      "index": 24
+    },
+    {
+      "text": "Feeling happy and proud, Venus realized she didn't need any wish for such a big smile.",
+      "startMs": 97254,
+      "endMs": 104184,
+      "index": 25
+    },
+    {
+      "text": "That warm feeling was better than magic.",
+      "startMs": 104184,
+      "endMs": 107247,
+      "index": 26
+    },
+    {
+      "text": "The wand twinkled softly in her hand, \"Well done, Venus.",
+      "startMs": 107247,
+      "endMs": 111832,
+      "index": 27
+    },
+    {
+      "text": "Honest hearts shine the brightest.\"",
+      "startMs": 111832,
+      "endMs": 114177,
+      "index": 28
+    },
+    {
+      "text": "As the day ended, Venus bid goodbye to Max and wandered home.",
+      "startMs": 114177,
+      "endMs": 119417,
+      "index": 29
+    },
+    {
+      "text": "The city lights twinkled like stars as she walked along the crowded street, the magical wand still whispering gently in her hand.",
+      "startMs": 119417,
+      "endMs": 128883,
+      "index": 30
+    },
+    {
+      "text": "That evening, Venus gently placed the wand under her pillow.",
+      "startMs": 128883,
+      "endMs": 133278,
+      "index": 31
+    },
+    {
+      "text": "She knew it would continue to guide her and remind her why honesty mattered.",
+      "startMs": 133278,
+      "endMs": 139300,
+      "index": 32
+    },
+    {
+      "text": "And so, in the heart of the busy city, with its alleys and parks, Venus learned that being truthful was the most powerful magic of all.",
+      "startMs": 139300,
+      "endMs": 150583,
+      "index": 33
+    },
+    {
+      "text": "Her dreams that night were filled with twinkling stars and smiling faces, safe and warm in the glow of her honest heart.",
+      "startMs": 150583,
+      "endMs": 160049,
+      "index": 34
+    },
+    {
+      "text": "The end.",
+      "startMs": 160049,
+      "endMs": 161016,
+      "index": 35
+    }
+  ],
+  "audio_duration_ms": 161016
+}

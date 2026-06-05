@@ -1,0 +1,351 @@
+{
+  "story_id": "3f24fe02-33ca-491a-829d-418ecb6ca13c",
+  "profile_id": "mock-venus-001",
+  "story_text": "O akşam, odam çok sakindi. Perdeler kapanmıştı, dışarıda küçük yıldızlar parlıyordu. Annem, “Uyku zamanı yaklaştı,” dedi. Ben de yatağıma girdim, yorganımı çektim. Tam o sırada, yastığımın yanından incecik, ışıklı bir ses duydum.\n\n“Merhaba,” dedi ses, “ben uyku perisi Lila.”\n\nGözlerimi kırptım. Küçük, parlayan bir peri gördüm. “Merhaba Lila,” dedim fısıltıyla. “Benimle konuşur musun? Henüz uykum tam gelmedi.”\n\nLila gülümsedi. “Olur,” dedi. “Bu gece kindness, yani *iyilik* hakkında konuşalım. Çünkü kalbi yumuşak olan çocuklar çok güzel rüyalar görür.”\n\n“Ben iyiyim galiba,” dedim. “Ama bazen sinirleniyorum.”\n\n“Sinirlenmek normal,” dedi Lila. “Önemli olan, kalbinde yine de kindness saklaman. Bugün kime iyi davrandın, hatırlıyor musun?”\n\nBiraz düşündüm. “Bugün parka gittim,” dedim. “Bir çocuk düştü, dizini acıttı. Yanına koştum, ‘İyi misin?’ diye sordum. Onunla birlikte bankta oturdum.”\n\n“İşte bu gerçek kindness,” dedi Lila. “Bir de oyuncaklarını paylaştın mı?”\n\n“Evet,” dedim. “Kamyonumu vermek istemedim ama sonra düşündüm: ‘Sharing is good.’ Sonra kamyonu verdim. Beraber oynayınca daha çok fun oldu.”\n\nLila başını salladı. “See?” dedi. “Kalbin çok güzel. Böyle kalpler, geceleri güvenli bir ışık gibi parlar. O ışık, kötü rüyaları uzak tutar.”\n\n“Peki ya yarın kızarsam?” diye sordum biraz endişeyle.\n\n“O zaman derin nefes alırsın,” dedi Lila. “İçinden sayarsın: one, two, three. Sonra şöyle söylersin: ‘Kalbim iyi, ben nazik olabilirim.’ Her zaman yeniden kindness seçebilirsin.”\n\nGöz kapaklarım ağırlaşmaya başladı. Yorganımın altında sıcacık hissettim. Lila, yastığımın üstüne minicik bir yıldız tozu bıraktı.\n\n“Bu ne?” diye fısıldadım.\n\n“Bu, senin kalbinin ışığı,” dedi. “Her gece sen uyurken seni hatırlatacak: Sen iyi, nazik ve sevilen bir çocuksun. Yalnız değilsin. Ailen seni çok seviyor, ben de buradayım.”\n\nOdam daha da sakinleşti. Dışarıdaki sesler uzaklaştı. İçimden, “Bugün iyi olduğum için mutluyum,” diye geçirdim. Yastığıma sarıldım.\n\nLila yavaşça uzaklaşırken kulağıma son kez fısıldadı: “Güvende ve sevginin içindesin. Huzurla uyu, küçük kalp. Yarın yine kindness dolu bir gün olacak.”\n\nVe ben, sevildiğimi hissederek, yumuşakça, sessizce uykuya daldım.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-03-08T18:28:55.285037+00:00",
+  "generation_origin": "sifirdan",
+  "static_file_stem": "20260308-182855-3f24fe02-33ca-491a-829d-418ecb6ca13c",
+  "story_text_url": "http://127.0.0.1:5001/story-text/20260308-182855-3f24fe02-33ca-491a-829d-418ecb6ca13c.txt",
+  "story_text_filename": "20260308-182855-3f24fe02-33ca-491a-829d-418ecb6ca13c.txt",
+  "prompt_filename": "20260308-182855-3f24fe02-33ca-491a-829d-418ecb6ca13c.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260308-182855-3f24fe02-33ca-491a-829d-418ecb6ca13c.png",
+  "audio_filename": "20260308-182855-3f24fe02-33ca-491a-829d-418ecb6ca13c.mp3",
+  "cover_image_remote_url": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-kZLUsOpdUYmZf8xEr0QNvFt0/user-LS4P7clGfV3QK99agygEQGca/img-n6zmY0XS3znOEUNu7LSZPsma.png?st=2026-03-08T17%3A29%3A17Z&se=2026-03-08T19%3A29%3A17Z&sp=r&sv=2026-02-06&sr=b&rscd=inline&rsct=image/png&skoid=b2c0e1c0-cf97-4e19-8986-8073905d5723&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-08T03%3A42%3A15Z&ske=2026-03-09T03%3A42%3A15Z&sks=b&skv=2026-02-06&sig=zylzmmWK1mMQy20LUVC1wulYZrT4RIXRDQfiuakBiYY%3D",
+  "audio_timeline": [
+    {
+      "text": "O akşam, odam çok sakindi.",
+      "startMs": 0,
+      "endMs": 3132,
+      "index": 0
+    },
+    {
+      "text": "Perdeler kapanmıştı, dışarıda küçük yıldızlar parlıyordu.",
+      "startMs": 3132,
+      "endMs": 6844,
+      "index": 1
+    },
+    {
+      "text": "Annem, “Uyku zamanı yaklaştı,” dedi.",
+      "startMs": 6844,
+      "endMs": 10237,
+      "index": 2
+    },
+    {
+      "text": "Ben de yatağıma girdim, yorganımı çektim.",
+      "startMs": 10237,
+      "endMs": 13949,
+      "index": 3
+    },
+    {
+      "text": "Tam o sırada, yastığımın yanından incecik, ışıklı bir ses duydum.",
+      "startMs": 13949,
+      "endMs": 20068,
+      "index": 4
+    },
+    {
+      "text": "“Merhaba,” dedi ses, “ben uyku perisi Lila.”",
+      "startMs": 20068,
+      "endMs": 24621,
+      "index": 5
+    },
+    {
+      "text": "Gözlerimi kırptım.",
+      "startMs": 24621,
+      "endMs": 25926,
+      "index": 6
+    },
+    {
+      "text": "Küçük, parlayan bir peri gördüm.",
+      "startMs": 25926,
+      "endMs": 29058,
+      "index": 7
+    },
+    {
+      "text": "“Merhaba Lila,” dedim fısıltıyla.",
+      "startMs": 29058,
+      "endMs": 31784,
+      "index": 8
+    },
+    {
+      "text": "“Benimle konuşur musun?",
+      "startMs": 31784,
+      "endMs": 33843,
+      "index": 9
+    },
+    {
+      "text": "Henüz uykum tam gelmedi.”",
+      "startMs": 33843,
+      "endMs": 36482,
+      "index": 10
+    },
+    {
+      "text": "Lila gülümsedi.",
+      "startMs": 36482,
+      "endMs": 37787,
+      "index": 11
+    },
+    {
+      "text": "“Olur,” dedi.",
+      "startMs": 37787,
+      "endMs": 39353,
+      "index": 12
+    },
+    {
+      "text": "“Bu gece kindness, yani *iyilik* hakkında konuşalım.",
+      "startMs": 39353,
+      "endMs": 43819,
+      "index": 13
+    },
+    {
+      "text": "Çünkü kalbi yumuşak olan çocuklar çok güzel rüyalar görür.”",
+      "startMs": 43819,
+      "endMs": 49358,
+      "index": 14
+    },
+    {
+      "text": "“Ben iyiyim galiba,” dedim.",
+      "startMs": 49358,
+      "endMs": 52084,
+      "index": 15
+    },
+    {
+      "text": "“Ama bazen sinirleniyorum.”",
+      "startMs": 52084,
+      "endMs": 54143,
+      "index": 16
+    },
+    {
+      "text": "“Sinirlenmek normal,” dedi Lila.",
+      "startMs": 54143,
+      "endMs": 56869,
+      "index": 17
+    },
+    {
+      "text": "“Önemli olan, kalbinde yine de kindness saklaman.",
+      "startMs": 56869,
+      "endMs": 61335,
+      "index": 18
+    },
+    {
+      "text": "Bugün kime iyi davrandın, hatırlıyor musun?”",
+      "startMs": 61335,
+      "endMs": 65221,
+      "index": 19
+    },
+    {
+      "text": "Biraz düşündüm.",
+      "startMs": 65221,
+      "endMs": 66526,
+      "index": 20
+    },
+    {
+      "text": "“Bugün parka gittim,” dedim.",
+      "startMs": 66526,
+      "endMs": 69252,
+      "index": 21
+    },
+    {
+      "text": "“Bir çocuk düştü, dizini acıttı.",
+      "startMs": 69252,
+      "endMs": 72558,
+      "index": 22
+    },
+    {
+      "text": "Yanına koştum, ‘İyi misin?’ diye sordum.",
+      "startMs": 72558,
+      "endMs": 76415,
+      "index": 23
+    },
+    {
+      "text": "Onunla birlikte bankta oturdum.”",
+      "startMs": 76415,
+      "endMs": 79054,
+      "index": 24
+    },
+    {
+      "text": "“İşte bu gerçek kindness,” dedi Lila.",
+      "startMs": 79054,
+      "endMs": 82940,
+      "index": 25
+    },
+    {
+      "text": "“Bir de oyuncaklarını paylaştın mı?”",
+      "startMs": 82940,
+      "endMs": 86159,
+      "index": 26
+    },
+    {
+      "text": "“Evet,” dedim.",
+      "startMs": 86159,
+      "endMs": 87725,
+      "index": 27
+    },
+    {
+      "text": "“Kamyonumu vermek istemedim ama sonra düşündüm: ‘Sharing is good.’ Sonra kamyonu verdim.",
+      "startMs": 87725,
+      "endMs": 95207,
+      "index": 28
+    },
+    {
+      "text": "Beraber oynayınca daha çok fun oldu.”",
+      "startMs": 95207,
+      "endMs": 99006,
+      "index": 29
+    },
+    {
+      "text": "Lila başını salladı.",
+      "startMs": 99006,
+      "endMs": 100891,
+      "index": 30
+    },
+    {
+      "text": "“See?” dedi.",
+      "startMs": 100891,
+      "endMs": 102515,
+      "index": 31
+    },
+    {
+      "text": "“Kalbin çok güzel.",
+      "startMs": 102515,
+      "endMs": 104574,
+      "index": 32
+    },
+    {
+      "text": "Böyle kalpler, geceleri güvenli bir ışık gibi parlar.",
+      "startMs": 104574,
+      "endMs": 109446,
+      "index": 33
+    },
+    {
+      "text": "O ışık, kötü rüyaları uzak tutar.”",
+      "startMs": 109446,
+      "endMs": 113332,
+      "index": 34
+    },
+    {
+      "text": "“Peki ya yarın kızarsam?” diye sordum biraz endişeyle.",
+      "startMs": 113332,
+      "endMs": 118436,
+      "index": 35
+    },
+    {
+      "text": "“O zaman derin nefes alırsın,” dedi Lila.",
+      "startMs": 118436,
+      "endMs": 122902,
+      "index": 36
+    },
+    {
+      "text": "“İçinden sayarsın: one, two, three.",
+      "startMs": 122902,
+      "endMs": 126353,
+      "index": 37
+    },
+    {
+      "text": "Sonra şöyle söylersin: ‘Kalbim iyi, ben nazik olabilirim.’ Her zaman yeniden kindness seçebilirsin.”",
+      "startMs": 126353,
+      "endMs": 134502,
+      "index": 38
+    },
+    {
+      "text": "Göz kapaklarım ağırlaşmaya başladı.",
+      "startMs": 134502,
+      "endMs": 136967,
+      "index": 39
+    },
+    {
+      "text": "Yorganımın altında sıcacık hissettim.",
+      "startMs": 136967,
+      "endMs": 139432,
+      "index": 40
+    },
+    {
+      "text": "Lila, yastığımın üstüne minicik bir yıldız tozu bıraktı.",
+      "startMs": 139432,
+      "endMs": 144304,
+      "index": 41
+    },
+    {
+      "text": "“Bu ne?” diye fısıldadım.",
+      "startMs": 144304,
+      "endMs": 147088,
+      "index": 42
+    },
+    {
+      "text": "“Bu, senin kalbinin ışığı,” dedi.",
+      "startMs": 147088,
+      "endMs": 150481,
+      "index": 43
+    },
+    {
+      "text": "“Her gece sen uyurken seni hatırlatacak: Sen iyi, nazik ve sevilen bir çocuksun.",
+      "startMs": 150481,
+      "endMs": 158485,
+      "index": 44
+    },
+    {
+      "text": "Yalnız değilsin.",
+      "startMs": 158485,
+      "endMs": 159790,
+      "index": 45
+    },
+    {
+      "text": "Ailen seni çok seviyor, ben de buradayım.”",
+      "startMs": 159790,
+      "endMs": 164256,
+      "index": 46
+    },
+    {
+      "text": "Odam daha da sakinleşti.",
+      "startMs": 164256,
+      "endMs": 166721,
+      "index": 47
+    },
+    {
+      "text": "Dışarıdaki sesler uzaklaştı.",
+      "startMs": 166721,
+      "endMs": 168606,
+      "index": 48
+    },
+    {
+      "text": "İçimden, “Bugün iyi olduğum için mutluyum,” diye geçirdim.",
+      "startMs": 168606,
+      "endMs": 173739,
+      "index": 49
+    },
+    {
+      "text": "Yastığıma sarıldım.",
+      "startMs": 173739,
+      "endMs": 175044,
+      "index": 50
+    },
+    {
+      "text": "Lila yavaşça uzaklaşırken kulağıma son kez fısıldadı: “Güvende ve sevginin içindesin.",
+      "startMs": 175044,
+      "endMs": 181801,
+      "index": 51
+    },
+    {
+      "text": "Huzurla uyu, küçük kalp.",
+      "startMs": 181801,
+      "endMs": 184353,
+      "index": 52
+    },
+    {
+      "text": "Yarın yine kindness dolu bir gün olacak.”",
+      "startMs": 184353,
+      "endMs": 188732,
+      "index": 53
+    },
+    {
+      "text": "Ve ben, sevildiğimi hissederek, yumuşakça, sessizce uykuya daldım.",
+      "startMs": 188732,
+      "endMs": 193800,
+      "index": 54
+    }
+  ],
+  "audio_duration_ms": 193800
+}

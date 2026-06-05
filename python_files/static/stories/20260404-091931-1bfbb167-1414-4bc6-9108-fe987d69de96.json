@@ -1,0 +1,188 @@
+{
+  "story_id": "1bfbb167-1414-4bc6-9108-fe987d69de96",
+  "profile_id": "mock-venus-001",
+  "story_text": "Bir zamanlar, yemyeşil bir ormanın ortasında Kıpır adında tatlı bir tavşan yaşardı. Kıpır, ormanın en güler yüzlü ve en sevecen yaratıklarından biriydi. Her sabah, güneşin ilk ışıklarıyla birlikte uyanır, çiçeklerin arasından zıplayarak dostlarını selamlar ve herkese gülücükler dağıtırdı.\n\nBir gün, ormanda yaşayan minik kuş Çıtır, kanadını incitmişti ve ağacın tepesinden inemiyordu. Kıpır, hemen onu fark etti ve endişelendi. \"Korkma Çıtır,\" dedi Kıpır, \"sana yardım edeceğim.\"\n\nKıpır, ormandaki diğer arkadaşlarını çağırdı. Koca ayı Bobo, akıllı baykuş Wisey ve sevimli sincap Minikgeldi. Hepsi toplandılar ve Çıtır’ı kurtarmak için bir plan yaptılar.\n\nAğaçların arasında, sihirli asma köprüler yaparak Çıtır’a ulaşmayı başardılar. Ama bu sırada Kıpır, Bobo’nun yardımına ihtiyaç duydu, çünkü köprü sallanıyordu. Bobo büyük kollarıyla köprüyü tuttu ve Çıtır güvenli bir şekilde aşağıya inebildi.\n\nÇıtır, Kıpır’a ve diğer arkadaşlarına minnetle baktı. \"Teşekkür ederim arkadaşlar,\" dedi, \"kanadım iyileşene kadar burada kalabilirim, değil mi?\"\n\nKıpır gülümsedi. \"Tabii ki Çıtır, kendini evinde hisset. Biz bir aileyiz, burada herkes birbirine yardım eder.\"\n\nBöylece, Kıpır ve dostları Çıtır’a özenle baktılar ve onun çabucak iyileşmesini sağladılar. Her akşam Kıpır, güneş batarken titrek yanan yıldızları seyrederken, arkadaşlarıyla birlikte olmaktan ne kadar mutlu olduğunu düşündü. Biliyordu ki gerçek dostluk, her zaman yanında olan arkadaşlar demekti.\n\nVe her yeni gün, ormanı güzellikleriyle doldururken, Kıpır ve arkadaşları sadece dostluk ve iyiliğin gücüyle her sorunu aşabileceklerini biliyorlardı.\n\nBöylece, Kıpır’ın ormanı her zamanki gibi mutlu ve huzurlu bir yer olmaya devam etti. Çünkü orada, kalplerini paylaşan arkadaşlar ve dostluk vardı. Her gece yıldızlar, onların sıcak maceralarını izler ve onlara gülümserdi.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-04T09:19:31.412436+00:00",
+  "generation_origin": "sifirdan",
+  "title": "Dostluk Ormanındaki Sürpriz",
+  "preference_snapshot": {
+    "main_purpose": "Emotional Growth",
+    "concept_value": "Kindness",
+    "foreign_words": "none",
+    "favorites": [],
+    "perspective": "third_person",
+    "length": "short",
+    "story_setting": "nature"
+  },
+  "diagnostic_id": "c73ecd66",
+  "static_file_stem": "20260404-091931-1bfbb167-1414-4bc6-9108-fe987d69de96",
+  "story_text_url": "http://127.0.0.1:8083/story-text/20260404-091931-1bfbb167-1414-4bc6-9108-fe987d69de96.txt",
+  "story_text_filename": "20260404-091931-1bfbb167-1414-4bc6-9108-fe987d69de96.txt",
+  "prompt_filename": "20260404-091931-1bfbb167-1414-4bc6-9108-fe987d69de96.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260404-091931-1bfbb167-1414-4bc6-9108-fe987d69de96.jpg",
+  "audio_filename": "20260404-091931-1bfbb167-1414-4bc6-9108-fe987d69de96.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a94e25d/gj0rMixkLfgqLvt5WQ4Go.jpg",
+  "audio_timeline": [
+    {
+      "text": "Bir zamanlar, yemyeşil bir ormanın ortasında Kıpır adında tatlı bir tavşan yaşardı.",
+      "startMs": 0,
+      "endMs": 7724,
+      "index": 0
+    },
+    {
+      "text": "Kıpır, ormanın en güler yüzlü ve en sevecen yaratıklarından biriydi.",
+      "startMs": 7724,
+      "endMs": 14203,
+      "index": 1
+    },
+    {
+      "text": "Her sabah, güneşin ilk ışıklarıyla birlikte uyanır, çiçeklerin arasından zıplayarak dostlarını selamlar ve herkese gülücükler dağıtırdı.",
+      "startMs": 14203,
+      "endMs": 24513,
+      "index": 2
+    },
+    {
+      "text": "Bir gün, ormanda yaşayan minik kuş Çıtır, kanadını incitmişti ve ağacın tepesinden inemiyordu.",
+      "startMs": 24513,
+      "endMs": 32954,
+      "index": 3
+    },
+    {
+      "text": "Kıpır, hemen onu fark etti ve endişelendi.",
+      "startMs": 32954,
+      "endMs": 37564,
+      "index": 4
+    },
+    {
+      "text": "\"Korkma Çıtır,\"",
+      "startMs": 37564,
+      "endMs": 39090,
+      "index": 5
+    },
+    {
+      "text": "dedi Kıpır, \"sana yardım edeceğim.\"",
+      "startMs": 39090,
+      "endMs": 42641,
+      "index": 6
+    },
+    {
+      "text": "Kıpır, ormandaki diğer arkadaşlarını çağırdı.",
+      "startMs": 42641,
+      "endMs": 46005,
+      "index": 7
+    },
+    {
+      "text": "Koca ayı Bobo, akıllı baykuş Wisey ve sevimli sincap Minikgeldi.",
+      "startMs": 46005,
+      "endMs": 52484,
+      "index": 8
+    },
+    {
+      "text": "Hepsi toplandılar ve Çıtır’ı kurtarmak için bir plan yaptılar.",
+      "startMs": 52484,
+      "endMs": 58246,
+      "index": 9
+    },
+    {
+      "text": "Ağaçların arasında, sihirli asma köprüler yaparak Çıtır’a ulaşmayı başardılar.",
+      "startMs": 58246,
+      "endMs": 64102,
+      "index": 10
+    },
+    {
+      "text": "Ama bu sırada Kıpır, Bobo’nun yardımına ihtiyaç duydu, çünkü köprü sallanıyordu.",
+      "startMs": 64102,
+      "endMs": 71297,
+      "index": 11
+    },
+    {
+      "text": "Bobo büyük kollarıyla köprüyü tuttu ve Çıtır güvenli bir şekilde aşağıya inebildi.",
+      "startMs": 71297,
+      "endMs": 78928,
+      "index": 12
+    },
+    {
+      "text": "Çıtır, Kıpır’a ve diğer arkadaşlarına minnetle baktı.",
+      "startMs": 78928,
+      "endMs": 83538,
+      "index": 13
+    },
+    {
+      "text": "\"Teşekkür ederim arkadaşlar,\"",
+      "startMs": 83538,
+      "endMs": 85687,
+      "index": 14
+    },
+    {
+      "text": "dedi, \"kanadım iyileşene kadar burada kalabilirim, değil mi?\"",
+      "startMs": 85687,
+      "endMs": 91200,
+      "index": 15
+    },
+    {
+      "text": "Kıpır gülümsedi.",
+      "startMs": 91200,
+      "endMs": 92601,
+      "index": 16
+    },
+    {
+      "text": "\"Tabii ki Çıtır, kendini evinde hisset.",
+      "startMs": 92601,
+      "endMs": 96774,
+      "index": 17
+    },
+    {
+      "text": "Biz bir aileyiz, burada herkes birbirine yardım eder.\"",
+      "startMs": 96774,
+      "endMs": 102193,
+      "index": 18
+    },
+    {
+      "text": "Böylece, Kıpır ve dostları Çıtır’a özenle baktılar ve onun çabucak iyileşmesini sağladılar.",
+      "startMs": 102193,
+      "endMs": 109917,
+      "index": 19
+    },
+    {
+      "text": "Her akşam Kıpır, güneş batarken titrek yanan yıldızları seyrederken, arkadaşlarıyla birlikte olmaktan ne kadar mutlu olduğunu düşündü.",
+      "startMs": 109917,
+      "endMs": 120850,
+      "index": 20
+    },
+    {
+      "text": "Biliyordu ki gerçek dostluk, her zaman yanında olan arkadaşlar demekti.",
+      "startMs": 120850,
+      "endMs": 127329,
+      "index": 21
+    },
+    {
+      "text": "Ve her yeni gün, ormanı güzellikleriyle doldururken, Kıpır ve arkadaşları sadece dostluk ve iyiliğin gücüyle her sorunu aşabileceklerini biliyorlardı.",
+      "startMs": 127329,
+      "endMs": 139508,
+      "index": 22
+    },
+    {
+      "text": "Böylece, Kıpır’ın ormanı her zamanki gibi mutlu ve huzurlu bir yer olmaya devam etti.",
+      "startMs": 139508,
+      "endMs": 148478,
+      "index": 23
+    },
+    {
+      "text": "Çünkü orada, kalplerini paylaşan arkadaşlar ve dostluk vardı.",
+      "startMs": 148478,
+      "endMs": 153711,
+      "index": 24
+    },
+    {
+      "text": "Her gece yıldızlar, onların sıcak maceralarını izler ve onlara gülümserdi.",
+      "startMs": 153711,
+      "endMs": 160200,
+      "index": 25
+    }
+  ],
+  "audio_duration_ms": 160200
+}

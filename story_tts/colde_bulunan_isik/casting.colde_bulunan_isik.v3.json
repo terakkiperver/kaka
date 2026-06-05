@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "language_code": "tr",
+    "model_id": "eleven_v3",
+    "read_aloud_style": "calm",
+    "gap_ms": 350,
+    "concurrency": 4,
+    "mode": "single_narrator",
+    "output": "story_tts/colde_bulunan_isik/colde_bulunan_isik_v3.mp3"
+  },
+  "voices": {
+    "Anlatıcı": {
+      "role": "narrator",
+      "gender": "female",
+      "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+      "source_key": "PREMADE_NARRATOR_TR_MAYA",
+      "voice_settings": {
+        "stability": 0.35,
+        "style": 0,
+        "speed": 0.8,
+        "similarity_boost": 0.75,
+        "use_speaker_boost": true
+      }
+    }
+  },
+  "script": [
+    {
+      "idx": 1,
+      "speaker": "Anlatıcı",
+      "text": "[warmly] Çölde Bulunan Işık.\n\n[calm] Kavurucu bir çöl gecesiydi. Çölfaresi kumların arasında tohum arıyordu.\n\n[thoughtful] Bir yerlerde, kumun altında, tohumlar vardı. Ve onları bulmak için çölfaresinin kazması gerekiyordu.\n\n[playfully] HOPP!\n\n[curious] Ve tekrar . . .\n\nTekrar . . .\n\n[puzzled] Bulduğu şey tohuma benzemiyordu.\n\n[curious] Peki ama bu neydi?\n\n[calm] Kimse bu tuhaf şeyin ne olduğunu bilmiyordu. Akrep, \"Bence bu bir fener,\" dedi.\n\n[gentle] Çölfaresi minik patisiyle fenerin üstündeki düğmeye hafifçe bastı.\n\n[surprised] KLİK!\n\n[excited] \"Kutu ışık saçıyor!\" diye çığlık attı akrep şaşkınlıkla.\n\n[wonder] Çevredeki bütün canlılar fenerin etrafına toplandı. Karanlıkta bir anda altın sarısı bir ışık parlamıştı.\n\n[delighted] Çöl tilkisi kulaklarını dikti, kertenkele gözlerini kırpıştırdı, baykuş kanatlarını açtı.\n\n[warmly] Bu, çok büyüleyiciydi. Herkes kendini çok özel hissetmeye başlamıştı.\n\n[calm] Her gece feneri yakmaya başladılar.\n\n[softly] Bazen ışık uzun gölgeler yarattı.\n\n[gentle] Bazen kumda dans eden desenler çizdi.\n\n[excited] Bazen de ışığın etrafında HALKA OLUP DÖNMEK istediler!\n\n[calm] Ve her gece fenerin ışığı çölü aydınlattı.\n\n[sad] Ta ki bir gece fener sönene kadar.\n\n[worried] Hayvanlar feneri dürttüler.\n\n[frustrated] Çölfaresi feneri kuma gömmeyi . . . ve sonra kazıp çıkarmayı denedi.\n\n[gentle] Belki de fener çok ısınmıştı. Çölfaresi onu serinletmeye çalıştı.\n\n[frustrated] Çölfaresi feneri tekrar kuma gömmeyi . . . ve sonra kazıp çıkarmayı denedi.\n\n[sad] Ancak hiçbir şey fenerin tekrar yanmasını sağlayamadı.\n\n[curious] Derken bir şey oldu.\n\n[wonder] Çölfaresi başını kaldırdı. Gökyüzünde bir şey parlıyordu . . .\n\n[amazed] Bir yıldız. Sonra bir tane daha. Sonra binlercesi . . .\n\n[joyful] Çölfaresinin gözleri kocaman açıldı. Kuyruğu havaya kalktı.\n\n[playfully] Bir patisi yukarı uzandı, sonra diğer patisi . . .\n\n[warmly] Çölfaresinin bütün vücudu, gökyüzündeki yıldızların parıltısıyla canlandı.\n\n[calm] Ardından bütün hayvanlar gökyüzüne baktılar.\n\n[softly] Ayın gümüş ışığını . . .\n\n[softly] Çöl rüzgârının ıslık çalışını . . .\n\n[softly] Kumun gece serinliğindeki yumuşaklığını . . .\n\n[softly] Uzaktan gelen bir çakalın sesini . . .\n\n[thoughtful] Hayvanlar etraflarındaki her şeye dikkat etmeye başladılar.\n\n[gentle] Kaktüs çiçeklerinin gece açan kokusuna, kayan yıldızlara . . .\n\n[wonder] . . . muhteşem gökyüzüne . . .\n\n[peaceful] Ve o geceden sonra her gece, hayvanlar yuvalarına çekilip başlarını kaldırdıklarında, yıldızların ışığıyla huzura erdiler.\n\n[happy] Bu, harikaydı."
+    }
+  ]
+}

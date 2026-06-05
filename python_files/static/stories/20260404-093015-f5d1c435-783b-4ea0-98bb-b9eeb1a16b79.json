@@ -1,0 +1,278 @@
+{
+  "story_id": "f5d1c435-783b-4ea0-98bb-b9eeb1a16b79",
+  "profile_id": "mock-venus-001",
+  "story_text": "Bir zamanlar, büyük bir şehirde, küçük bir çocuk yaşarmış. Adı Mehmet'miş. Mehmet her sabah parka gitmeyi çok severmiş. Parkta oynamak onun için en büyük mutlulukmuş. Bir gün, parkın kenarında, sevimli bir sincapla tanışmış. Sincabın adı Alfred'miş ve üzerinde çok ilginç, parlak bir çanta taşıyormuş.\n\nMehmet, Alfred'in yanına gidip \"Merhaba, bu çanta ne işe yarıyor?\" diye sormuş. Alfred gülümseyerek, \"Bu çantanın içinde sihirli bir kitap var,\" demiş. \"Kitaptaki her sayfa, kalpleri sevgiyle dolduruyor. İstersen birlikte sayfaları açalım ve şehrin her yanına iyilik saçalım.\"\n\nMehmet çok heyecanlanmış. \"Harika olur!\" demiş. Alfred çantanın fermuarını açmış ve içindeki büyülü kitabı çıkarmış. İlk sayfayı çevirdiklerinde, parkın üzerindeki bulutlar kalp ve yıldız şekline dönüşmüş. Her şeyin çok daha güzel göründüğünü fark etmişler.\n\nSonra, ikili sokaklarda yürümeye başlamış ve her karşılaştıkları insana gülümseyerek \"Selam!\" demişler. Her 'selam' ile birlikte, insanların yüzünde neşe belirmiş ve şehir daha da parlak hale gelmiş. Mehmet ve Alfred, gülümsemenin ne kadar güçlü bir etkisi olduğunu anlamış.\n\nBir süre sonra, marketin önünde durmuşlar. Orada yaşlı bir teyze, ağır poşetlerle durmuş. Mehmet hemen yanına gidip \"Ben yardım edebilirim,\" demiş. Teyze gülümsemiş ve \"Ne kadar naziksin, teşekkür ederim,\" demiş. Mehmet’in bu yardımseverliği, teyzenin kalbini ısıtmış.\n\nGün boyunca, Alfred ve Mehmet, okulları, sokakları ve dükkanları gezerek iyilik dağıtmışlar. Her iyi davranış, sihirli kitabın sayfalarından çıkan küçük, parlak kelebeklerle taçlanmış.\n\nGünün sonunda, güneş batarken, Mehmet ve Alfred tekrar parka geri dönmüş. Alfred, \"Seninle tanışmak ve birlikte bu güzel günü geçirmek çok güzeldi,\" demiş. Mehmet, \"Aynı şekilde ben de çok mutlu oldum!\" diye cevap vermiş.\n\nO günden sonra, Mehmet her gün biraz daha nazik olmaya çalışmış. Çünkü anlamış ki, en küçük iyilik bile etrafı aydınlatabilir. Ve işte, Mehmet ile Alfred dost olmuş, şehre her fırsatta iyilik saçmaya devam etmişler.\n\nİşte böylece, herkesin kalbinde ufak bir sevgi çiçeği açmış ve şehri kocaman bir gülümseme sarmış.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-04T09:30:15.373478+00:00",
+  "generation_origin": "sifirdan",
+  "title": "Alfred'in Sihirli Çantası",
+  "preference_snapshot": {
+    "main_purpose": "Moral Values",
+    "concept_value": "Kindness",
+    "foreign_words": "none",
+    "favorites": [],
+    "perspective": "third_person",
+    "length": "short",
+    "story_setting": "city"
+  },
+  "diagnostic_id": "0ca92d5a",
+  "static_file_stem": "20260404-093015-f5d1c435-783b-4ea0-98bb-b9eeb1a16b79",
+  "story_text_url": "http://127.0.0.1:8083/story-text/20260404-093015-f5d1c435-783b-4ea0-98bb-b9eeb1a16b79.txt",
+  "story_text_filename": "20260404-093015-f5d1c435-783b-4ea0-98bb-b9eeb1a16b79.txt",
+  "prompt_filename": "20260404-093015-f5d1c435-783b-4ea0-98bb-b9eeb1a16b79.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260404-093015-f5d1c435-783b-4ea0-98bb-b9eeb1a16b79.jpg",
+  "audio_filename": "20260404-093015-f5d1c435-783b-4ea0-98bb-b9eeb1a16b79.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a94e29d/LZBAyTK9IaWfo9oeJWSJa.jpg",
+  "audio_timeline": [
+    {
+      "text": "Bir zamanlar, büyük bir şehirde, küçük bir çocuk yaşarmış.",
+      "startMs": 0,
+      "endMs": 5382,
+      "index": 0
+    },
+    {
+      "text": "Adı Mehmet'miş.",
+      "startMs": 5382,
+      "endMs": 6650,
+      "index": 1
+    },
+    {
+      "text": "Mehmet her sabah parka gitmeyi çok severmiş.",
+      "startMs": 6650,
+      "endMs": 10736,
+      "index": 2
+    },
+    {
+      "text": "Parkta oynamak onun için en büyük mutlulukmuş.",
+      "startMs": 10736,
+      "endMs": 14822,
+      "index": 3
+    },
+    {
+      "text": "Bir gün, parkın kenarında, sevimli bir sincapla tanışmış.",
+      "startMs": 14822,
+      "endMs": 19641,
+      "index": 4
+    },
+    {
+      "text": "Sincabın adı Alfred'miş ve üzerinde çok ilginç, parlak bir çanta taşıyormuş.",
+      "startMs": 19641,
+      "endMs": 26066,
+      "index": 5
+    },
+    {
+      "text": "Mehmet, Alfred'in yanına gidip \"Merhaba, bu çanta ne işe yarıyor?\"",
+      "startMs": 26066,
+      "endMs": 32181,
+      "index": 6
+    },
+    {
+      "text": "diye sormuş.",
+      "startMs": 32181,
+      "endMs": 33449,
+      "index": 7
+    },
+    {
+      "text": "Alfred gülümseyerek, \"Bu çantanın içinde sihirli bir kitap var,\"",
+      "startMs": 33449,
+      "endMs": 38860,
+      "index": 8
+    },
+    {
+      "text": "demiş.",
+      "startMs": 38860,
+      "endMs": 39564,
+      "index": 9
+    },
+    {
+      "text": "\"Kitaptaki her sayfa, kalpleri sevgiyle dolduruyor.",
+      "startMs": 39564,
+      "endMs": 43340,
+      "index": 10
+    },
+    {
+      "text": "İstersen birlikte sayfaları açalım ve şehrin her yanına iyilik saçalım.\"",
+      "startMs": 43340,
+      "endMs": 49286,
+      "index": 11
+    },
+    {
+      "text": "Mehmet çok heyecanlanmış.",
+      "startMs": 49286,
+      "endMs": 51117,
+      "index": 12
+    },
+    {
+      "text": "\"Harika olur!\"",
+      "startMs": 51117,
+      "endMs": 52554,
+      "index": 13
+    },
+    {
+      "text": "demiş.",
+      "startMs": 52554,
+      "endMs": 53258,
+      "index": 14
+    },
+    {
+      "text": "Alfred çantanın fermuarını açmış ve içindeki büyülü kitabı çıkarmış.",
+      "startMs": 53258,
+      "endMs": 58471,
+      "index": 15
+    },
+    {
+      "text": "İlk sayfayı çevirdiklerinde, parkın üzerindeki bulutlar kalp ve yıldız şekline dönüşmüş.",
+      "startMs": 58471,
+      "endMs": 64896,
+      "index": 16
+    },
+    {
+      "text": "Her şeyin çok daha güzel göründüğünü fark etmişler.",
+      "startMs": 64896,
+      "endMs": 69546,
+      "index": 17
+    },
+    {
+      "text": "Sonra, ikili sokaklarda yürümeye başlamış ve her karşılaştıkları insana gülümseyerek \"Selam!\"",
+      "startMs": 69546,
+      "endMs": 76140,
+      "index": 18
+    },
+    {
+      "text": "demişler.",
+      "startMs": 76140,
+      "endMs": 76844,
+      "index": 19
+    },
+    {
+      "text": "Her 'selam'",
+      "startMs": 76844,
+      "endMs": 77971,
+      "index": 20
+    },
+    {
+      "text": "ile birlikte, insanların yüzünde neşe belirmiş ve şehir daha da parlak hale gelmiş.",
+      "startMs": 77971,
+      "endMs": 85524,
+      "index": 21
+    },
+    {
+      "text": "Mehmet ve Alfred, gülümsemenin ne kadar güçlü bir etkisi olduğunu anlamış.",
+      "startMs": 85524,
+      "endMs": 91949,
+      "index": 22
+    },
+    {
+      "text": "Bir süre sonra, marketin önünde durmuşlar.",
+      "startMs": 91949,
+      "endMs": 95556,
+      "index": 23
+    },
+    {
+      "text": "Orada yaşlı bir teyze, ağır poşetlerle durmuş.",
+      "startMs": 95556,
+      "endMs": 99727,
+      "index": 24
+    },
+    {
+      "text": "Mehmet hemen yanına gidip \"Ben yardım edebilirim,\"",
+      "startMs": 99727,
+      "endMs": 103926,
+      "index": 25
+    },
+    {
+      "text": "demiş.",
+      "startMs": 103926,
+      "endMs": 104630,
+      "index": 26
+    },
+    {
+      "text": "Teyze gülümsemiş ve \"Ne kadar naziksin, teşekkür ederim,\"",
+      "startMs": 104630,
+      "endMs": 109477,
+      "index": 27
+    },
+    {
+      "text": "demiş.",
+      "startMs": 109477,
+      "endMs": 110181,
+      "index": 28
+    },
+    {
+      "text": "Mehmet’in bu yardımseverliği, teyzenin kalbini ısıtmış.",
+      "startMs": 110181,
+      "endMs": 113788,
+      "index": 29
+    },
+    {
+      "text": "Gün boyunca, Alfred ve Mehmet, okulları, sokakları ve dükkanları gezerek iyilik dağıtmışlar.",
+      "startMs": 113788,
+      "endMs": 120946,
+      "index": 30
+    },
+    {
+      "text": "Her iyi davranış, sihirli kitabın sayfalarından çıkan küçük, parlak kelebeklerle taçlanmış.",
+      "startMs": 120946,
+      "endMs": 127456,
+      "index": 31
+    },
+    {
+      "text": "Günün sonunda, güneş batarken, Mehmet ve Alfred tekrar parka geri dönmüş.",
+      "startMs": 127456,
+      "endMs": 133966,
+      "index": 32
+    },
+    {
+      "text": "Alfred, \"Seninle tanışmak ve birlikte bu güzel günü geçirmek çok güzeldi,\"",
+      "startMs": 133966,
+      "endMs": 140504,
+      "index": 33
+    },
+    {
+      "text": "demiş.",
+      "startMs": 140504,
+      "endMs": 141208,
+      "index": 34
+    },
+    {
+      "text": "Mehmet, \"Aynı şekilde ben de çok mutlu oldum!\"",
+      "startMs": 141208,
+      "endMs": 146111,
+      "index": 35
+    },
+    {
+      "text": "diye cevap vermiş.",
+      "startMs": 146111,
+      "endMs": 147942,
+      "index": 36
+    },
+    {
+      "text": "O günden sonra, Mehmet her gün biraz daha nazik olmaya çalışmış.",
+      "startMs": 147942,
+      "endMs": 154367,
+      "index": 37
+    },
+    {
+      "text": "Çünkü anlamış ki, en küçük iyilik bile etrafı aydınlatabilir.",
+      "startMs": 154367,
+      "endMs": 159665,
+      "index": 38
+    },
+    {
+      "text": "Ve işte, Mehmet ile Alfred dost olmuş, şehre her fırsatta iyilik saçmaya devam etmişler.",
+      "startMs": 159665,
+      "endMs": 167866,
+      "index": 39
+    },
+    {
+      "text": "İşte böylece, herkesin kalbinde ufak bir sevgi çiçeği açmış ve şehri kocaman bir gülümseme sarmış.",
+      "startMs": 167866,
+      "endMs": 176568,
+      "index": 40
+    }
+  ],
+  "audio_duration_ms": 176568
+}

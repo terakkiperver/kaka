@@ -1,0 +1,19 @@
+{
+  "story_id": "3ead76ba-f550-410e-b7b6-9abcad3ef695",
+  "profile_id": "mock-venus-001",
+  "story_text": "Benim adım Ela. Bugün sana çok özel bir günümü anlatmak istiyorum. Bu sabah uyanınca kalbim biraz heavy, yani ağır hissetti. Neden bilmiyordum. Pencereye baktım, hava da biraz grey, yani griydi.\n\nAnnem “Good morning, Ela,” dedi. Ben de “Good morning, anne,” dedim ama sesim çok neşeli değildi. Annem fark etti. “Kalbin mi sıkılıyor biraz?” diye sordu. Başımı salladım.\n\nAnnem dizinin yanına çağırdı. “Bazen kalbimiz bulut gibi olur,” dedi. “Ama kindness, yani iyilik, kalbimizi light, hafif yapar.”  \n“Kindness ne demek?” diye sordum.  \n“Güzel söz, küçük yardım, sarılmak… Hepsi kindness,” dedi.\n\nKahvaltıdan sonra parka gittik. Yanımda küçük red arabam vardı. Parkta ağlayan bir çocuk gördüm. Adı Mert’ti. Dizini vurmuştu, yüzü upset görünüyordu.  \nYanına yavaşça gittim. “Hi,” dedim utangaçça. “Arabamla oynamak ister misin?” Kırmızı arabayı ona uzattım.\n\nMert önce şaşırdı, sonra gülümsedi. “Teşekkür ederim,” dedi. Beraber oynamaya başladık. Birlikte “vroom vroom” diye sesler çıkardık. İçimde bir warmth, yani sıcaklık hissettim. Kalbim biraz daha light olmuştu.\n\nSonra küçük bir kuş gördük. Ayağı ince bir dala sıkışmıştı. Çok scared görünüyordu.  \n“Onu kurtaralım,” dedim.  \nMert “Ama dikkatli olalım,” dedi.  \n\nYavaşça dala dokunduk, kuşun ayağını kurtardık. Kuş “cıv cıv” diye şarkı söyleyip uçtu.  \n“Wow, kuşa yardım ettik!” dedim.  \nMert “We are heroes!” dedi. Gülüştük.\n\nO anda içim çok happy oldu. Sanki kalbimin içindeki küçük bulutlar yavaş yavaş white, pofuduk bulutlara dönüştü. Gökyüzüne baktım, hava da daha blue görünüyordu.\n\nEve dönünce annem “Kalbin nasıl?” diye sordu.  \n“Daha good,” dedim. “Mert’le oynadım, kuşa yardım ettik. Kindness yaptım.”  \n\nAnnem beni kocaman sardı.  \n“Gördün mü,” dedi, “İyilik yapmak hem başkalarına hem de sana iyi gelir.”  \n\nGece yatağıma yattığımda battaniyemi çektim, oyuncak ayımı kucağıma aldım. Kalbim artık hiç heavy değildi. İçim yumuşak, sıcak ve huzurluydu.\n\nFısıldadım: “Yarın yine kindness yapacağım.”  \nGözlerim yavaşça kapandı. Biliyorum ki ne olursa olsun, içimdeki küçük iyi kalp hep benimle. Ve ben sevildiğimi, güvende olduğumu hissederek uykuya daldım.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-03-08T19:57:16.927009+00:00",
+  "generation_origin": "sifirdan",
+  "static_file_stem": "20260308-195716-3ead76ba-f550-410e-b7b6-9abcad3ef695",
+  "story_text_url": "http://127.0.0.1:5001/story-text/20260308-195716-3ead76ba-f550-410e-b7b6-9abcad3ef695.txt",
+  "story_text_filename": "20260308-195716-3ead76ba-f550-410e-b7b6-9abcad3ef695.txt",
+  "prompt_filename": "20260308-195716-3ead76ba-f550-410e-b7b6-9abcad3ef695.json",
+  "media_status": "failed",
+  "cover_image_filename": null,
+  "audio_filename": null,
+  "image_error": "Failed to generate image: Error code: 400 - {'error': {'message': \"Invalid value: '1792x1024'. Supported values are: '1024x1024', '1024x1536', '1536x1024', and 'auto'.\", 'type': 'invalid_request_error', 'param': 'size', 'code': 'invalid_value'}}",
+  "audio_skipped": true
+}

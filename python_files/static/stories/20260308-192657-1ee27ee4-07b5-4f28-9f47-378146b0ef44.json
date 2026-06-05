@@ -1,0 +1,19 @@
+{
+  "story_id": "1ee27ee4-07b5-4f28-9f47-378146b0ef44",
+  "profile_id": "mock-venus-001",
+  "story_text": "Sabah uyandığımda kalbim biraz sıkışıktı. Bugün okula gitmek istemiyordum.  \nPencereden dışarı baktım. Gökyüzü griydi. “Bugün mutlu bir gün olmayacak galiba,” diye fısıldadım.\n\nAnnem içeri girdi.  \n“Günaydın,” dedi. “Neden yüzün böyle *sad*?”  \n“Bilmem,” dedim. “Kendimi küçük hissediyorum. Sanki kimse beni sevmiyor.”  \n\nAnnem bana sarıldı. “Ben seni çok seviyorum,” dedi. “Belki bugün birine küçük bir *kind* sürpriz yaparsın. Bak, o zaman kalbin nasıl ısınacak.”\n\nOkula giderken bunu düşündüm. “Ne yapabilirim ki?” diye sordum kendime.  \nSınıfa girdiğimde herkes konuşuyordu. Köşede biri yalnız oturuyordu. Yeni gelen çocuktu. Adı Eren’di. Başını eğmişti. Yüzü *shy* görünüyordu.\n\nİçimde küçük bir ses, “Yanına git,” dedi.  \nAma başka bir ses, “Ya seni istemezse?” diye fısıldadı.  \nKalbim hızlı attı. Bir adım attım, sonra durdum. Sonra annemin sözünü hatırladım: “Küçük bir iyilik, kalbi ısıtır.”\n\nYavaşça Eren’in yanına gittim.  \n“Merhaba,” dedim. “Ben Ada. Beraber oturmak ister misin?”  \nEren başını kaldırdı. Gözleri şaşırmıştı. Sonra çok yavaş gülümsedi.  \n“Olur,” dedi. Sesi çok inceydi.\n\nO gün resim yaptık. Boyalarımız karıştı. O bana *blue* boya verdi, ben ona *green* verdim.  \nBeraber güldük. Yanlışlıkla masaya boya döktük. Öğretmen geldi.  \n“Önemli değil,” dedi. “Ama sonra birlikte temizleyelim.”  \n\nTemizlik yaparken içimde sıcak bir şey hissettim. Kalbim sanki küçük bir lamba gibi yandı.  \n“Ben de sabah senin gibi hissediyordum,” dedi Eren. “Buraya ait değilmişim gibi. Ama şimdi… biraz daha iyi.”  \n“Ben de,” dedim. “Seninle konuşunca içim hafifledi.”\n\nTenefüste top oynadık. Top Eren’in elinden düştü. Bir çocuk güldü. Eren’in yüzü kızardı.  \nYanına koştum.  \n“Boş ver,” dedim. “Ben de sık sık düşürüyorum. Hadi yeniden deneyelim.”  \nBu sefer beraber tuttuk topu. Beraber gülümsedik.\n\nOkul çıkışı eve yürürken gökyüzüne baktım. Gri bulutların arasından küçük bir güneş çıktı.  \n“Bugün kalbim sabahki gibi değil,” dedim kendi kendime. “Artık daha *happy* hissediyorum.”  \n\nEve varınca annem sordu:  \n“Nasıl geçti günün?”  \n“Bugün iyi biri olmaya çalıştım,” dedim. “Yeni bir arkadaş edindim. Ona *kind* davrandım. Sonra o da bana iyi davrandı. Kalbim şimdi daha büyük gibi.”\n\nAnnem beni kucakladı.  \n“Gördün mü?” dedi. “İyilik, önce başkasını, sonra seni iyileştirir.”\n\nYatağa uzandım. Gözlerimi kapattım.  \nİçim sıcacıktı.  \n“Yarın,” dedim fısıltıyla, “yine iyi olmaya çalışacağım.”  \nVe o sıcaklıkla, çok sakin ve huzurlu uykuya daldım.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-03-08T19:26:57.050399+00:00",
+  "generation_origin": "sifirdan",
+  "static_file_stem": "20260308-192657-1ee27ee4-07b5-4f28-9f47-378146b0ef44",
+  "story_text_url": "http://127.0.0.1:5001/story-text/20260308-192657-1ee27ee4-07b5-4f28-9f47-378146b0ef44.txt",
+  "story_text_filename": "20260308-192657-1ee27ee4-07b5-4f28-9f47-378146b0ef44.txt",
+  "prompt_filename": "20260308-192657-1ee27ee4-07b5-4f28-9f47-378146b0ef44.json",
+  "media_status": "failed",
+  "cover_image_filename": null,
+  "audio_filename": null,
+  "image_error": "Failed to generate image: Error code: 400 - {'error': {'message': \"Invalid value: 'standard'. Supported values are: 'low', 'medium', 'high', and 'auto'.\", 'type': 'invalid_request_error', 'param': 'quality', 'code': 'invalid_value'}}",
+  "audio_skipped": true
+}

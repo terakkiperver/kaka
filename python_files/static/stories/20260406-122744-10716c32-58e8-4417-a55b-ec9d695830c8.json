@@ -1,0 +1,422 @@
+{
+  "story_id": "10716c32-58e8-4417-a55b-ec9d695830c8",
+  "profile_id": "mock-venus-001",
+  "story_text": "Bir zamanlar, pembe bulutların üzerinde küçük bir köy vardı. Oraya sadece geceleri ulaşabilirdiniz. Gökyüzü mor ve altın rengi parlardı. Havada tatlı lavanta kokusu yüzerdi. Ve her yerde minik yıldızlar, tık tık tık... yere düşerdi.\n\nBu büyülü köyde Venus adında küçük bir kız yaşardı. Venus'un en sevdiği arkadaşı Pırıl'dı. Pırıl, gümüş kanatlı, küçük bir peri atıydı.\n\nBir gün Venus, Pırıl'la uçarken... bir şey oldu. Venus, yanlışlıkla köyün en büyük yıldız tozu kavanozu kırıldı. Kırıldı ve toz her yere yayıldı. Puf!\n\nVenus durdu. Kalbi hızlı hızlı attı.\n\nO sırada köyün yaşlı perisi Büyükanne Luma geldi. \"Oh my... ne oldu burada?\" dedi Luma, etrafa bakarak.\n\nVenus bir an sessiz kaldı. Kavanozun parçaları oradaydı. Yıldız tozu her yerdeydi. Gizlemek mümkün değildi.\n\nVenus derin bir nefes aldı. \"Ben kırdım,\" dedi yavaşça. \"Pırıl ile uçurken çarptım. Çok üzgünüm.\"\n\nLuma, Venus'a baktı. Gözleri ışıl ışıl parlıyordu.\n\n\"Yıldızlar seni gördü,\" dedi Luma nazikçe. \"Ve şimdi ben de gördüm.\"\n\nVenus yutkundu.\n\nAma sonra Luma güldü. \"That's okay, sevgili Venus. Beraber temizleriz.\"\n\nİkisi birlikte yıldız tozunu topladı. Pırıl da küçük kanadıyla yardım etti. Fır fır fır... Hepsi birlikte çalıştı.\n\nYavaş yavaş, köy tekrar parlamaya başladı. Hatta eskisinden biraz daha parlak...\n\nGece oldu. Lavanta kokusu daha da güçlendi.\n\nLuma, Venus'un başına eğildi ve fısıldadı:\n\n\"Yıldızlar uyuduğunda, kalp hafifler.\"\n\nVenus Pırıl'ın yumuşak tüylerine yaslandı. Gözleri ağırlaşmaya başladı.\n\nBulutlar mor ve gümüşe döndü. Rüzgar usulca esiyordu. Tık... tık... uzaklardan bir yıldız düştü.\n\n\"Yıldızlar uyuduğunda, kalp hafifler.\"\n\nVenus gözlerini kapadı.\n\nPırıl fısıldadı: \"Good night, Venus... good night...\"\n\nVe köy... yavaş yavaş... sessizleşti.\n\n\"Yıldızlar uyuduğunda, kalp hafifler...\"\n\nVenus da uyudu. Tatlı tatlı...",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-06T12:27:44.921923+00:00",
+  "generation_origin": "sifirdan",
+  "title": "Venus ve Yıldız Tozu",
+  "preference_snapshot": {
+    "main_purpose": "Supporting Bedtime Transition",
+    "concept_value": "Honesty",
+    "foreign_words": "phrases",
+    "favorites": [],
+    "perspective": "third_person",
+    "length": "short",
+    "story_setting": "fantasy"
+  },
+  "diagnostic_id": "0388159b",
+  "static_file_stem": "20260406-122744-10716c32-58e8-4417-a55b-ec9d695830c8",
+  "story_text_url": "http://192.168.1.209:8083/story-text/20260406-122744-10716c32-58e8-4417-a55b-ec9d695830c8.txt",
+  "story_text_filename": "20260406-122744-10716c32-58e8-4417-a55b-ec9d695830c8.txt",
+  "prompt_filename": "20260406-122744-10716c32-58e8-4417-a55b-ec9d695830c8.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260406-122744-10716c32-58e8-4417-a55b-ec9d695830c8.jpg",
+  "audio_filename": "20260406-122744-10716c32-58e8-4417-a55b-ec9d695830c8.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a952a46/wOboDgNxO2oJC0Zf-s_Tu.jpg",
+  "audio_timeline": [
+    {
+      "text": "Bir zamanlar, pembe bulutların üzerinde küçük bir köy vardı.",
+      "startMs": 0,
+      "endMs": 5490,
+      "index": 0
+    },
+    {
+      "text": "Oraya sadece geceleri ulaşabilirdiniz.",
+      "startMs": 5490,
+      "endMs": 7972,
+      "index": 1
+    },
+    {
+      "text": "Gökyüzü mor ve altın rengi parlardı.",
+      "startMs": 7972,
+      "endMs": 11622,
+      "index": 2
+    },
+    {
+      "text": "Havada tatlı lavanta kokusu yüzerdi.",
+      "startMs": 11622,
+      "endMs": 14688,
+      "index": 3
+    },
+    {
+      "text": "Ve her yerde minik yıldızlar, tık tık tık...",
+      "startMs": 14688,
+      "endMs": 20178,
+      "index": 4
+    },
+    {
+      "text": "yere düşerdi.",
+      "startMs": 20178,
+      "endMs": 21492,
+      "index": 5
+    },
+    {
+      "text": "Bu büyülü köyde Venus adında küçük bir kız yaşardı.",
+      "startMs": 21492,
+      "endMs": 26894,
+      "index": 6
+    },
+    {
+      "text": "Venus'un en sevdiği arkadaşı Pırıl'dı.",
+      "startMs": 26894,
+      "endMs": 29960,
+      "index": 7
+    },
+    {
+      "text": "Pırıl, gümüş kanatlı, küçük bir peri atıydı.",
+      "startMs": 29960,
+      "endMs": 34369,
+      "index": 8
+    },
+    {
+      "text": "Bir gün Venus, Pırıl'la uçarken...",
+      "startMs": 34369,
+      "endMs": 38106,
+      "index": 9
+    },
+    {
+      "text": "bir şey oldu.",
+      "startMs": 38106,
+      "endMs": 40004,
+      "index": 10
+    },
+    {
+      "text": "Venus, yanlışlıkla köyün en büyük yıldız tozu kavanozu kırıldı.",
+      "startMs": 40004,
+      "endMs": 45494,
+      "index": 11
+    },
+    {
+      "text": "Kırıldı ve toz her yere yayıldı.",
+      "startMs": 45494,
+      "endMs": 49144,
+      "index": 12
+    },
+    {
+      "text": "Puf!",
+      "startMs": 49144,
+      "endMs": 49874,
+      "index": 13
+    },
+    {
+      "text": "Venus durdu.",
+      "startMs": 49874,
+      "endMs": 51188,
+      "index": 14
+    },
+    {
+      "text": "Kalbi hızlı hızlı attı.",
+      "startMs": 51188,
+      "endMs": 53670,
+      "index": 15
+    },
+    {
+      "text": "O sırada köyün yaşlı perisi Büyükanne Luma geldi.",
+      "startMs": 53670,
+      "endMs": 58488,
+      "index": 16
+    },
+    {
+      "text": "\"Oh my...",
+      "startMs": 58488,
+      "endMs": 60561,
+      "index": 17
+    },
+    {
+      "text": "ne oldu burada?\"",
+      "startMs": 60561,
+      "endMs": 62634,
+      "index": 18
+    },
+    {
+      "text": "dedi Luma, etrafa bakarak.",
+      "startMs": 62634,
+      "endMs": 65203,
+      "index": 19
+    },
+    {
+      "text": "Venus bir an sessiz kaldı.",
+      "startMs": 65203,
+      "endMs": 68269,
+      "index": 20
+    },
+    {
+      "text": "Kavanozun parçaları oradaydı.",
+      "startMs": 68269,
+      "endMs": 70167,
+      "index": 21
+    },
+    {
+      "text": "Yıldız tozu her yerdeydi.",
+      "startMs": 70167,
+      "endMs": 72649,
+      "index": 22
+    },
+    {
+      "text": "Gizlemek mümkün değildi.",
+      "startMs": 72649,
+      "endMs": 74547,
+      "index": 23
+    },
+    {
+      "text": "Venus derin bir nefes aldı.",
+      "startMs": 74547,
+      "endMs": 77613,
+      "index": 24
+    },
+    {
+      "text": "\"Ben kırdım,\"",
+      "startMs": 77613,
+      "endMs": 79043,
+      "index": 25
+    },
+    {
+      "text": "dedi yavaşça.",
+      "startMs": 79043,
+      "endMs": 80357,
+      "index": 26
+    },
+    {
+      "text": "\"Pırıl ile uçurken çarptım.",
+      "startMs": 80357,
+      "endMs": 83014,
+      "index": 27
+    },
+    {
+      "text": "Çok üzgünüm.\"",
+      "startMs": 83014,
+      "endMs": 84503,
+      "index": 28
+    },
+    {
+      "text": "Luma, Venus'a baktı.",
+      "startMs": 84503,
+      "endMs": 86488,
+      "index": 29
+    },
+    {
+      "text": "Gözleri ışıl ışıl parlıyordu.",
+      "startMs": 86488,
+      "endMs": 88970,
+      "index": 30
+    },
+    {
+      "text": "\"Yıldızlar seni gördü,\"",
+      "startMs": 88970,
+      "endMs": 90985,
+      "index": 31
+    },
+    {
+      "text": "dedi Luma nazikçe.",
+      "startMs": 90985,
+      "endMs": 92883,
+      "index": 32
+    },
+    {
+      "text": "\"Ve şimdi ben de gördüm.\"",
+      "startMs": 92883,
+      "endMs": 96124,
+      "index": 33
+    },
+    {
+      "text": "Venus yutkundu.",
+      "startMs": 96124,
+      "endMs": 97438,
+      "index": 34
+    },
+    {
+      "text": "Ama sonra Luma güldü.",
+      "startMs": 97438,
+      "endMs": 99920,
+      "index": 35
+    },
+    {
+      "text": "\"That's okay, sevgili Venus.",
+      "startMs": 99920,
+      "endMs": 102665,
+      "index": 36
+    },
+    {
+      "text": "Beraber temizleriz.\"",
+      "startMs": 102665,
+      "endMs": 104154,
+      "index": 37
+    },
+    {
+      "text": "İkisi birlikte yıldız tozunu topladı.",
+      "startMs": 104154,
+      "endMs": 107220,
+      "index": 38
+    },
+    {
+      "text": "Pırıl da küçük kanadıyla yardım etti.",
+      "startMs": 107220,
+      "endMs": 110870,
+      "index": 39
+    },
+    {
+      "text": "Fır fır fır...",
+      "startMs": 110870,
+      "endMs": 113352,
+      "index": 40
+    },
+    {
+      "text": "Hepsi birlikte çalıştı.",
+      "startMs": 113352,
+      "endMs": 115250,
+      "index": 41
+    },
+    {
+      "text": "Yavaş yavaş, köy tekrar parlamaya başladı.",
+      "startMs": 115250,
+      "endMs": 118987,
+      "index": 42
+    },
+    {
+      "text": "Hatta eskisinden biraz daha parlak...",
+      "startMs": 118987,
+      "endMs": 122637,
+      "index": 43
+    },
+    {
+      "text": "Gece oldu.",
+      "startMs": 122637,
+      "endMs": 123951,
+      "index": 44
+    },
+    {
+      "text": "Lavanta kokusu daha da güçlendi.",
+      "startMs": 123951,
+      "endMs": 127017,
+      "index": 45
+    },
+    {
+      "text": "Luma, Venus'un başına eğildi ve fısıldadı:",
+      "startMs": 127017,
+      "endMs": 130667,
+      "index": 46
+    },
+    {
+      "text": "\"Yıldızlar uyuduğunda, kalp hafifler.\"",
+      "startMs": 130667,
+      "endMs": 133412,
+      "index": 47
+    },
+    {
+      "text": "Venus Pırıl'ın yumuşak tüylerine yaslandı.",
+      "startMs": 133412,
+      "endMs": 136478,
+      "index": 48
+    },
+    {
+      "text": "Gözleri ağırlaşmaya başladı.",
+      "startMs": 136478,
+      "endMs": 138376,
+      "index": 49
+    },
+    {
+      "text": "Bulutlar mor ve gümüşe döndü.",
+      "startMs": 138376,
+      "endMs": 141442,
+      "index": 50
+    },
+    {
+      "text": "Rüzgar usulca esiyordu.",
+      "startMs": 141442,
+      "endMs": 143340,
+      "index": 51
+    },
+    {
+      "text": "Tık...",
+      "startMs": 143340,
+      "endMs": 144654,
+      "index": 52
+    },
+    {
+      "text": "tık...",
+      "startMs": 144654,
+      "endMs": 145968,
+      "index": 53
+    },
+    {
+      "text": "uzaklardan bir yıldız düştü.",
+      "startMs": 145968,
+      "endMs": 148450,
+      "index": 54
+    },
+    {
+      "text": "\"Yıldızlar uyuduğunda, kalp hafifler.\"",
+      "startMs": 148450,
+      "endMs": 151195,
+      "index": 55
+    },
+    {
+      "text": "Venus gözlerini kapadı.",
+      "startMs": 151195,
+      "endMs": 153093,
+      "index": 56
+    },
+    {
+      "text": "Pırıl fısıldadı: \"Good night, Venus...",
+      "startMs": 153093,
+      "endMs": 157064,
+      "index": 57
+    },
+    {
+      "text": "good night...\"",
+      "startMs": 157064,
+      "endMs": 159137,
+      "index": 58
+    },
+    {
+      "text": "Ve köy...",
+      "startMs": 159137,
+      "endMs": 161035,
+      "index": 59
+    },
+    {
+      "text": "yavaş yavaş...",
+      "startMs": 161035,
+      "endMs": 162933,
+      "index": 60
+    },
+    {
+      "text": "sessizleşti.",
+      "startMs": 162933,
+      "endMs": 163663,
+      "index": 61
+    },
+    {
+      "text": "\"Yıldızlar uyuduğunda, kalp hafifler...\"",
+      "startMs": 163663,
+      "endMs": 166992,
+      "index": 62
+    },
+    {
+      "text": "Venus da uyudu.",
+      "startMs": 166992,
+      "endMs": 168890,
+      "index": 63
+    },
+    {
+      "text": "Tatlı tatlı...",
+      "startMs": 168890,
+      "endMs": 170808,
+      "index": 64
+    }
+  ],
+  "audio_duration_ms": 170808
+}

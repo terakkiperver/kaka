@@ -1,0 +1,19 @@
+{
+  "story_id": "349576f1-9efa-4720-9834-b58f6cf8a6a1",
+  "profile_id": "mock-venus-001",
+  "story_text": "Ben sekiz yaşındayım ve adım Elif. Okula giderken her sabah aynı yolu kullanıyorum. Yolda büyük, yaşlı bir çınar ağacı var. Ona “Happy Tree” diyorum, çünkü ne zaman üzülsem gölgesine oturup sakinleşiyorum.\n\nBir sabah okula giderken içimde minicik bir heyecan vardı. Bugün yeni bir arkadaş gelecekti. Öğretmenimiz, “Hepiniz çok kind olun,” demişti. “Nazik olun ki, kendini yalnız hissetmesin.”\n\nSınıfa girdiğimde yeni çocuk arka sıradaydı. Başını eğmiş, defterine bakıyordu. Adı Deniz’di. Yanına gitmek istedim ama biraz utandım. “Ya benimle konuşmak istemezse?” diye düşündüm. Kalbim hızlı hızlı attı.\n\nTeneffüs zili çaldı. Herkes bahçeye koştu. Deniz sınıfta tek başına kaldı. Pencereden dışarıya bakıyordu. İçimde küçük bir ses, “Go!” dedi. “Git, merhaba de.” Derin bir nefes aldım, kalbimi dinledim ve yavaşça yanına yürüdüm.\n\n“Merhaba, ben Elif,” dedim. “İstersen birlikte bahçeye gidebiliriz.”\n\nDeniz başını kaldırdı. Gözleri biraz üzgün ama umutlu görünüyordu. “Ben Deniz,” dedi yavaşça. “Burayı hiç bilmiyorum. Biraz korkuyorum.”\n\n“Merak etme,” dedim. “Ben sana her yeri gösteririm. Playground çok güzel. Salıncaklar var, kaydırak var. İstersek çınar ağacının yanına da gideriz.”\n\nBahçeye çıktık. Diğer çocuklar oyun oynuyordu. Bazıları top oynuyor, bazıları ip atlıyordu. Ben ve Deniz önce salıncağa gittik. Ona, “İstersen önce sen bin,” dedim. Gülümsedi. “Thank you,” dedi utangaçça.\n\nOnu yavaşça sallarken içim ısındı. “Ne güzel,” diye düşündüm, “nazik olmak hiç de zor değil. Sadece kalbimi dinledim.”\n\nSonra birkaç arkadaşımı çağırdım. “Bu Deniz,” dedim. “Yeni arkadaşımız. Onunla da oynayalım mı?” Hepimiz birlikte saklambaç oynadık. Deniz artık gülüyordu. Yüzündeki korku kaybolmuştu.\n\nDers bitiminde öğretmenimiz, “Bugün sınıfta çok güzel bir energy vardı,” dedi. “Birbirinize karşı çok nazik davrandınız. Özellikle de Elif, Deniz’e yardım ettiğin için sana teşekkür ederim.”\n\nEve dönerken yine Happy Tree’nin yanından geçtim. Durdum ve ağaca fısıldadım: “Bugün kalbimle çok büyük bir iş yaptım. Kind olmak çok güzelmiş.” Sanki rüzgâr yaprakları okşadı, ağaç bana “Aferin” der gibi hışırdadı.\n\nAkşam anneme her şeyi anlattım. Annem beni kocaman sarıldı. “Nazik bir kalbin var,” dedi. “Nerede olursan ol, bu kalp hep seninle. Sen yalnız değilsin.”\n\nYatağıma uzandım. İçim sıcacıktı. Biliyorum ki, ben iyi kalpli oldukça, dünya biraz daha yumuşak ve güvenli olacak. Gözlerimi kapatırken kendi kendime fısıldadım:\n\n“Ben seviliyorum. Ben önemliyim. Benim küçük kalbim, kindness ile çok ama çok güçlü.”",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-03-08T19:34:26.162571+00:00",
+  "generation_origin": "sifirdan",
+  "static_file_stem": "20260308-193426-349576f1-9efa-4720-9834-b58f6cf8a6a1",
+  "story_text_url": "http://127.0.0.1:5001/story-text/20260308-193426-349576f1-9efa-4720-9834-b58f6cf8a6a1.txt",
+  "story_text_filename": "20260308-193426-349576f1-9efa-4720-9834-b58f6cf8a6a1.txt",
+  "prompt_filename": "20260308-193426-349576f1-9efa-4720-9834-b58f6cf8a6a1.json",
+  "media_status": "failed",
+  "cover_image_filename": null,
+  "audio_filename": null,
+  "image_error": "Failed to generate image: Error code: 400 - {'error': {'message': \"Invalid value: 'standard'. Supported values are: 'low', 'medium', 'high', and 'auto'.\", 'type': 'invalid_request_error', 'param': 'quality', 'code': 'invalid_value'}}",
+  "audio_skipped": true
+}

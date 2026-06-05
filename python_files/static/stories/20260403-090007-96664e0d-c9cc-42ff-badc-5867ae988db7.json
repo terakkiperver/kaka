@@ -1,0 +1,178 @@
+{
+  "story_id": "96664e0d-c9cc-42ff-badc-5867ae988db7",
+  "profile_id": "mock-venus-001",
+  "story_text": "Es war einmal, in einem zauberhaften Wald voller leuchtender Blumen und flüsternder Bäume, ein kleines Mädchen namens Venus. Venus war neugierig und liebte es, die Welt um sich herum zu erkunden. Eines Abends, als der Mond bereits leise am Himmel schwebte, bemerkte Venus ein sanftes Flüstern.\n\n„Komm zu uns, Venus,“ riefen die Sternenlichter vom Himmel. „Komm und sieh die Wunder der Nacht.“\n\nVenus folgte dem sanften Ruf und kam zu einem kleinen Teich, wo die Mondelfen tanzten. Sie trugen silberne Kleider und sangen ein Lied, das jeden beruhigte. „Güzel,“ flüsterte Venus, als sie die Schönheit der tanzenden Elfen sah. Die Elfen lächelten und luden Venus ein, mit ihnen zu tanzen.\n\nWährend Venus tanzte, bemerkte sie eine kleine Eule, die traurig auf einem Ast saß. „Warum bist du traurig, kleine Eule?“ fragte Venus sanft.\n\n„Ich fühle mich allein,“ antwortete die Eule mit leiser Stimme. Venus setzte sich zu ihr und flüsterte: „Keine Sorge, küçük baykuş, ich bin hier bei dir.“\n\nDie Sterne funkelten hell über ihnen, und die Elfen hörten auf zu tanzen. Sie kamen zu Venus und der kleinen Eule und sangen ein Lied des Trostes. „Arkadaş,“ sagten die Elfen, was Freund auf Türkisch bedeutet, und nahmen die Eule und Venus in ihre Mitte.\n\nDer Wald wiegte sie sanft in seinen Armen, und Venus fühlte eine große Wärme in ihrem Herzen. Sie erkannte, dass ein kleiner Funke Freundlichkeit einen großen Unterschied machen kann.\n\n„Lass uns zusammen die Nacht erhellen,“ sagte Venus, und die Eule lächelte zum ersten Mal an diesem Abend.\n\nVenus und ihre neuen Freunde tanzten und sangen bis der Morgen dämmerte und der Wald in sanftes Licht getaucht wurde. Die Elfen verabschiedeten sich, flüsterten: „Mutlu geceler,“ was gute Nacht bedeutet. Venus fühlte sich voller Liebe und Wärme, bereit zum Schlafen.\n\nMit einem sanften Gähnen legte sich Venus neben die Eule. Gemeinsam schlossen sie ihre Augen, während der Wind in den Bäumen wie eine tröstende Stimme wisperte...\n\n„Schlaf schön, kleine Venus, schlafe ein... in die Träume der Nacht...“",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": true,
+  "created_at": "2026-04-03T09:00:07.767623+00:00",
+  "generation_origin": "sifirdan",
+  "diagnostic_id": "08002f72",
+  "static_file_stem": "20260403-090007-96664e0d-c9cc-42ff-badc-5867ae988db7",
+  "story_text_url": "http://192.168.1.209:8083/story-text/20260403-090007-96664e0d-c9cc-42ff-badc-5867ae988db7.txt",
+  "story_text_filename": "20260403-090007-96664e0d-c9cc-42ff-badc-5867ae988db7.txt",
+  "prompt_filename": "20260403-090007-96664e0d-c9cc-42ff-badc-5867ae988db7.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260403-090007-96664e0d-c9cc-42ff-badc-5867ae988db7.jpg",
+  "audio_filename": "20260403-090007-96664e0d-c9cc-42ff-badc-5867ae988db7.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a94c029/5yUT0uDn5hm2Ij6kN7B7Y.jpg",
+  "audio_timeline": [
+    {
+      "text": "Es war einmal, in einem zauberhaften Wald voller leuchtender Blumen und flüsternder Bäume, ein kleines Mädchen namens Venus.",
+      "startMs": 0,
+      "endMs": 9137,
+      "index": 0
+    },
+    {
+      "text": "Venus war neugierig und liebte es, die Welt um sich herum zu erkunden.",
+      "startMs": 9137,
+      "endMs": 15737,
+      "index": 1
+    },
+    {
+      "text": "Eines Abends, als der Mond bereits leise am Himmel schwebte, bemerkte Venus ein sanftes Flüstern.",
+      "startMs": 15737,
+      "endMs": 23396,
+      "index": 2
+    },
+    {
+      "text": "„Komm zu uns, Venus,“ riefen die Sternenlichter vom Himmel.",
+      "startMs": 23396,
+      "endMs": 28248,
+      "index": 3
+    },
+    {
+      "text": "„Komm und sieh die Wunder der Nacht.“",
+      "startMs": 28248,
+      "endMs": 31967,
+      "index": 4
+    },
+    {
+      "text": "Venus folgte dem sanften Ruf und kam zu einem kleinen Teich, wo die Mondelfen tanzten.",
+      "startMs": 31967,
+      "endMs": 39552,
+      "index": 5
+    },
+    {
+      "text": "Sie trugen silberne Kleider und sangen ein Lied, das jeden beruhigte.",
+      "startMs": 39552,
+      "endMs": 45167,
+      "index": 6
+    },
+    {
+      "text": "„Güzel,“ flüsterte Venus, als sie die Schönheit der tanzenden Elfen sah.",
+      "startMs": 45167,
+      "endMs": 51004,
+      "index": 7
+    },
+    {
+      "text": "Die Elfen lächelten und luden Venus ein, mit ihnen zu tanzen.",
+      "startMs": 51004,
+      "endMs": 56619,
+      "index": 8
+    },
+    {
+      "text": "Während Venus tanzte, bemerkte sie eine kleine Eule, die traurig auf einem Ast saß.",
+      "startMs": 56619,
+      "endMs": 63786,
+      "index": 9
+    },
+    {
+      "text": "„Warum bist du traurig, kleine Eule?“ fragte Venus sanft.",
+      "startMs": 63786,
+      "endMs": 68687,
+      "index": 10
+    },
+    {
+      "text": "„Ich fühle mich allein,“ antwortete die Eule mit leiser Stimme.",
+      "startMs": 68687,
+      "endMs": 73957,
+      "index": 11
+    },
+    {
+      "text": "Venus setzte sich zu ihr und flüsterte: „Keine Sorge, küçük baykuş, ich bin hier bei dir.“",
+      "startMs": 73957,
+      "endMs": 82306,
+      "index": 12
+    },
+    {
+      "text": "Die Sterne funkelten hell über ihnen, und die Elfen hörten auf zu tanzen.",
+      "startMs": 82306,
+      "endMs": 88906,
+      "index": 13
+    },
+    {
+      "text": "Sie kamen zu Venus und der kleinen Eule und sangen ein Lied des Trostes.",
+      "startMs": 88906,
+      "endMs": 95925,
+      "index": 14
+    },
+    {
+      "text": "„Arkadaş,“ sagten die Elfen, was Freund auf Türkisch bedeutet, und nahmen die Eule und Venus in ihre Mitte.",
+      "startMs": 95925,
+      "endMs": 105284,
+      "index": 15
+    },
+    {
+      "text": "Der Wald wiegte sie sanft in seinen Armen, und Venus fühlte eine große Wärme in ihrem Herzen.",
+      "startMs": 105284,
+      "endMs": 113855,
+      "index": 16
+    },
+    {
+      "text": "Sie erkannte, dass ein kleiner Funke Freundlichkeit einen großen Unterschied machen kann.",
+      "startMs": 113855,
+      "endMs": 119963,
+      "index": 17
+    },
+    {
+      "text": "„Lass uns zusammen die Nacht erhellen,“ sagte Venus, und die Eule lächelte zum ersten Mal an diesem Abend.",
+      "startMs": 119963,
+      "endMs": 129248,
+      "index": 18
+    },
+    {
+      "text": "Venus und ihre neuen Freunde tanzten und sangen bis der Morgen dämmerte und der Wald in sanftes Licht getaucht wurde.",
+      "startMs": 129248,
+      "endMs": 139223,
+      "index": 19
+    },
+    {
+      "text": "Die Elfen verabschiedeten sich, flüsterten: „Mutlu geceler,“ was gute Nacht bedeutet.",
+      "startMs": 139223,
+      "endMs": 145109,
+      "index": 20
+    },
+    {
+      "text": "Venus fühlte sich voller Liebe und Wärme, bereit zum Schlafen.",
+      "startMs": 145109,
+      "endMs": 150232,
+      "index": 21
+    },
+    {
+      "text": "Mit einem sanften Gähnen legte sich Venus neben die Eule.",
+      "startMs": 150232,
+      "endMs": 155281,
+      "index": 22
+    },
+    {
+      "text": "Gemeinsam schlossen sie ihre Augen, während der Wind in den Bäumen wie eine tröstende Stimme wisperte...",
+      "startMs": 155281,
+      "endMs": 163852,
+      "index": 23
+    },
+    {
+      "text": "„Schlaf schön, kleine Venus, schlafe ein...",
+      "startMs": 163852,
+      "endMs": 167571,
+      "index": 24
+    },
+    {
+      "text": "in die Träume der Nacht...“",
+      "startMs": 167571,
+      "endMs": 170808,
+      "index": 25
+    }
+  ],
+  "audio_duration_ms": 170808
+}

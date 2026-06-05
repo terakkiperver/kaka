@@ -38,6 +38,12 @@ export const colors = {
   border: 'rgba(3,89,77,0.3)',
   borderStrong: '#03594d',
   borderLight: 'rgba(3,89,77,0.15)',
+
+  /** Voice clone screen (Figma 1027-504) */
+  voiceCloneYellow: '#FFF59D',
+  voiceCloneShadowGreen: '#00695C',
+  voiceCloneOrange: '#FF9500',
+  voiceCloneTeal: '#004D40',
 };
 
 export const spacing = {

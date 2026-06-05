@@ -1,0 +1,223 @@
+{
+  "story_id": "e33c7529-008c-4694-95d8-370d53dbb03f",
+  "profile_id": "mock-venus-001",
+  "story_text": "En un bosque mágico, lleno de árboles que susurraban secretos y flores que brillaban como estrellas, vivía una niña llamada Venus. Un día, mientras explorábamos el bosque, encontramos una puerta dorada escondida detrás de un gran árbol.\n\n\"¡Wow!\" exclamó Venus. Con curiosidad, empujamos la puerta y entramos a un mundo donde los animales hablaban como nosotros.\n\nNos saludó un zorro amable llamado Mr. Fox. \"Hello, pequeños aventureros\", dijo con una sonrisa.\n\nEl bosque estaba en problemas porque alguien había robado la luz de las luciérnagas. Sin esa luz, todos los colores del bosque habían comenzado a desvanecerse. Las mariposas ya no volaban felices, y los ríos parecían tristes.\n\nVenus decidió ayudar. Junto a mí, seguimos las pistas que nos llevaban al Lago Esmeralda, donde conocimos a una tortuga sabia llamada Tilly.\n\n\"Sé quién robó la luz\", confesó Tilly. \"Fue Charlie, el mapache, pero no lo hizo por maldad, sino porque quería hacer un regalo para su mamá enferma\".\n\nVenus, con su voz suave, dijo: \"Tenemos que decirle a Charlie que hablar la verdad es lo mejor\". Así, fuimos en busca de Charlie.\n\nLo encontramos escondido detrás de un arbusto, abrazando un frasco lleno de luz.\n\n\"Es muy pretty\", murmuró Charlie, \"pero sé que hice mal\".\n\nCon una sonrisa y mucha dulzura, Venus le explicó a Charlie que devolver la luz sería la forma más honesta de ayudar. Charlie, después de escucharnos, decidió devolver la luz.\n\n\"I’m sorry\", dijo Charlie cuando regresamos al corazón del bosque. \"No quería que el bosque estuviera triste\".\n\nCon su disculpa y el regreso de la luz de las luciérnagas, el bosque recuperó sus colores brillantes. Las mariposas comenzaron a volar de nuevo, pintando el cielo con alegrías, y los ríos cantaron canciones de agradecimiento.\n\nMr. Fox, Tilly, y todos los animales nos dieron las gracias. Venus los miró con una sonrisa brillante y dijo: \"Lo importante es siempre ser honesto, incluso cuando cometemos un error\".\n\nDesde aquel día, el bosque fue más hermoso, y Charlie aprendió que ser honesto era el mejor regalo que podía dar a su mamá.\n\nAl regresar al pueblo, Venus me tomó de la mano y dijo: \"Este bosque siempre será nuestro lugar especial\". Y así, con el corazón contento, supimos que la honestidad había guiado nuestro camino.\n\nDormimos esa noche con una estrella en el corazón y sueños llenos de magia.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-03T11:45:17.087987+00:00",
+  "generation_origin": "sifirdan",
+  "title": "El Secreto del Bosque Brillante",
+  "preference_snapshot": {
+    "main_purpose": "Emotional Growth",
+    "concept_value": "Honesty",
+    "foreign_words": "few",
+    "favorites": [],
+    "perspective": "first_person",
+    "length": "short"
+  },
+  "diagnostic_id": "b1779cc5",
+  "static_file_stem": "20260403-114517-e33c7529-008c-4694-95d8-370d53dbb03f",
+  "story_text_url": "http://192.168.1.209:8083/story-text/20260403-114517-e33c7529-008c-4694-95d8-370d53dbb03f.txt",
+  "story_text_filename": "20260403-114517-e33c7529-008c-4694-95d8-370d53dbb03f.txt",
+  "prompt_filename": "20260403-114517-e33c7529-008c-4694-95d8-370d53dbb03f.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260403-114517-e33c7529-008c-4694-95d8-370d53dbb03f.jpg",
+  "audio_filename": "20260403-114517-e33c7529-008c-4694-95d8-370d53dbb03f.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a94c408/43ff9Xw1jZnQp6ZY5e7Ii.jpg",
+  "audio_timeline": [
+    {
+      "text": "En un bosque mágico, lleno de árboles que susurraban secretos y flores que brillaban como estrellas, vivía una niña llamada Venus.",
+      "startMs": 0,
+      "endMs": 10392,
+      "index": 0
+    },
+    {
+      "text": "Un día, mientras explorábamos el bosque, encontramos una puerta dorada escondida detrás de un gran árbol.",
+      "startMs": 10392,
+      "endMs": 18373,
+      "index": 1
+    },
+    {
+      "text": "\"¡Wow!\"",
+      "startMs": 18373,
+      "endMs": 19120,
+      "index": 2
+    },
+    {
+      "text": "exclamó Venus.",
+      "startMs": 19120,
+      "endMs": 20205,
+      "index": 3
+    },
+    {
+      "text": "Con curiosidad, empujamos la puerta y entramos a un mundo donde los animales hablaban como nosotros.",
+      "startMs": 20205,
+      "endMs": 28113,
+      "index": 4
+    },
+    {
+      "text": "Nos saludó un zorro amable llamado Mr.",
+      "startMs": 28113,
+      "endMs": 31609,
+      "index": 5
+    },
+    {
+      "text": "Fox.",
+      "startMs": 31609,
+      "endMs": 32211,
+      "index": 6
+    },
+    {
+      "text": "\"Hello, pequeños aventureros\", dijo con una sonrisa.",
+      "startMs": 32211,
+      "endMs": 35996,
+      "index": 7
+    },
+    {
+      "text": "El bosque estaba en problemas porque alguien había robado la luz de las luciérnagas.",
+      "startMs": 35996,
+      "endMs": 42867,
+      "index": 8
+    },
+    {
+      "text": "Sin esa luz, todos los colores del bosque habían comenzado a desvanecerse.",
+      "startMs": 42867,
+      "endMs": 48846,
+      "index": 9
+    },
+    {
+      "text": "Las mariposas ya no volaban felices, y los ríos parecían tristes.",
+      "startMs": 48846,
+      "endMs": 54343,
+      "index": 10
+    },
+    {
+      "text": "Venus decidió ayudar.",
+      "startMs": 54343,
+      "endMs": 55910,
+      "index": 11
+    },
+    {
+      "text": "Junto a mí, seguimos las pistas que nos llevaban al Lago Esmeralda, donde conocimos a una tortuga sabia llamada Tilly.",
+      "startMs": 55910,
+      "endMs": 65819,
+      "index": 12
+    },
+    {
+      "text": "\"Sé quién robó la luz\", confesó Tilly.",
+      "startMs": 65819,
+      "endMs": 69532,
+      "index": 13
+    },
+    {
+      "text": "\"Fue Charlie, el mapache, pero no lo hizo por maldad, sino porque quería hacer un regalo para su mamá enferma\".",
+      "startMs": 69532,
+      "endMs": 79658,
+      "index": 14
+    },
+    {
+      "text": "Venus, con su voz suave, dijo: \"Tenemos que decirle a Charlie que hablar la verdad es lo mejor\".",
+      "startMs": 79658,
+      "endMs": 88796,
+      "index": 15
+    },
+    {
+      "text": "Así, fuimos en busca de Charlie.",
+      "startMs": 88796,
+      "endMs": 91882,
+      "index": 16
+    },
+    {
+      "text": "Lo encontramos escondido detrás de un arbusto, abrazando un frasco lleno de luz.",
+      "startMs": 91882,
+      "endMs": 98343,
+      "index": 17
+    },
+    {
+      "text": "\"Es muy pretty\", murmuró Charlie, \"pero sé que hice mal\".",
+      "startMs": 98343,
+      "endMs": 103575,
+      "index": 18
+    },
+    {
+      "text": "Con una sonrisa y mucha dulzura, Venus le explicó a Charlie que devolver la luz sería la forma más honesta de ayudar.",
+      "startMs": 103575,
+      "endMs": 114377,
+      "index": 19
+    },
+    {
+      "text": "Charlie, después de escucharnos, decidió devolver la luz.",
+      "startMs": 114377,
+      "endMs": 118500,
+      "index": 20
+    },
+    {
+      "text": "\"I’m sorry\", dijo Charlie cuando regresamos al corazón del bosque.",
+      "startMs": 118500,
+      "endMs": 123659,
+      "index": 21
+    },
+    {
+      "text": "\"No quería que el bosque estuviera triste\".",
+      "startMs": 123659,
+      "endMs": 127299,
+      "index": 22
+    },
+    {
+      "text": "Con su disculpa y el regreso de la luz de las luciérnagas, el bosque recuperó sus colores brillantes.",
+      "startMs": 127299,
+      "endMs": 136172,
+      "index": 23
+    },
+    {
+      "text": "Las mariposas comenzaron a volar de nuevo, pintando el cielo con alegrías, y los ríos cantaron canciones de agradecimiento.",
+      "startMs": 136172,
+      "endMs": 145599,
+      "index": 24
+    },
+    {
+      "text": "Mr.",
+      "startMs": 145599,
+      "endMs": 146201,
+      "index": 25
+    },
+    {
+      "text": "Fox, Tilly, y todos los animales nos dieron las gracias.",
+      "startMs": 146201,
+      "endMs": 151288,
+      "index": 26
+    },
+    {
+      "text": "Venus los miró con una sonrisa brillante y dijo: \"Lo importante es siempre ser honesto, incluso cuando cometemos un error\".",
+      "startMs": 151288,
+      "endMs": 161318,
+      "index": 27
+    },
+    {
+      "text": "Desde aquel día, el bosque fue más hermoso, y Charlie aprendió que ser honesto era el mejor regalo que podía dar a su mamá.",
+      "startMs": 161318,
+      "endMs": 173156,
+      "index": 28
+    },
+    {
+      "text": "Al regresar al pueblo, Venus me tomó de la mano y dijo: \"Este bosque siempre será nuestro lugar especial\".",
+      "startMs": 173156,
+      "endMs": 182704,
+      "index": 29
+    },
+    {
+      "text": "Y así, con el corazón contento, supimos que la honestidad había guiado nuestro camino.",
+      "startMs": 182704,
+      "endMs": 189720,
+      "index": 30
+    },
+    {
+      "text": "Dormimos esa noche con una estrella en el corazón y sueños llenos de magia.",
+      "startMs": 189720,
+      "endMs": 196608,
+      "index": 31
+    }
+  ],
+  "audio_duration_ms": 196608
+}

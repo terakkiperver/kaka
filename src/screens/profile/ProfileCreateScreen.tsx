@@ -1,20 +1,39 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import {
-  View, Text, StyleSheet, SafeAreaView, ScrollView, Alert, KeyboardAvoidingView, Platform,
+  View, Text, StyleSheet, ScrollView, Alert, KeyboardAvoidingView, Platform, TouchableOpacity,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import Svg, { Path } from 'react-native-svg';
+import { useTranslation } from 'react-i18next';
 import { useNavigation } from '@react-navigation/native';
 import { StackNavigationProp } from '@react-navigation/stack';
 import { useProfileStore } from '../../store/profileStore';
 import KakaInput from '../../components/ui/KakaInput';
-import KakaButton from '../../components/ui/KakaButton';
+import AnimatedPillLgButton from '../../components/ui/AnimatedPillLgButton';
 import RadioGroup from '../../components/ui/RadioGroup';
 import KakaCard from '../../components/ui/KakaCard';
 import { colors, spacing, typography } from '../../config/designSystem';
-import { HomeStackParamList } from '../../types';
+import { HomeStackParamList, type NameLocale } from '../../types';
+import i18n from '../../i18n';
 
 type Nav = StackNavigationProp<HomeStackParamList>;
 
+function ChevronLeft() {
+  return (
+    <Svg width={40} height={40} viewBox="0 0 24 24" fill="none">
+      <Path
+        d="M15 18l-6-6 6-6"
+        stroke={colors.primary}
+        strokeWidth={1.5}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </Svg>
+  );
+}
+
 export default function ProfileCreateScreen() {
+  const { t } = useTranslation();
   const navigation = useNavigation<Nav>();
   const { createProfile, loading } = useProfileStore();
 
@@ -22,14 +41,47 @@ export default function ProfileCreateScreen() {
   const [birthDate, setBirthDate] = useState('');
   const [langDev, setLangDev] = useState('');
   const [thinkStyle, setThinkStyle] = useState('');
+  const defaultNameLocale: NameLocale = (() => {
+    const lng = (i18n.language || '').toLowerCase();
+    return lng === 'tr' || lng === 'en' || lng === 'de' || lng === 'es' ? (lng as NameLocale) : 'tr';
+  })();
+  const [nameLocale, setNameLocale] = useState<NameLocale>(defaultNameLocale);
+
+  const langOptions = useMemo(
+    () => [
+      { value: 'developing', label: t('profile.devDeveloping') },
+      { value: 'average', label: t('profile.devAverage') },
+      { value: 'advanced', label: t('profile.devAdvanced') },
+    ],
+    [t]
+  );
+
+  const thinkOptions = useMemo(
+    () => [
+      { value: 'concrete', label: t('profile.thinkConcrete') },
+      { value: 'abstract', label: t('profile.thinkAbstract') },
+      { value: 'mixed', label: t('profile.thinkMixed') },
+    ],
+    [t]
+  );
+
+  const nameLocaleOptions = useMemo(
+    () => [
+      { value: 'tr', label: t('profile.nameLocaleTr') },
+      { value: 'en', label: t('profile.nameLocaleEn') },
+      { value: 'de', label: t('profile.nameLocaleDe') },
+      { value: 'es', label: t('profile.nameLocaleEs') },
+    ],
+    [t]
+  );
 
   const handleCreate = async () => {
     if (!childName.trim()) {
-      Alert.alert('Hata', 'Çocuğun adını girin');
+      Alert.alert(t('storyReader.errorTitle'), t('profile.missingName'));
       return;
     }
     if (!birthDate.trim()) {
-      Alert.alert('Hata', 'Doğum tarihini girin (YYYY-AA-GG)');
+      Alert.alert(t('storyReader.errorTitle'), t('profile.missingBirthDate'));
       return;
     }
 
@@ -38,77 +90,86 @@ export default function ProfileCreateScreen() {
       birth_date: birthDate.trim(),
       language_development: langDev || undefined,
       thinking_style: thinkStyle || undefined,
+      name_locale: nameLocale,
     });
 
     if (profile) {
-      Alert.alert('Başarılı', `${profile.child_name} için profil oluşturuldu!`, [
-        { text: 'Tamam', onPress: () => navigation.goBack() },
+      Alert.alert(t('profile.successTitle'), t('profile.createSuccess', { name: profile.child_name }), [
+        { text: t('common.done'), onPress: () => navigation.goBack() },
       ]);
     } else {
-      Alert.alert('Hata', 'Profil oluşturulamadı. Tekrar deneyin.');
+      Alert.alert(t('storyReader.errorTitle'), t('profile.createFailed'));
     }
   };
 
   return (
-    <SafeAreaView style={styles.safe}>
+    <SafeAreaView style={styles.safe} edges={['top']}>
+      <TouchableOpacity
+        onPress={() => navigation.goBack()}
+        activeOpacity={0.8}
+        style={styles.backBtn}
+        accessibilityRole="button"
+        accessibilityLabel={t('common.back')}
+      >
+        <ChevronLeft />
+      </TouchableOpacity>
+
       <KeyboardAvoidingView
         behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
         style={{ flex: 1 }}
       >
         <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
-          <Text style={styles.title}>Yeni Profil</Text>
-          <Text style={styles.subtitle}>Çocuğunuz için bir profil oluşturun</Text>
+          <Text style={styles.title}>{t('profile.newTitle')}</Text>
+          <Text style={styles.subtitle}>{t('profile.createSubtitle')}</Text>
 
           <KakaCard bg={colors.accent} style={styles.card}>
             <KakaInput
-              label="Çocuğun Adı *"
+              label={t('profile.childNameStar')}
               value={childName}
               onChangeText={setChildName}
-              placeholder="örn: Elif"
+              placeholder={t('profile.nameExample')}
             />
             <KakaInput
-              label="Doğum Tarihi *"
+              label={t('profile.birthDateStar')}
               value={birthDate}
               onChangeText={setBirthDate}
-              placeholder="YYYY-AA-GG (örn: 2019-05-15)"
+              placeholder={t('profile.birthPlaceholder')}
               keyboardType="numbers-and-punctuation"
             />
 
             <RadioGroup
-              label="Dil Gelişimi"
+              label={t('profile.nameLocaleLabel')}
+              value={nameLocale}
+              onChange={(v) => setNameLocale(v as NameLocale)}
+              options={nameLocaleOptions}
+            />
+            <Text style={styles.localeHint}>{t('profile.nameLocaleHint')}</Text>
+
+            <RadioGroup
+              label={t('profile.langDevelopment')}
               value={langDev}
               onChange={setLangDev}
-              options={[
-                { value: 'developing', label: 'Gelişiyor' },
-                { value: 'average', label: 'Ortalama' },
-                { value: 'advanced', label: 'İleri' },
-              ]}
+              options={langOptions}
             />
 
             <RadioGroup
-              label="Düşünme Stili"
+              label={t('profile.thinkingStyle')}
               value={thinkStyle}
               onChange={setThinkStyle}
-              options={[
-                { value: 'concrete', label: 'Somut' },
-                { value: 'abstract', label: 'Soyut' },
-                { value: 'mixed', label: 'Karma' },
-              ]}
+              options={thinkOptions}
             />
 
             <View style={styles.buttons}>
-              <KakaButton
-                title="İptal"
+              <AnimatedPillLgButton
+                title={t('common.cancel')}
                 onPress={() => navigation.goBack()}
                 variant="outline"
-                size="md"
                 style={{ flex: 1 }}
               />
-              <KakaButton
-                title="Profil Oluştur"
+              <AnimatedPillLgButton
+                title={t('profile.createProfile')}
                 onPress={handleCreate}
                 variant="primary"
-                size="md"
                 loading={loading}
                 style={{ flex: 1 }}
               />
@@ -122,7 +183,18 @@ export default function ProfileCreateScreen() {
 
 const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: colors.bgPink },
-  scroll: { padding: spacing.lg, paddingBottom: spacing.xxxl },
+  backBtn: {
+    position: 'absolute',
+    left: spacing.lg,
+    top: spacing.sm,
+    zIndex: 10,
+    opacity: 0.9,
+  },
+  scroll: {
+    padding: spacing.lg,
+    paddingTop: 56,
+    paddingBottom: spacing.xxxl,
+  },
   title: {
     fontSize: typography.fontSize['3xl'],
     fontWeight: '900',
@@ -138,4 +210,10 @@ const styles = StyleSheet.create({
   },
   card: { padding: spacing.xl },
   buttons: { flexDirection: 'row', gap: spacing.md, marginTop: spacing.md },
+  localeHint: {
+    fontSize: typography.fontSize.sm,
+    color: colors.textSecondary,
+    marginTop: -spacing.xs,
+    marginBottom: spacing.sm,
+  },
 });

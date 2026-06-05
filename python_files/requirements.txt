@@ -1,0 +1,7 @@
+flask
+openai
+anthropic
+pydantic
+pillow
+python-dotenv
+fal-client

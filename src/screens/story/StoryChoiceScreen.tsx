@@ -6,7 +6,9 @@ import { StackNavigationProp } from '@react-navigation/stack';
 import Svg, { Path, Circle } from 'react-native-svg';
 import { colors } from '../../config/designSystem';
 import { HomeStackParamList } from '../../types';
+import { useTranslation } from 'react-i18next';
 import AnimatedMenuButton from '../../components/ui/AnimatedMenuButton';
+import VeniTokenHeaderButton from '../../components/ui/VeniTokenHeaderButton';
 
 type Nav = StackNavigationProp<HomeStackParamList>;
 type RouteType = RouteProp<HomeStackParamList, 'StoryChoice'>;
@@ -25,11 +27,23 @@ function ChevronLeft() {
   );
 }
 
-// ─── Animated neo-brutalist circle button ────────────────────────────────────
-// Resting:  front circle at cx=50, cy=45  (offset +5 right, -6 up from shadow)
-// Pressed:  front circle shifts to cx=45, cy=51 (aligns with shadow → shadow hidden)
+function VeniIcon({ width = 176, height = 150 }: { width?: number; height?: number }) {
+  return (
+    <Svg width={width} height={height} viewBox="0 0 160 136" fill="none">
+      <Path
+        d="M124 64C143.882 64 160 80.1178 160 100C160 119.882 143.882 136 124 136H36C16.1178 136 0 119.882 0 100C0 80.1177 16.1177 64 36 64H124ZM73.5996 108.8C73.5996 109.64 73.7653 110.473 74.0869 111.249C74.4085 112.026 74.8803 112.731 75.4746 113.325C76.0689 113.919 76.7744 114.391 77.5508 114.713C78.3272 115.034 79.1597 115.2 80 115.2C80.8403 115.2 81.6729 115.034 82.4492 114.713C83.2256 114.391 83.9312 113.919 84.5254 113.325C85.1196 112.731 85.5905 112.025 85.9121 111.249C86.2337 110.473 86.3994 109.64 86.3994 108.8H73.5996ZM60.8008 89.6006C57.2662 89.6006 54.4004 92.4654 54.4004 96C54.4004 99.5346 57.2662 102.4 60.8008 102.4C64.3352 102.4 67.2002 99.5345 67.2002 96C67.2001 92.4656 64.3352 89.6008 60.8008 89.6006ZM99.2002 89.6006C95.6656 89.6006 92.7999 92.4654 92.7998 96C92.7998 99.5346 95.6656 102.4 99.2002 102.4C102.735 102.4 105.6 99.5345 105.6 96C105.6 92.4656 102.735 89.6008 99.2002 89.6006Z"
+        fill="#03594D"
+      />
+      <Path d="M34 24H74V64H34V24Z" fill="#03594D" />
+      <Path d="M74 24C74 37.2548 65.0457 48 54 48C42.9543 48 34 37.2548 34 24C34 10.7452 42.9543 0 54 0C65.0457 0 74 10.7452 74 24Z" fill="#03594D" />
+      <Path d="M86 24H126V64H86V24Z" fill="#03594D" />
+      <Path d="M126 24C126 37.2548 117.046 48 106 48C94.9543 48 86 37.2548 86 24C86 10.7452 94.9543 0 106 0C117.046 0 126 10.7452 126 24Z" fill="#03594D" />
+    </Svg>
+  );
+}
 
-function AnimatedChoiceButton({
+// ─── Animated neo-brutalist pill button ──────────────────────────────────────
+function AnimatedChoicePill({
   fillColor,
   label,
   onPress,
@@ -53,8 +67,8 @@ function AnimatedChoiceButton({
     }).start();
   };
 
-  const translateX = anim.interpolate({ inputRange: [0, 1], outputRange: [0, -5] });
-  const translateY = anim.interpolate({ inputRange: [0, 1], outputRange: [0, 6] });
+  const translateX = anim.interpolate({ inputRange: [0, 1], outputRange: [0, -2] });
+  const translateY = anim.interpolate({ inputRange: [0, 1], outputRange: [0, 4] });
 
   return (
     <TouchableOpacity
@@ -62,31 +76,20 @@ function AnimatedChoiceButton({
       onPressIn={handlePressIn}
       onPressOut={handlePressOut}
       activeOpacity={1}
-      style={styles.choiceBtn}
+      style={styles.choicePillOuter}
     >
-      <View style={styles.circleContainer}>
-        {/* Shadow layer — fixed */}
-        <Svg
-          width={95}
-          height={96}
-          viewBox="0 0 95 96"
-          fill="none"
-          style={StyleSheet.absoluteFill}
-        >
-          <Circle cx={45} cy={51} r={45} fill="#03594D" />
-        </Svg>
-
-        {/* Front layer — springs on press */}
-        <Animated.View
-          style={[StyleSheet.absoluteFill, { transform: [{ translateX }, { translateY }] }]}
-        >
-          <Svg width={95} height={96} viewBox="0 0 95 96" fill="none">
-            <Circle cx={50} cy={45} r={44} fill={fillColor} stroke="#03594D" strokeWidth={1} />
-          </Svg>
-        </Animated.View>
-      </View>
-
-      <Text style={styles.choiceLabel}>{label}</Text>
+      <View style={styles.choicePillShadow} />
+      <Animated.View
+        style={[
+          styles.choicePillFront,
+          {
+            backgroundColor: fillColor,
+            transform: [{ translateX }, { translateY }],
+          },
+        ]}
+      >
+        <Text style={styles.choicePillLabel}>{label}</Text>
+      </Animated.View>
     </TouchableOpacity>
   );
 }
@@ -94,6 +97,7 @@ function AnimatedChoiceButton({
 // ─── Screen ──────────────────────────────────────────────────────────────────
 
 export default function StoryChoiceScreen() {
+  const { t } = useTranslation();
   const navigation = useNavigation<Nav>();
   const rootNav = useNavigation<any>();
   const { params } = useRoute<RouteType>();
@@ -116,16 +120,22 @@ export default function StoryChoiceScreen() {
         style={styles.menuBtn}
       />
 
+      <VeniTokenHeaderButton />
+
       {/* Main content — padded below the header buttons */}
       <View style={styles.content}>
         <View style={styles.titleContainer}>
-          <Text style={styles.title}>HİKAYE{'\n'}OLUŞTUR</Text>
+          <Text style={styles.title}>
+            {t('storyChoice.heroLine1')}
+            {'\n'}
+            {t('storyChoice.heroLine2')}
+          </Text>
         </View>
 
         <View style={styles.choices}>
-          <AnimatedChoiceButton
+          <AnimatedChoicePill
             fillColor="#FFFF95"
-            label="Sıfırdan yeni bir hikaye oluşturun"
+            label={t('storyChoice.pillCustom')}
             onPress={() =>
               navigation.navigate('StoryForm', {
                 profileId: params.profileId,
@@ -134,9 +144,9 @@ export default function StoryChoiceScreen() {
             }
           />
 
-          <AnimatedChoiceButton
+          <AnimatedChoicePill
             fillColor="#FDC8D8"
-            label="Hazır masallardan birini seçip özelleştirin"
+            label={t('storyChoice.pillClassic')}
             onPress={() =>
               navigation.navigate('CustomizeStory', {
                 profileId: params.profileId,
@@ -149,12 +159,7 @@ export default function StoryChoiceScreen() {
 
       {/* Bottom decorative shape */}
       <View pointerEvents="none" style={styles.bottomDecor}>
-        <Svg width={110} height={85} viewBox="0 0 110 85" fill="none">
-          <Path
-            d="M0 55C2.84018e-06 40.4131 5.79488 26.4239 16.1094 16.1094C26.4239 5.79488 40.4131 0 55 0C69.5869 0 83.5761 5.79488 93.8906 16.1094C104.044 26.2626 109.818 39.9766 109.996 54.3164L110 55V85H0L0 55ZM66 52C66 55.866 69.134 59 73 59C76.866 59 80 55.866 80 52C80 48.134 76.866 45 73 45C69.134 45 66 48.134 66 52ZM48 58C48 58.9193 48.1814 59.8294 48.5332 60.6787C48.885 61.528 49.3998 62.3002 50.0498 62.9502C50.6998 63.6002 51.472 64.115 52.3213 64.4668C53.1706 64.8186 54.0807 65 55 65C55.9193 65 56.8294 64.8186 57.6787 64.4668C58.528 64.115 59.3002 63.6002 59.9502 62.9502C60.6002 62.3002 61.115 61.528 61.4668 60.6787C61.8186 59.8294 62 58.9193 62 58H48ZM30 52C30 55.866 33.134 59 37 59C40.866 59 44 55.866 44 52C44 48.134 40.866 45 37 45C33.134 45 30 48.134 30 52Z"
-            fill="#03594D"
-          />
-        </Svg>
+        <VeniIcon />
       </View>
     </SafeAreaView>
   );
@@ -182,12 +187,12 @@ const styles = StyleSheet.create({
     zIndex: 10,
   },
 
-  // Main content starts below the header buttons (menuBtn bottom = 20 + 53 = 73)
+  // Main content starts below the header buttons; extra top padding sits the hero title lower
   content: {
     flex: 1,
     alignItems: 'center',
     paddingHorizontal: 24,
-    paddingTop: 80,
+    paddingTop: 124,
     paddingBottom: 80,
     zIndex: 5,
   },
@@ -206,28 +211,48 @@ const styles = StyleSheet.create({
   },
   choices: {
     flexDirection: 'column',
-    gap: 56,
+    gap: 50,
     width: '100%',
     alignItems: 'center',
+    marginTop: 60,
   },
-  choiceBtn: {
+  choicePillOuter: {
+    width: '100%',
+    maxWidth: 300,
+    paddingLeft: 2,
+    paddingBottom: 4,
+  },
+  choicePillShadow: {
+    position: 'absolute',
+    top: 4,
+    left: 0,
+    right: 2,
+    bottom: 0,
+    backgroundColor: '#03594D',
+    borderRadius: 999,
+  },
+  choicePillFront: {
+    minHeight: 68,
+    borderRadius: 999,
+    borderWidth: 1,
+    borderColor: '#03594D',
+    paddingHorizontal: 24,
+    paddingVertical: 16,
     alignItems: 'center',
-    gap: 20,
+    justifyContent: 'center',
   },
-  circleContainer: {
-    width: 95,
-    height: 96,
-  },
-  choiceLabel: {
-    fontFamily: 'MontserratAlternates_500Medium',
-    fontSize: 17,
+  choicePillLabel: {
+    fontFamily: 'MontserratAlternates_400Regular',
+    fontSize: 16,
     color: '#03594D',
     textAlign: 'center',
-    lineHeight: 24,
+    lineHeight: 28,
+    letterSpacing: -0.3,
+
   },
   bottomDecor: {
     position: 'absolute',
-    bottom: 0,
+    bottom: -16,
     right: 40,
     zIndex: 0,
   },

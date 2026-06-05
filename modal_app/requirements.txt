@@ -1,0 +1,6 @@
+modal
+voxcpm
+soundfile
+numpy
+pydub
+fastapi

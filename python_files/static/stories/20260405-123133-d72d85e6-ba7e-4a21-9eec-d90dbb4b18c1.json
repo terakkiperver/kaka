@@ -1,0 +1,236 @@
+{
+  "story_id": "d72d85e6-ba7e-4a21-9eec-d90dbb4b18c1",
+  "profile_id": "mock-venus-001",
+  "story_text": "Bir zamanlar sihirli bir ormanda, küçük bir kız çocuğu yaşardı. Adı Venus'tü. Venus, büyük ve rengârenk çiçeklerin arasında gezinirken, ormanın büyülü atmosferinin tadını çıkarırdı. Her gün yeni bir macera başlardı.\n\nVenus bir sabah, nehir kenarında parlayan bir ışık fark etti. Merakla ışığa doğru ilerlerken, bir peri ile karşılaştı. Peri ona gülümsedi ve \"Merhaba Venus, sihirli ormana hoş geldin,\" dedi.\n\n\"Merhaba,\" dedi Venus nazikçe. Peri ona sihirli çiçeklerden yapılmış bir taç verdi ve \"Bu taç, iyiliğin simgesidir. Ne zaman birine iyilik yaparsan, çiçekler daha da parlayacak,\" diye ekledi.\n\nVenus mutlu oldu ve \"İyi bireyler yetişir,\" diye fısıldadı içinden. Ormanın derinliklerinde yürümeye devam etti. Bir süre sonra kanadı yaralı bir kuş gördü. \"Endişelenme,\" dedi Venus, kuşun yanına oturarak. \"Sana yardım edeceğim.\"\n\nOnun yumuşak sözleri kuşun kalbini rahatlattı. Venus, perinin taçtaki çiçeklerin parladığını fark etti. Kuşa nazikçe yardım ederken, kuş kendini daha iyi hissetmeye başladı. \"İyi bireyler yetişir,\" dedi Venus tekrar.\n\nAkşam olduğunda, Venus eve döndü. Günün yorgunluğu ama kalbindeki mutlulukla yatağına uzandı. Ormanın huzurlu sesiyle uykuya dalarken, peri usulca kulağına fısıldadı: \"İyilik, sihirli bir dokunuş gibidir. Her şey güzelleşir... iyi bireyler yetişir.\"\n\nVenus, tatlı düşlere dalarken, ormanın iyilik dolu hikayesi onu sarıp sarmaladı. Ve peri kanatlarıyla ona fısıldadı… iyi bireyler yetişir... iyi bireyler yetişir…",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-05T12:31:33.013224+00:00",
+  "generation_origin": "sifirdan",
+  "title": "Venus'un Sihirli Ormanı",
+  "preference_snapshot": {
+    "main_purpose": "Supporting Bedtime Transition",
+    "concept_value": "Kindness",
+    "foreign_words": "none",
+    "favorites": [],
+    "perspective": "third_person",
+    "length": "short",
+    "story_setting": "nature"
+  },
+  "diagnostic_id": "03781a19",
+  "static_file_stem": "20260405-123133-d72d85e6-ba7e-4a21-9eec-d90dbb4b18c1",
+  "story_text_url": "http://10.22.255.51:8083/story-text/20260405-123133-d72d85e6-ba7e-4a21-9eec-d90dbb4b18c1.txt",
+  "story_text_filename": "20260405-123133-d72d85e6-ba7e-4a21-9eec-d90dbb4b18c1.txt",
+  "prompt_filename": "20260405-123133-d72d85e6-ba7e-4a21-9eec-d90dbb4b18c1.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260405-123133-d72d85e6-ba7e-4a21-9eec-d90dbb4b18c1.jpg",
+  "audio_filename": "20260405-123133-d72d85e6-ba7e-4a21-9eec-d90dbb4b18c1.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a95089d/4371Ymhh77kh5NU-V69Ui.jpg",
+  "audio_timeline": [
+    {
+      "text": "Bir zamanlar sihirli bir ormanda, küçük bir kız çocuğu yaşardı.",
+      "startMs": 0,
+      "endMs": 6109,
+      "index": 0
+    },
+    {
+      "text": "Adı Venus'tü.",
+      "startMs": 6109,
+      "endMs": 7430,
+      "index": 1
+    },
+    {
+      "text": "Venus, büyük ve rengârenk çiçeklerin arasında gezinirken, ormanın büyülü atmosferinin tadını çıkarırdı.",
+      "startMs": 7430,
+      "endMs": 14803,
+      "index": 2
+    },
+    {
+      "text": "Her gün yeni bir macera başlardı.",
+      "startMs": 14803,
+      "endMs": 18474,
+      "index": 3
+    },
+    {
+      "text": "Venus bir sabah, nehir kenarında parlayan bir ışık fark etti.",
+      "startMs": 18474,
+      "endMs": 24583,
+      "index": 4
+    },
+    {
+      "text": "Merakla ışığa doğru ilerlerken, bir peri ile karşılaştı.",
+      "startMs": 24583,
+      "endMs": 29517,
+      "index": 5
+    },
+    {
+      "text": "Peri ona gülümsedi ve \"Merhaba Venus, sihirli ormana hoş geldin,\"",
+      "startMs": 29517,
+      "endMs": 35744,
+      "index": 6
+    },
+    {
+      "text": "dedi.",
+      "startMs": 35744,
+      "endMs": 36478,
+      "index": 7
+    },
+    {
+      "text": "\"Merhaba,\"",
+      "startMs": 36478,
+      "endMs": 37329,
+      "index": 8
+    },
+    {
+      "text": "dedi Venus nazikçe.",
+      "startMs": 37329,
+      "endMs": 39238,
+      "index": 9
+    },
+    {
+      "text": "Peri ona sihirli çiçeklerden yapılmış bir taç verdi ve \"Bu taç, iyiliğin simgesidir.",
+      "startMs": 39238,
+      "endMs": 47286,
+      "index": 10
+    },
+    {
+      "text": "Ne zaman birine iyilik yaparsan, çiçekler daha da parlayacak,\"",
+      "startMs": 47286,
+      "endMs": 52925,
+      "index": 11
+    },
+    {
+      "text": "diye ekledi.",
+      "startMs": 52925,
+      "endMs": 54246,
+      "index": 12
+    },
+    {
+      "text": "Venus mutlu oldu ve \"İyi bireyler yetişir,\"",
+      "startMs": 54246,
+      "endMs": 58622,
+      "index": 13
+    },
+    {
+      "text": "diye fısıldadı içinden.",
+      "startMs": 58622,
+      "endMs": 60531,
+      "index": 14
+    },
+    {
+      "text": "Ormanın derinliklerinde yürümeye devam etti.",
+      "startMs": 60531,
+      "endMs": 63615,
+      "index": 15
+    },
+    {
+      "text": "Bir süre sonra kanadı yaralı bir kuş gördü.",
+      "startMs": 63615,
+      "endMs": 68461,
+      "index": 16
+    },
+    {
+      "text": "\"Endişelenme,\"",
+      "startMs": 68461,
+      "endMs": 69312,
+      "index": 17
+    },
+    {
+      "text": "dedi Venus, kuşun yanına oturarak.",
+      "startMs": 69312,
+      "endMs": 72484,
+      "index": 18
+    },
+    {
+      "text": "\"Sana yardım edeceğim.\"",
+      "startMs": 72484,
+      "endMs": 74569,
+      "index": 19
+    },
+    {
+      "text": "Onun yumuşak sözleri kuşun kalbini rahatlattı.",
+      "startMs": 74569,
+      "endMs": 78240,
+      "index": 20
+    },
+    {
+      "text": "Venus, perinin taçtaki çiçeklerin parladığını fark etti.",
+      "startMs": 78240,
+      "endMs": 82587,
+      "index": 21
+    },
+    {
+      "text": "Kuşa nazikçe yardım ederken, kuş kendini daha iyi hissetmeye başladı.",
+      "startMs": 82587,
+      "endMs": 88696,
+      "index": 22
+    },
+    {
+      "text": "\"İyi bireyler yetişir,\"",
+      "startMs": 88696,
+      "endMs": 90722,
+      "index": 23
+    },
+    {
+      "text": "dedi Venus tekrar.",
+      "startMs": 90722,
+      "endMs": 92631,
+      "index": 24
+    },
+    {
+      "text": "Akşam olduğunda, Venus eve döndü.",
+      "startMs": 92631,
+      "endMs": 95803,
+      "index": 25
+    },
+    {
+      "text": "Günün yorgunluğu ama kalbindeki mutlulukla yatağına uzandı.",
+      "startMs": 95803,
+      "endMs": 100062,
+      "index": 26
+    },
+    {
+      "text": "Ormanın huzurlu sesiyle uykuya dalarken, peri usulca kulağına fısıldadı: \"İyilik, sihirli bir dokunuş gibidir.",
+      "startMs": 100062,
+      "endMs": 108845,
+      "index": 27
+    },
+    {
+      "text": "Her şey güzelleşir...",
+      "startMs": 108845,
+      "endMs": 111341,
+      "index": 28
+    },
+    {
+      "text": "iyi bireyler yetişir.\"",
+      "startMs": 111341,
+      "endMs": 113426,
+      "index": 29
+    },
+    {
+      "text": "Venus, tatlı düşlere dalarken, ormanın iyilik dolu hikayesi onu sarıp sarmaladı.",
+      "startMs": 113426,
+      "endMs": 120211,
+      "index": 30
+    },
+    {
+      "text": "Ve peri kanatlarıyla ona fısıldadı…",
+      "startMs": 120211,
+      "endMs": 123442,
+      "index": 31
+    },
+    {
+      "text": "iyi bireyler yetişir...",
+      "startMs": 123442,
+      "endMs": 125938,
+      "index": 32
+    },
+    {
+      "text": "iyi bireyler yetişir…",
+      "startMs": 125938,
+      "endMs": 128015,
+      "index": 33
+    }
+  ],
+  "audio_duration_ms": 128015
+}

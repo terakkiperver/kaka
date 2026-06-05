@@ -1,0 +1,356 @@
+{
+  "story_id": "1e4d20e3-8b75-4117-8efd-b045a5d8a629",
+  "profile_id": "mock-venus-001",
+  "story_text": "Şehrin tam ortasında, tramvayların zıng zıng geçtiği ve fırıncıların sabah erkenden ekmek kokusu yaydığı bir sokak vardı. Çiçekçiler güneşe doğru açılır, çocuklar okula koşarken sırt çantaları tıkır tıkır sallardı. İşte bu sokağın en renkli köşesinde, küçük bir kuş yaşardı. Adı Lira'ydı ve tüyleri pembe ile altın sarısı karışımıydı.\n\nLira konuşabilirdi. Şarkı da söylerdi. Ama en sevdiği şey, şehrin seslerini dinlemekti.\n\nBir sabah... Lira, çarşının büyük çeşmesinin yanında bir şey buldu. Parlak, yuvarlak, mavi bir taş. \"Oh! So pretty!\" diye cıvıldadı heyecanla. Taşı gagasına aldı ve yuvasına götürdü.\n\nAma o gece Lira uyuyamadı.\n\nAşağıda, çarşının lambaları yanıp sönerken, küçük bir kedi sesi duydu. Miyav... miyav... Çeşmenin yanındaki kedi Milo'ydu. Milo her gün o mavi taşla oynardı. O taş onundu.\n\nLira bunu biliyordu.\n\nSabah oldu. Güneş turuncu bir dilim gibi şehrin üstüne yayıldı. Tezgahlar açıldı, baloncu adam \"Good morning, good morning!\" diye bağırdı herkese. Ama Lira sessizdi.\n\nUçtu. Doğruca Milo'nun yanına indi.\n\nMavi taşı ağzında getirmişti.\n\n\"Bu senindi,\" dedi Lira. Sesi biraz titriyordu. \"Ben aldım. Özür dilerim.\"\n\nMilo şaşırdı. Sonra yavaşça taşa baktı, Lira'ya baktı. \"It's okay,\" dedi kedi usulca. \"Teşekkür ederim ki getirdin.\"\n\nLira'nın içinde bir şey... açıldı. Sanki göğsünde sıkışmış bir balon birdenbire yumuşadı.\n\nİkisi birlikte taşı çeşmenin yanına koydular. Tramvay zıng diye geçti. Fırıncı ekmek çıkardı. Baloncu adam pembe bir balon bıraktı gökyüzüne.\n\nLira kanatlarını açtı ve uçtu. Bu sefer şarkısı daha güçlüydü, daha özgürdü.\n\nO gün şehir her zamanki gibiydi. Gürültülü, renkli, canlı. Ama Lira için bir şeyler farklıydı.\n\nKendi sesiyle şarkı söylüyordu. Ve bu ses, şimdiye kadar duyduğu en güzel sesti.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-06T12:34:07.296633+00:00",
+  "generation_origin": "sifirdan",
+  "title": "Pembe Tüylü Lira",
+  "preference_snapshot": {
+    "main_purpose": "Emotional Growth",
+    "concept_value": "Honesty",
+    "foreign_words": "phrases",
+    "favorites": [],
+    "perspective": "third_person",
+    "length": "short",
+    "story_setting": "city"
+  },
+  "diagnostic_id": "8c5d1bde",
+  "static_file_stem": "20260406-123407-1e4d20e3-8b75-4117-8efd-b045a5d8a629",
+  "story_text_url": "http://192.168.1.209:8083/story-text/20260406-123407-1e4d20e3-8b75-4117-8efd-b045a5d8a629.txt",
+  "story_text_filename": "20260406-123407-1e4d20e3-8b75-4117-8efd-b045a5d8a629.txt",
+  "prompt_filename": "20260406-123407-1e4d20e3-8b75-4117-8efd-b045a5d8a629.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260406-123407-1e4d20e3-8b75-4117-8efd-b045a5d8a629.jpg",
+  "audio_filename": "20260406-123407-1e4d20e3-8b75-4117-8efd-b045a5d8a629.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a952a6d/MyM4fEP8i6iQrTqsrXevx.jpg",
+  "audio_timeline": [
+    {
+      "text": "Şehrin tam ortasında, tramvayların zıng zıng geçtiği ve fırıncıların sabah erkenden ekmek kokusu yaydığı bir sokak vardı.",
+      "startMs": 0,
+      "endMs": 10071,
+      "index": 0
+    },
+    {
+      "text": "Çiçekçiler güneşe doğru açılır, çocuklar okula koşarken sırt çantaları tıkır tıkır sallardı.",
+      "startMs": 10071,
+      "endMs": 17248,
+      "index": 1
+    },
+    {
+      "text": "İşte bu sokağın en renkli köşesinde, küçük bir kuş yaşardı.",
+      "startMs": 17248,
+      "endMs": 23267,
+      "index": 2
+    },
+    {
+      "text": "Adı Lira'ydı ve tüyleri pembe ile altın sarısı karışımıydı.",
+      "startMs": 23267,
+      "endMs": 28621,
+      "index": 3
+    },
+    {
+      "text": "Lira konuşabilirdi.",
+      "startMs": 28621,
+      "endMs": 29923,
+      "index": 4
+    },
+    {
+      "text": "Şarkı da söylerdi.",
+      "startMs": 29923,
+      "endMs": 31804,
+      "index": 5
+    },
+    {
+      "text": "Ama en sevdiği şey, şehrin seslerini dinlemekti.",
+      "startMs": 31804,
+      "endMs": 36087,
+      "index": 6
+    },
+    {
+      "text": "Bir sabah...",
+      "startMs": 36087,
+      "endMs": 37968,
+      "index": 7
+    },
+    {
+      "text": "Lira, çarşının büyük çeşmesinin yanında bir şey buldu.",
+      "startMs": 37968,
+      "endMs": 42830,
+      "index": 8
+    },
+    {
+      "text": "Parlak, yuvarlak, mavi bir taş.",
+      "startMs": 42830,
+      "endMs": 46042,
+      "index": 9
+    },
+    {
+      "text": "\"Oh!",
+      "startMs": 46042,
+      "endMs": 46939,
+      "index": 10
+    },
+    {
+      "text": "So pretty!\"",
+      "startMs": 46939,
+      "endMs": 48415,
+      "index": 11
+    },
+    {
+      "text": "diye cıvıldadı heyecanla.",
+      "startMs": 48415,
+      "endMs": 50296,
+      "index": 12
+    },
+    {
+      "text": "Taşı gagasına aldı ve yuvasına götürdü.",
+      "startMs": 50296,
+      "endMs": 53913,
+      "index": 13
+    },
+    {
+      "text": "Ama o gece Lira uyuyamadı.",
+      "startMs": 53913,
+      "endMs": 56951,
+      "index": 14
+    },
+    {
+      "text": "Aşağıda, çarşının lambaları yanıp sönerken, küçük bir kedi sesi duydu.",
+      "startMs": 56951,
+      "endMs": 63057,
+      "index": 15
+    },
+    {
+      "text": "Miyav...",
+      "startMs": 63057,
+      "endMs": 64359,
+      "index": 16
+    },
+    {
+      "text": "miyav...",
+      "startMs": 64359,
+      "endMs": 65661,
+      "index": 17
+    },
+    {
+      "text": "Çeşmenin yanındaki kedi Milo'ydu.",
+      "startMs": 65661,
+      "endMs": 68121,
+      "index": 18
+    },
+    {
+      "text": "Milo her gün o mavi taşla oynardı.",
+      "startMs": 68121,
+      "endMs": 72317,
+      "index": 19
+    },
+    {
+      "text": "O taş onundu.",
+      "startMs": 72317,
+      "endMs": 74198,
+      "index": 20
+    },
+    {
+      "text": "Lira bunu biliyordu.",
+      "startMs": 74198,
+      "endMs": 76079,
+      "index": 21
+    },
+    {
+      "text": "Sabah oldu.",
+      "startMs": 76079,
+      "endMs": 77381,
+      "index": 22
+    },
+    {
+      "text": "Güneş turuncu bir dilim gibi şehrin üstüne yayıldı.",
+      "startMs": 77381,
+      "endMs": 82156,
+      "index": 23
+    },
+    {
+      "text": "Tezgahlar açıldı, baloncu adam \"Good morning, good morning!\"",
+      "startMs": 82156,
+      "endMs": 87278,
+      "index": 24
+    },
+    {
+      "text": "diye bağırdı herkese.",
+      "startMs": 87278,
+      "endMs": 89159,
+      "index": 25
+    },
+    {
+      "text": "Ama Lira sessizdi.",
+      "startMs": 89159,
+      "endMs": 91040,
+      "index": 26
+    },
+    {
+      "text": "Uçtu.",
+      "startMs": 91040,
+      "endMs": 91763,
+      "index": 27
+    },
+    {
+      "text": "Doğruca Milo'nun yanına indi.",
+      "startMs": 91763,
+      "endMs": 94223,
+      "index": 28
+    },
+    {
+      "text": "Mavi taşı ağzında getirmişti.",
+      "startMs": 94223,
+      "endMs": 96683,
+      "index": 29
+    },
+    {
+      "text": "\"Bu senindi,\"",
+      "startMs": 96683,
+      "endMs": 98101,
+      "index": 30
+    },
+    {
+      "text": "dedi Lira.",
+      "startMs": 98101,
+      "endMs": 99403,
+      "index": 31
+    },
+    {
+      "text": "Sesi biraz titriyordu.",
+      "startMs": 99403,
+      "endMs": 101284,
+      "index": 32
+    },
+    {
+      "text": "\"Ben aldım.",
+      "startMs": 101284,
+      "endMs": 102760,
+      "index": 33
+    },
+    {
+      "text": "Özür dilerim.\"",
+      "startMs": 102760,
+      "endMs": 104236,
+      "index": 34
+    },
+    {
+      "text": "Milo şaşırdı.",
+      "startMs": 104236,
+      "endMs": 105538,
+      "index": 35
+    },
+    {
+      "text": "Sonra yavaşça taşa baktı, Lira'ya baktı.",
+      "startMs": 105538,
+      "endMs": 109242,
+      "index": 36
+    },
+    {
+      "text": "\"It's okay,\"",
+      "startMs": 109242,
+      "endMs": 110660,
+      "index": 37
+    },
+    {
+      "text": "dedi kedi usulca.",
+      "startMs": 110660,
+      "endMs": 112541,
+      "index": 38
+    },
+    {
+      "text": "\"Teşekkür ederim ki getirdin.\"",
+      "startMs": 112541,
+      "endMs": 115174,
+      "index": 39
+    },
+    {
+      "text": "Lira'nın içinde bir şey...",
+      "startMs": 115174,
+      "endMs": 118212,
+      "index": 40
+    },
+    {
+      "text": "açıldı.",
+      "startMs": 118212,
+      "endMs": 118935,
+      "index": 41
+    },
+    {
+      "text": "Sanki göğsünde sıkışmış bir balon birdenbire yumuşadı.",
+      "startMs": 118935,
+      "endMs": 123131,
+      "index": 42
+    },
+    {
+      "text": "İkisi birlikte taşı çeşmenin yanına koydular.",
+      "startMs": 123131,
+      "endMs": 126748,
+      "index": 43
+    },
+    {
+      "text": "Tramvay zıng diye geçti.",
+      "startMs": 126748,
+      "endMs": 129208,
+      "index": 44
+    },
+    {
+      "text": "Fırıncı ekmek çıkardı.",
+      "startMs": 129208,
+      "endMs": 131089,
+      "index": 45
+    },
+    {
+      "text": "Baloncu adam pembe bir balon bıraktı gökyüzüne.",
+      "startMs": 131089,
+      "endMs": 135285,
+      "index": 46
+    },
+    {
+      "text": "Lira kanatlarını açtı ve uçtu.",
+      "startMs": 135285,
+      "endMs": 138323,
+      "index": 47
+    },
+    {
+      "text": "Bu sefer şarkısı daha güçlüydü, daha özgürdü.",
+      "startMs": 138323,
+      "endMs": 142606,
+      "index": 48
+    },
+    {
+      "text": "O gün şehir her zamanki gibiydi.",
+      "startMs": 142606,
+      "endMs": 146223,
+      "index": 49
+    },
+    {
+      "text": "Gürültülü, renkli, canlı.",
+      "startMs": 146223,
+      "endMs": 148277,
+      "index": 50
+    },
+    {
+      "text": "Ama Lira için bir şeyler farklıydı.",
+      "startMs": 148277,
+      "endMs": 151894,
+      "index": 51
+    },
+    {
+      "text": "Kendi sesiyle şarkı söylüyordu.",
+      "startMs": 151894,
+      "endMs": 154354,
+      "index": 52
+    },
+    {
+      "text": "Ve bu ses, şimdiye kadar duyduğu en güzel sesti.",
+      "startMs": 154354,
+      "endMs": 159816,
+      "index": 53
+    }
+  ],
+  "audio_duration_ms": 159816
+}

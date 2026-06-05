@@ -1,0 +1,356 @@
+{
+  "story_id": "ccf456dd-3dfa-4867-92ec-9821f59d2591",
+  "profile_id": "mock-venus-001",
+  "story_text": "In the city of Lumo, the streets were always busy and bright. Taxis went beep-beep! Flower sellers called out their colors. Kids chased pigeons past the bakery, and the smell of warm bread floated everywhere.\n\nVenus lived in a yellow apartment right above the fountain square. Every morning, she heard the water go splash-splash and smiled.\n\nOne day, Venus was skipping to the market when she spotted something strange near the fountain. A tiny creature sat on the edge, glowing soft blue. It had four little wings and enormous eyes, like two moons.\n\nThe creature looked up. \"Estoy perdido,\" it whispered sadly. I am lost.\n\nVenus stopped. She knelt down slowly so she wouldn't scare it. \"Lost?\" she said softly. \"What's your name?\"\n\n\"Pip,\" said the creature. Its glow flickered like a candle in the wind.\n\nVenus looked around the busy square. Buses rumbled past. A dog barked. The fountain kept going splash-splash. It was a lot for a tiny, lost star-creature.\n\n\"Don't worry, Pip,\" said Venus. \"I'll help you.\"\n\nShe gently picked Pip up and tucked him into her coat pocket, just so he felt safe and warm. She walked slowly, asking everyone she met. The flower seller. The old man with his gato. Even the pigeon lady.\n\nFinally, near the tall clock tower, a soft golden light began to glow above the rooftops.\n\nPip peeked out of the pocket… and gasped. \"¡Mamá!\"\n\nHigh above, a bigger star-creature circled the clock tower, glowing bright and warm.\n\nVenus climbed up the tower steps — tap, tap, tap — and held out her hand near the top window.\n\nPip flew up in a spiral of blue light… straight into the golden glow.\n\nThere was a quiet, happy hum. Like the whole city took a deep breath.\n\nThen Pip floated back down, just for a moment. He touched Venus's nose with one tiny wing. It felt like a warm sunbeam.\n\n\"Gracias,\" Pip whispered. Thank you.\n\nVenus smiled all the way home, past the fountain, past the bakery, past the beep-beep taxis.\n\nThat night, she looked out her window at the sky. One small blue star winked at her.\n\nAnd Venus winked back.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-06T12:19:34.487511+00:00",
+  "generation_origin": "sifirdan",
+  "title": "Venus and the Little Lost Star",
+  "preference_snapshot": {
+    "main_purpose": "Moral Values",
+    "concept_value": "Friendship",
+    "foreign_words": "few",
+    "favorites": [],
+    "perspective": "third_person",
+    "length": "short",
+    "story_setting": "city"
+  },
+  "diagnostic_id": "01411e50",
+  "static_file_stem": "20260406-121934-ccf456dd-3dfa-4867-92ec-9821f59d2591",
+  "story_text_url": "http://192.168.1.209:8083/story-text/20260406-121934-ccf456dd-3dfa-4867-92ec-9821f59d2591.txt",
+  "story_text_filename": "20260406-121934-ccf456dd-3dfa-4867-92ec-9821f59d2591.txt",
+  "prompt_filename": "20260406-121934-ccf456dd-3dfa-4867-92ec-9821f59d2591.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260406-121934-ccf456dd-3dfa-4867-92ec-9821f59d2591.jpg",
+  "audio_filename": "20260406-121934-ccf456dd-3dfa-4867-92ec-9821f59d2591.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a952a16/iemry6KTFSglxwM17k2UT.jpg",
+  "audio_timeline": [
+    {
+      "text": "In the city of Lumo, the streets were always busy and bright.",
+      "startMs": 0,
+      "endMs": 4935,
+      "index": 0
+    },
+    {
+      "text": "Taxis went beep-beep!",
+      "startMs": 4935,
+      "endMs": 6228,
+      "index": 1
+    },
+    {
+      "text": "Flower sellers called out their colors.",
+      "startMs": 6228,
+      "endMs": 8715,
+      "index": 2
+    },
+    {
+      "text": "Kids chased pigeons past the bakery, and the smell of warm bread floated everywhere.",
+      "startMs": 8715,
+      "endMs": 14446,
+      "index": 3
+    },
+    {
+      "text": "Venus lived in a yellow apartment right above the fountain square.",
+      "startMs": 14446,
+      "endMs": 18923,
+      "index": 4
+    },
+    {
+      "text": "Every morning, she heard the water go splash-splash and smiled.",
+      "startMs": 18923,
+      "endMs": 23062,
+      "index": 5
+    },
+    {
+      "text": "One day, Venus was skipping to the market when she spotted something strange near the fountain.",
+      "startMs": 23062,
+      "endMs": 29589,
+      "index": 6
+    },
+    {
+      "text": "A tiny creature sat on the edge, glowing soft blue.",
+      "startMs": 29589,
+      "endMs": 33728,
+      "index": 7
+    },
+    {
+      "text": "It had four little wings and enormous eyes, like two moons.",
+      "startMs": 33728,
+      "endMs": 38265,
+      "index": 8
+    },
+    {
+      "text": "The creature looked up.",
+      "startMs": 38265,
+      "endMs": 39956,
+      "index": 9
+    },
+    {
+      "text": "\"Estoy perdido,\"",
+      "startMs": 39956,
+      "endMs": 40931,
+      "index": 10
+    },
+    {
+      "text": "it whispered sadly.",
+      "startMs": 40931,
+      "endMs": 42224,
+      "index": 11
+    },
+    {
+      "text": "I am lost.",
+      "startMs": 42224,
+      "endMs": 43517,
+      "index": 12
+    },
+    {
+      "text": "Venus stopped.",
+      "startMs": 43517,
+      "endMs": 44412,
+      "index": 13
+    },
+    {
+      "text": "She knelt down slowly so she wouldn't scare it.",
+      "startMs": 44412,
+      "endMs": 48093,
+      "index": 14
+    },
+    {
+      "text": "\"Lost?\"",
+      "startMs": 48093,
+      "endMs": 48709,
+      "index": 15
+    },
+    {
+      "text": "she said softly.",
+      "startMs": 48709,
+      "endMs": 50002,
+      "index": 16
+    },
+    {
+      "text": "\"What's your name?\"",
+      "startMs": 50002,
+      "endMs": 51415,
+      "index": 17
+    },
+    {
+      "text": "\"Pip,\"",
+      "startMs": 51415,
+      "endMs": 51992,
+      "index": 18
+    },
+    {
+      "text": "said the creature.",
+      "startMs": 51992,
+      "endMs": 53285,
+      "index": 19
+    },
+    {
+      "text": "Its glow flickered like a candle in the wind.",
+      "startMs": 53285,
+      "endMs": 56966,
+      "index": 20
+    },
+    {
+      "text": "Venus looked around the busy square.",
+      "startMs": 56966,
+      "endMs": 59453,
+      "index": 21
+    },
+    {
+      "text": "Buses rumbled past.",
+      "startMs": 59453,
+      "endMs": 60746,
+      "index": 22
+    },
+    {
+      "text": "A dog barked.",
+      "startMs": 60746,
+      "endMs": 62039,
+      "index": 23
+    },
+    {
+      "text": "The fountain kept going splash-splash.",
+      "startMs": 62039,
+      "endMs": 64128,
+      "index": 24
+    },
+    {
+      "text": "It was a lot for a tiny, lost star-creature.",
+      "startMs": 64128,
+      "endMs": 67869,
+      "index": 25
+    },
+    {
+      "text": "\"Don't worry, Pip,\"",
+      "startMs": 67869,
+      "endMs": 69301,
+      "index": 26
+    },
+    {
+      "text": "said Venus.",
+      "startMs": 69301,
+      "endMs": 70196,
+      "index": 27
+    },
+    {
+      "text": "\"I'll help you.\"",
+      "startMs": 70196,
+      "endMs": 71609,
+      "index": 28
+    },
+    {
+      "text": "She gently picked Pip up and tucked him into her coat pocket, just so he felt safe and warm.",
+      "startMs": 71609,
+      "endMs": 79330,
+      "index": 29
+    },
+    {
+      "text": "She walked slowly, asking everyone she met.",
+      "startMs": 79330,
+      "endMs": 82275,
+      "index": 30
+    },
+    {
+      "text": "The flower seller.",
+      "startMs": 82275,
+      "endMs": 83568,
+      "index": 31
+    },
+    {
+      "text": "The old man with his gato.",
+      "startMs": 83568,
+      "endMs": 86055,
+      "index": 32
+    },
+    {
+      "text": "Even the pigeon lady.",
+      "startMs": 86055,
+      "endMs": 87746,
+      "index": 33
+    },
+    {
+      "text": "Finally, near the tall clock tower, a soft golden light began to glow above the rooftops.",
+      "startMs": 87746,
+      "endMs": 94333,
+      "index": 34
+    },
+    {
+      "text": "Pip peeked out of the pocket…",
+      "startMs": 94333,
+      "endMs": 96920,
+      "index": 35
+    },
+    {
+      "text": "and gasped.",
+      "startMs": 96920,
+      "endMs": 97815,
+      "index": 36
+    },
+    {
+      "text": "\"¡Mamá!\"",
+      "startMs": 97815,
+      "endMs": 98431,
+      "index": 37
+    },
+    {
+      "text": "High above, a bigger star-creature circled the clock tower, glowing bright and warm.",
+      "startMs": 98431,
+      "endMs": 103824,
+      "index": 38
+    },
+    {
+      "text": "Venus climbed up the tower steps — tap, tap, tap — and held out her hand near the top window.",
+      "startMs": 103824,
+      "endMs": 112083,
+      "index": 39
+    },
+    {
+      "text": "Pip flew up in a spiral of blue light…",
+      "startMs": 112083,
+      "endMs": 115864,
+      "index": 40
+    },
+    {
+      "text": "straight into the golden glow.",
+      "startMs": 115864,
+      "endMs": 117953,
+      "index": 41
+    },
+    {
+      "text": "There was a quiet, happy hum.",
+      "startMs": 117953,
+      "endMs": 120500,
+      "index": 42
+    },
+    {
+      "text": "Like the whole city took a deep breath.",
+      "startMs": 120500,
+      "endMs": 123783,
+      "index": 43
+    },
+    {
+      "text": "Then Pip floated back down, just for a moment.",
+      "startMs": 123783,
+      "endMs": 127524,
+      "index": 44
+    },
+    {
+      "text": "He touched Venus's nose with one tiny wing.",
+      "startMs": 127524,
+      "endMs": 130807,
+      "index": 45
+    },
+    {
+      "text": "It felt like a warm sunbeam.",
+      "startMs": 130807,
+      "endMs": 133294,
+      "index": 46
+    },
+    {
+      "text": "\"Gracias,\"",
+      "startMs": 133294,
+      "endMs": 133871,
+      "index": 47
+    },
+    {
+      "text": "Pip whispered.",
+      "startMs": 133871,
+      "endMs": 134766,
+      "index": 48
+    },
+    {
+      "text": "Thank you.",
+      "startMs": 134766,
+      "endMs": 135661,
+      "index": 49
+    },
+    {
+      "text": "Venus smiled all the way home, past the fountain, past the bakery, past the beep-beep taxis.",
+      "startMs": 135661,
+      "endMs": 142308,
+      "index": 50
+    },
+    {
+      "text": "That night, she looked out her window at the sky.",
+      "startMs": 142308,
+      "endMs": 146447,
+      "index": 51
+    },
+    {
+      "text": "One small blue star winked at her.",
+      "startMs": 146447,
+      "endMs": 149332,
+      "index": 52
+    },
+    {
+      "text": "And Venus winked back.",
+      "startMs": 149332,
+      "endMs": 151056,
+      "index": 53
+    }
+  ],
+  "audio_duration_ms": 151056
+}

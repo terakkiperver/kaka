@@ -1,0 +1,310 @@
+{
+  "story_id": "0a0a726f-8985-4e0e-b326-ea143c0f2895",
+  "profile_id": "mock-venus-001",
+  "story_text": "Benim adım Venus. Her akşam yatmadan önce, odamdaki küçük çiçek lambamı açarım ve penceremin önündeki minik dünya üzerinde hayal kurarım. Bu akşam da böyle yaptım. Lambamı açtığımda, turuncu ışık odama yayıldı.\n\nAnneannem her zaman \"Gece vakti, uyku vakti, dinlenme vakti\" derdi. O yüzden her akşam bu cümleyi tekrar ederdim. \"Gece vakti, uyku vakti, dinlenme vakti.\" \n\nBir gün, yatmadan önce odamdaki küçük mavi kapıya doğru bir ses duydum. Kapıyı açar açmaz kedim Mimi, \"Hello, Venus!\" dedi. Mimi'yi böyle konuşurken hiç duymamıştım. Çok şaşırdım ama bir o kadar da merak ettim.\n\nMimi, \"Bu gece bir macera ister misin?\" diye sordu. Ben de \"Evet, ama yatağımı toplamam lazım,\" diye cevap verdim. \"Önce işlerimiz, sonra eğlence,\" dedi Mimi. Bu, anneannemin de söylediği bir şeydi.\n\nYatağımı topladım, oyuncaklarımı yerine koydum ve işte hazırım! Mimi, pencereye doğru zıpladı ve patisiyle camı işaret etti. Dışarıda ay ışığı parlıyordu ve birden Mimi ile küçük bir balonun içinde uçmaya başladık.\n\nBalon, bir ormana indi. Orada tavşan Toby bizi karşıladı. \"Welcome to Nightland!\" dedi Toby. Toby, \"Gece herkesin dinlenme zamanı ama öncesinde yapmamız gereken işler var,\" dedi. Bu, tekrar anneannemin cümlesini hatırlattı bana: \"Gece vakti, uyku vakti, dinlenme vakti.\"\n\nToby ile birlikte ormanda yürüdük. Yapraklar altında parıldayan yıldız tohumlarını topladık. Bu yıldız tohumları, gökyüzünü aydınlatacak bulutlara gönderilecekti. Toby, \"Her gece bu tohumları toplamak bizim sorumluluğumuz,\" dedi. \n\nİşlerimizi bitirince, Toby, Mimi ve ben bir ağacın altına oturduk. Yavaş yavaş ay ışığı ormanı aydınlattı ve yıldızlar teker teker parlamaya başladı. \"Bu gece çok güzel bir uyku çekeceğiz,\" dedi Mimi.\n\nGeri dönme vakti geldiğinde, Mimi'yle balona bindik ve yavaşça odamıza döndük. Yatağıma girdim ve Mimi yanı başımda mırıldandı. \"Gece vakti, uyku vakti, dinlenme vakti,\" dedim. Annemin sesi kulaklarımda uğuldadı. \"İyi geceler, Venus,\" dedi usulca.\n\nOndan sonra, usulca uykuya daldım... ve dünya sessizliğe kavuştu...",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-03T08:47:24.808522+00:00",
+  "generation_origin": "sifirdan",
+  "diagnostic_id": "a20188b6",
+  "static_file_stem": "20260403-084724-0a0a726f-8985-4e0e-b326-ea143c0f2895",
+  "story_text_url": "http://192.168.1.209:8083/story-text/20260403-084724-0a0a726f-8985-4e0e-b326-ea143c0f2895.txt",
+  "story_text_filename": "20260403-084724-0a0a726f-8985-4e0e-b326-ea143c0f2895.txt",
+  "prompt_filename": "20260403-084724-0a0a726f-8985-4e0e-b326-ea143c0f2895.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260403-084724-0a0a726f-8985-4e0e-b326-ea143c0f2895.jpg",
+  "audio_filename": "20260403-084724-0a0a726f-8985-4e0e-b326-ea143c0f2895.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a94bfdc/YXcb7XVAIp-cSBI1V5DKW.jpg",
+  "audio_timeline": [
+    {
+      "text": "Benim adım Venus.",
+      "startMs": 0,
+      "endMs": 1807,
+      "index": 0
+    },
+    {
+      "text": "Her akşam yatmadan önce, odamdaki küçük çiçek lambamı açarım ve penceremin önündeki minik dünya üzerinde hayal kurarım.",
+      "startMs": 1807,
+      "endMs": 11485,
+      "index": 1
+    },
+    {
+      "text": "Bu akşam da böyle yaptım.",
+      "startMs": 11485,
+      "endMs": 14405,
+      "index": 2
+    },
+    {
+      "text": "Lambamı açtığımda, turuncu ışık odama yayıldı.",
+      "startMs": 14405,
+      "endMs": 17964,
+      "index": 3
+    },
+    {
+      "text": "Anneannem her zaman \"Gece vakti, uyku vakti, dinlenme vakti\"",
+      "startMs": 17964,
+      "endMs": 23303,
+      "index": 4
+    },
+    {
+      "text": "derdi.",
+      "startMs": 23303,
+      "endMs": 23998,
+      "index": 5
+    },
+    {
+      "text": "O yüzden her akşam bu cümleyi tekrar ederdim.",
+      "startMs": 23998,
+      "endMs": 28586,
+      "index": 6
+    },
+    {
+      "text": "\"Gece vakti, uyku vakti, dinlenme vakti.\"",
+      "startMs": 28586,
+      "endMs": 32396,
+      "index": 7
+    },
+    {
+      "text": "Bir gün, yatmadan önce odamdaki küçük mavi kapıya doğru bir ses duydum.",
+      "startMs": 32396,
+      "endMs": 39293,
+      "index": 8
+    },
+    {
+      "text": "Kapıyı açar açmaz kedim Mimi, \"Hello, Venus!\"",
+      "startMs": 39293,
+      "endMs": 43659,
+      "index": 9
+    },
+    {
+      "text": "dedi.",
+      "startMs": 43659,
+      "endMs": 44354,
+      "index": 10
+    },
+    {
+      "text": "Mimi'yi böyle konuşurken hiç duymamıştım.",
+      "startMs": 44354,
+      "endMs": 47274,
+      "index": 11
+    },
+    {
+      "text": "Çok şaşırdım ama bir o kadar da merak ettim.",
+      "startMs": 47274,
+      "endMs": 52419,
+      "index": 12
+    },
+    {
+      "text": "Mimi, \"Bu gece bir macera ister misin?\"",
+      "startMs": 52419,
+      "endMs": 56701,
+      "index": 13
+    },
+    {
+      "text": "diye sordu.",
+      "startMs": 56701,
+      "endMs": 57952,
+      "index": 14
+    },
+    {
+      "text": "Ben de \"Evet, ama yatağımı toplamam lazım,\"",
+      "startMs": 57952,
+      "endMs": 62179,
+      "index": 15
+    },
+    {
+      "text": "diye cevap verdim.",
+      "startMs": 62179,
+      "endMs": 63986,
+      "index": 16
+    },
+    {
+      "text": "\"Önce işlerimiz, sonra eğlence,\"",
+      "startMs": 63986,
+      "endMs": 66544,
+      "index": 17
+    },
+    {
+      "text": "dedi Mimi.",
+      "startMs": 66544,
+      "endMs": 67795,
+      "index": 18
+    },
+    {
+      "text": "Bu, anneannemin de söylediği bir şeydi.",
+      "startMs": 67795,
+      "endMs": 71354,
+      "index": 19
+    },
+    {
+      "text": "Yatağımı topladım, oyuncaklarımı yerine koydum ve işte hazırım!",
+      "startMs": 71354,
+      "endMs": 76026,
+      "index": 20
+    },
+    {
+      "text": "Mimi, pencereye doğru zıpladı ve patisiyle camı işaret etti.",
+      "startMs": 76026,
+      "endMs": 81254,
+      "index": 21
+    },
+    {
+      "text": "Dışarıda ay ışığı parlıyordu ve birden Mimi ile küçük bir balonun içinde uçmaya başladık.",
+      "startMs": 81254,
+      "endMs": 89180,
+      "index": 22
+    },
+    {
+      "text": "Balon, bir ormana indi.",
+      "startMs": 89180,
+      "endMs": 91627,
+      "index": 23
+    },
+    {
+      "text": "Orada tavşan Toby bizi karşıladı.",
+      "startMs": 91627,
+      "endMs": 94547,
+      "index": 24
+    },
+    {
+      "text": "\"Welcome to Nightland!\"",
+      "startMs": 94547,
+      "endMs": 96521,
+      "index": 25
+    },
+    {
+      "text": "dedi Toby.",
+      "startMs": 96521,
+      "endMs": 97772,
+      "index": 26
+    },
+    {
+      "text": "Toby, \"Gece herkesin dinlenme zamanı ama öncesinde yapmamız gereken işler var,\"",
+      "startMs": 97772,
+      "endMs": 104224,
+      "index": 27
+    },
+    {
+      "text": "dedi.",
+      "startMs": 104224,
+      "endMs": 104919,
+      "index": 28
+    },
+    {
+      "text": "Bu, tekrar anneannemin cümlesini hatırlattı bana: \"Gece vakti, uyku vakti, dinlenme vakti.\"",
+      "startMs": 104919,
+      "endMs": 112205,
+      "index": 29
+    },
+    {
+      "text": "Toby ile birlikte ormanda yürüdük.",
+      "startMs": 112205,
+      "endMs": 115125,
+      "index": 30
+    },
+    {
+      "text": "Yapraklar altında parıldayan yıldız tohumlarını topladık.",
+      "startMs": 115125,
+      "endMs": 118601,
+      "index": 31
+    },
+    {
+      "text": "Bu yıldız tohumları, gökyüzünü aydınlatacak bulutlara gönderilecekti.",
+      "startMs": 118601,
+      "endMs": 122717,
+      "index": 32
+    },
+    {
+      "text": "Toby, \"Her gece bu tohumları toplamak bizim sorumluluğumuz,\"",
+      "startMs": 122717,
+      "endMs": 127500,
+      "index": 33
+    },
+    {
+      "text": "dedi.",
+      "startMs": 127500,
+      "endMs": 128195,
+      "index": 34
+    },
+    {
+      "text": "İşlerimizi bitirince, Toby, Mimi ve ben bir ağacın altına oturduk.",
+      "startMs": 128195,
+      "endMs": 134063,
+      "index": 35
+    },
+    {
+      "text": "Yavaş yavaş ay ışığı ormanı aydınlattı ve yıldızlar teker teker parlamaya başladı.",
+      "startMs": 134063,
+      "endMs": 140876,
+      "index": 36
+    },
+    {
+      "text": "\"Bu gece çok güzel bir uyku çekeceğiz,\"",
+      "startMs": 140876,
+      "endMs": 145019,
+      "index": 37
+    },
+    {
+      "text": "dedi Mimi.",
+      "startMs": 145019,
+      "endMs": 146270,
+      "index": 38
+    },
+    {
+      "text": "Geri dönme vakti geldiğinde, Mimi'yle balona bindik ve yavaşça odamıza döndük.",
+      "startMs": 146270,
+      "endMs": 152610,
+      "index": 39
+    },
+    {
+      "text": "Yatağıma girdim ve Mimi yanı başımda mırıldandı.",
+      "startMs": 152610,
+      "endMs": 156642,
+      "index": 40
+    },
+    {
+      "text": "\"Gece vakti, uyku vakti, dinlenme vakti,\"",
+      "startMs": 156642,
+      "endMs": 160396,
+      "index": 41
+    },
+    {
+      "text": "dedim.",
+      "startMs": 160396,
+      "endMs": 161091,
+      "index": 42
+    },
+    {
+      "text": "Annemin sesi kulaklarımda uğuldadı.",
+      "startMs": 161091,
+      "endMs": 163454,
+      "index": 43
+    },
+    {
+      "text": "\"İyi geceler, Venus,\"",
+      "startMs": 163454,
+      "endMs": 165456,
+      "index": 44
+    },
+    {
+      "text": "dedi usulca.",
+      "startMs": 165456,
+      "endMs": 166707,
+      "index": 45
+    },
+    {
+      "text": "Ondan sonra, usulca uykuya daldım...",
+      "startMs": 166707,
+      "endMs": 170266,
+      "index": 46
+    },
+    {
+      "text": "ve dünya sessizliğe kavuştu...",
+      "startMs": 170266,
+      "endMs": 173208,
+      "index": 47
+    }
+  ],
+  "audio_duration_ms": 173208
+}

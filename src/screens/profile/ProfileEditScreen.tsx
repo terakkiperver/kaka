@@ -1,21 +1,25 @@
-import React, { useState, useEffect } from 'react';
+import React, { useMemo, useState } from 'react';
 import {
   View, Text, StyleSheet, SafeAreaView, ScrollView, Alert,
-  KeyboardAvoidingView, Platform, TextInput,
+  KeyboardAvoidingView, Platform,
 } from 'react-native';
+import { useTranslation } from 'react-i18next';
 import { useNavigation, useRoute, RouteProp } from '@react-navigation/native';
 import { StackNavigationProp } from '@react-navigation/stack';
 import { useProfileStore } from '../../store/profileStore';
 import KakaInput from '../../components/ui/KakaInput';
-import KakaButton from '../../components/ui/KakaButton';
+import AnimatedPillLgButton from '../../components/ui/AnimatedPillLgButton';
 import KakaCard from '../../components/ui/KakaCard';
+import RadioGroup from '../../components/ui/RadioGroup';
 import { colors, spacing, typography, borderRadius } from '../../config/designSystem';
-import { HomeStackParamList } from '../../types';
+import { HomeStackParamList, type NameLocale } from '../../types';
+import i18n from '../../i18n';
 
 type Nav = StackNavigationProp<HomeStackParamList>;
 type Route = RouteProp<HomeStackParamList, 'ProfileEdit'>;
 
 export default function ProfileEditScreen() {
+  const { t } = useTranslation();
   const navigation = useNavigation<Nav>();
   const { params } = useRoute<Route>();
   const { profiles, updateProfile, deleteProfile } = useProfileStore();
@@ -23,51 +27,60 @@ export default function ProfileEditScreen() {
   const profile = profiles.find((p) => p.profile_id === params.profileId);
 
   const [childName, setChildName] = useState(profile?.child_name ?? '');
-  const [passcode, setPasscode] = useState('');
-  const [showPasscode, setShowPasscode] = useState(false);
-  const [pendingAction, setPendingAction] = useState<'save' | 'delete'>('save');
+  const initialLocale: NameLocale = (() => {
+    const fromProfile = profile?.name_locale;
+    if (fromProfile === 'tr' || fromProfile === 'en' || fromProfile === 'de' || fromProfile === 'es') {
+      return fromProfile;
+    }
+    const lng = (i18n.language || '').toLowerCase();
+    return lng === 'tr' || lng === 'en' || lng === 'de' || lng === 'es' ? (lng as NameLocale) : 'tr';
+  })();
+  const [nameLocale, setNameLocale] = useState<NameLocale>(initialLocale);
 
-  const requestAction = (action: 'save' | 'delete') => {
-    setPendingAction(action);
-    setShowPasscode(true);
+  const nameLocaleOptions = useMemo(
+    () => [
+      { value: 'tr', label: t('profile.nameLocaleTr') },
+      { value: 'en', label: t('profile.nameLocaleEn') },
+      { value: 'de', label: t('profile.nameLocaleDe') },
+      { value: 'es', label: t('profile.nameLocaleEs') },
+    ],
+    [t]
+  );
+
+  const handleSave = async () => {
+    const ok = await updateProfile(params.profileId, { child_name: childName, name_locale: nameLocale });
+    if (ok) {
+      Alert.alert(t('profile.successTitle'), t('profile.updated'), [
+        { text: t('common.done'), onPress: () => navigation.goBack() },
+      ]);
+    } else {
+      Alert.alert(t('storyReader.errorTitle'), t('profile.updateFailed'));
+    }
   };
 
-  const handleConfirm = async () => {
-    if (!passcode.trim()) {
-      Alert.alert('Hata', 'Şifreyi girin');
-      return;
-    }
-    if (pendingAction === 'save') {
-      const ok = await updateProfile(params.profileId, { child_name: childName }, passcode);
-      if (ok) {
-        Alert.alert('Başarılı', 'Profil güncellendi', [
-          { text: 'Tamam', onPress: () => navigation.goBack() },
-        ]);
-      } else {
-        Alert.alert('Hata', 'Güncelleme başarısız. Şifreyi kontrol edin.');
-      }
-    } else {
-      Alert.alert('Profil Silinsin mi?', `${profile?.child_name} profili kalıcı olarak silinecek.`, [
-        { text: 'İptal', style: 'cancel' },
+  const handleDelete = () => {
+    Alert.alert(
+      t('profile.deleteConfirmTitle'),
+      t('profile.deleteConfirmBody', { name: profile?.child_name ?? '' }),
+      [
+        { text: t('common.cancel'), style: 'cancel' },
         {
-          text: 'Sil',
+          text: t('profile.delete'),
           style: 'destructive',
           onPress: async () => {
-            const ok = await deleteProfile(params.profileId, passcode);
+            const ok = await deleteProfile(params.profileId);
             if (ok) navigation.goBack();
-            else Alert.alert('Hata', 'Silme başarısız. Şifreyi kontrol edin.');
+            else Alert.alert(t('storyReader.errorTitle'), t('profile.deleteFailed'));
           },
         },
-      ]);
-    }
-    setPasscode('');
-    setShowPasscode(false);
+      ]
+    );
   };
 
   if (!profile) {
     return (
       <SafeAreaView style={styles.safe}>
-        <Text style={styles.notFound}>Profil bulunamadı</Text>
+        <Text style={styles.notFound}>{t('profile.notFound')}</Text>
       </SafeAreaView>
     );
   }
@@ -76,62 +89,39 @@ export default function ProfileEditScreen() {
     <SafeAreaView style={styles.safe}>
       <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : 'height'} style={{ flex: 1 }}>
         <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
-          <Text style={styles.title}>Profil Düzenle</Text>
+          <Text style={styles.title}>{t('profile.editTitle')}</Text>
 
           <KakaCard bg={colors.accent} style={styles.card}>
             <KakaInput
-              label="Çocuğun Adı"
+              label={t('profile.childName')}
               value={childName}
               onChangeText={setChildName}
-              placeholder="Ad"
+              placeholder={t('profile.nameShort')}
             />
 
-            {showPasscode && (
-              <>
-                <KakaInput
-                  label="Ebeveyn Şifresi"
-                  value={passcode}
-                  onChangeText={setPasscode}
-                  placeholder="Şifrenizi girin"
-                  secureTextEntry
-                />
-                <KakaButton
-                  title="Onayla"
-                  onPress={handleConfirm}
-                  variant="primary"
-                  size="md"
-                  fullWidth
-                  style={{ marginBottom: spacing.sm }}
-                />
-                <KakaButton
-                  title="İptal"
-                  onPress={() => { setShowPasscode(false); setPasscode(''); }}
-                  variant="outline"
-                  size="md"
-                  fullWidth
-                />
-              </>
-            )}
+            <RadioGroup
+              label={t('profile.nameLocaleLabel')}
+              value={nameLocale}
+              onChange={(v) => setNameLocale(v as NameLocale)}
+              options={nameLocaleOptions}
+            />
+            <Text style={styles.localeHint}>{t('profile.nameLocaleHint')}</Text>
 
-            {!showPasscode && (
-              <View style={styles.buttons}>
-                <KakaButton
-                  title="Kaydet"
-                  onPress={() => requestAction('save')}
-                  variant="primary"
-                  size="md"
-                  style={{ flex: 1 }}
-                />
-                <KakaButton
-                  title="Profili Sil"
-                  onPress={() => requestAction('delete')}
-                  variant="outline"
-                  size="md"
-                  style={{ flex: 1, borderColor: colors.error }}
-                  textStyle={{ color: colors.error }}
-                />
-              </View>
-            )}
+            <View style={styles.buttons}>
+              <AnimatedPillLgButton
+                title={t('profile.save')}
+                onPress={handleSave}
+                variant="primary"
+                style={{ flex: 1 }}
+              />
+              <AnimatedPillLgButton
+                title={t('profile.deleteProfile')}
+                onPress={handleDelete}
+                variant="outline"
+                style={{ flex: 1, borderColor: colors.error }}
+                textStyle={{ color: colors.error }}
+              />
+            </View>
           </KakaCard>
         </ScrollView>
       </KeyboardAvoidingView>
@@ -153,4 +143,10 @@ const styles = StyleSheet.create({
   card: { padding: spacing.xl },
   buttons: { flexDirection: 'row', gap: spacing.md, marginTop: spacing.md },
   notFound: { padding: spacing.xl, color: colors.textPrimary, fontSize: typography.fontSize.lg },
+  localeHint: {
+    fontSize: typography.fontSize.sm,
+    color: colors.textSecondary,
+    marginTop: -spacing.xs,
+    marginBottom: spacing.sm,
+  },
 });

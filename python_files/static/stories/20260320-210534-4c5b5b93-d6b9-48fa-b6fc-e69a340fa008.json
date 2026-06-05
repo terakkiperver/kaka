@@ -1,0 +1,244 @@
+{
+  "story_id": "4c5b5b93-d6b9-48fa-b6fc-e69a340fa008",
+  "profile_id": "mock-venus-001",
+  "story_text": "Bir varmış bir yokmuş, yemyeşil ağaçların dolu olduğu, güzel mi güzel bir orman varmış. Bu ormanda ben, küçük ayıcık Mavi, yaşıyormuşum. O gün çok özel bir günmüş, çünkü ormanın en güzel meyvelerinin olgunlaştığı günmüş. Hep birlikte, meyve toplamak için ormanın derinliklerine doğru arkadaşlarımla yola çıkmışız.\n\nYolda yürürken, kuşlar bizimle birlikte neşeyle ötmüşler. Arkadaşım Çilek Tavşan, \"Bu kadar meyve topladık, acaba hepsini bitirebilir miyiz?\" diye merak etmiş. Ben de, \"Hep birlikte paylaşabiliriz!\" demişim.\n\nMeyve ağaçlarına varmışız ve rengârenk meyveleri gördüğümüzde hepimizin gözleri parlamış. Elma, armut, kiraz ve daha neler neler! Herkes kendi sepetini doldurmaya başlamış. Ben de, sepetime kırmızı elma ve sulu kirazlardan toplamışım.\n\nSepetlerimiz dolduğunda, hep birlikte oturup meyveleri paylaşmaya başlamışız. Arkadaşlarımın mutluluğunu görünce, içimi sıcacık bir his kaplamış. Çilek Tavşan sepetinden bir kiraz vermiş bana, ben de ona bir elma uzatmışım. Sonra küçük sincap Zıpır, \"Ne kadar güzel bir gün, hep birlikte olmak harika!\" demiş. O an, paylaşmanın ne kadar güzel ve önemli olduğunu hepimiz bir kez daha hissetmişiz.\n\nGüneş yavaş yavaş battığında, toplanmamız gerektiğini anlamışız. Orman, yumuşacık akşam rüzgârıyla serinlemiş. Evlerimize doğru yola koyulmuşuz, ama içimizde tatlı bir huzur varmış. Çünkü paylaştığımız o meyveler sayesinde, aramızda sıcak bir bağ kurulmuş.\n\nEve vardığımda, annem bana şefkatle bakmış ve \"Güzel bir gün geçirdin mi?\" diye sormuş. Ben de, \"Çok güzel bir gün geçirdim. Arkadaşlarımla paylaşmak harikaydı,\" demişim. Annemin yüzü gülümsemeyle dolmuş ve beni kucaklamış. “İşte böyle sevgili Mavi, paylaşmak bizi birbirimize yakınlaştırır,” demiş.\n\nBen de yumuşak yatağıma girip, annemin anlattığı masallarla uykuya dalmışım. Kalbimde o günün sıcaklığıyla, içim rahatlamış ve huzur içinde uyumuşum. Rüyalarımda yine ormandaki arkadaşlarımla birlikteymişim.\n\nBöylece, her yeni günün getireceği maceraların hayaliyle, tatlı bir uykuya dalmışım. Dünya, sevgi ve paylaşmanın ışığıyla aydınlanmış. Ve böylece \"mutluluk içinde uyuduk, hepimiz!\" demişiz.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-03-20T21:05:34.956027+00:00",
+  "generation_origin": "sifirdan",
+  "diagnostic_id": "073b125a",
+  "static_file_stem": "20260320-210534-4c5b5b93-d6b9-48fa-b6fc-e69a340fa008",
+  "story_text_url": "http://10.12.247.252:8083/story-text/20260320-210534-4c5b5b93-d6b9-48fa-b6fc-e69a340fa008.txt",
+  "story_text_filename": "20260320-210534-4c5b5b93-d6b9-48fa-b6fc-e69a340fa008.txt",
+  "prompt_filename": "20260320-210534-4c5b5b93-d6b9-48fa-b6fc-e69a340fa008.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260320-210534-4c5b5b93-d6b9-48fa-b6fc-e69a340fa008.jpg",
+  "audio_filename": "20260320-210534-4c5b5b93-d6b9-48fa-b6fc-e69a340fa008.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a92f8a9/tmnDwRb7sLOLltowkCNFR.jpg",
+  "audio_timeline": [
+    {
+      "text": "Bir varmış bir yokmuş, yemyeşil ağaçların dolu olduğu, güzel mi güzel bir orman varmış.",
+      "startMs": 0,
+      "endMs": 9239,
+      "index": 0
+    },
+    {
+      "text": "Bu ormanda ben, küçük ayıcık Mavi, yaşıyormuşum.",
+      "startMs": 9239,
+      "endMs": 14033,
+      "index": 1
+    },
+    {
+      "text": "O gün çok özel bir günmüş, çünkü ormanın en güzel meyvelerinin olgunlaştığı günmüş.",
+      "startMs": 14033,
+      "endMs": 22542,
+      "index": 2
+    },
+    {
+      "text": "Hep birlikte, meyve toplamak için ormanın derinliklerine doğru arkadaşlarımla yola çıkmışız.",
+      "startMs": 22542,
+      "endMs": 29781,
+      "index": 3
+    },
+    {
+      "text": "Yolda yürürken, kuşlar bizimle birlikte neşeyle ötmüşler.",
+      "startMs": 29781,
+      "endMs": 34480,
+      "index": 4
+    },
+    {
+      "text": "Arkadaşım Çilek Tavşan, \"Bu kadar meyve topladık, acaba hepsini bitirebilir miyiz?\"",
+      "startMs": 34480,
+      "endMs": 42004,
+      "index": 5
+    },
+    {
+      "text": "diye merak etmiş.",
+      "startMs": 42004,
+      "endMs": 44067,
+      "index": 6
+    },
+    {
+      "text": "Ben de, \"Hep birlikte paylaşabiliriz!\"",
+      "startMs": 44067,
+      "endMs": 47686,
+      "index": 7
+    },
+    {
+      "text": "demişim.",
+      "startMs": 47686,
+      "endMs": 48479,
+      "index": 8
+    },
+    {
+      "text": "Meyve ağaçlarına varmışız ve rengârenk meyveleri gördüğümüzde hepimizin gözleri parlamış.",
+      "startMs": 48479,
+      "endMs": 54987,
+      "index": 9
+    },
+    {
+      "text": "Elma, armut, kiraz ve daha neler neler!",
+      "startMs": 54987,
+      "endMs": 59781,
+      "index": 10
+    },
+    {
+      "text": "Herkes kendi sepetini doldurmaya başlamış.",
+      "startMs": 59781,
+      "endMs": 63114,
+      "index": 11
+    },
+    {
+      "text": "Ben de, sepetime kırmızı elma ve sulu kirazlardan toplamışım.",
+      "startMs": 63114,
+      "endMs": 69083,
+      "index": 12
+    },
+    {
+      "text": "Sepetlerimiz dolduğunda, hep birlikte oturup meyveleri paylaşmaya başlamışız.",
+      "startMs": 69083,
+      "endMs": 74417,
+      "index": 13
+    },
+    {
+      "text": "Arkadaşlarımın mutluluğunu görünce, içimi sıcacık bir his kaplamış.",
+      "startMs": 74417,
+      "endMs": 79751,
+      "index": 14
+    },
+    {
+      "text": "Çilek Tavşan sepetinden bir kiraz vermiş bana, ben de ona bir elma uzatmışım.",
+      "startMs": 79751,
+      "endMs": 88260,
+      "index": 15
+    },
+    {
+      "text": "Sonra küçük sincap Zıpır, \"Ne kadar güzel bir gün, hep birlikte olmak harika!\"",
+      "startMs": 88260,
+      "endMs": 97054,
+      "index": 16
+    },
+    {
+      "text": "demiş.",
+      "startMs": 97054,
+      "endMs": 97847,
+      "index": 17
+    },
+    {
+      "text": "O an, paylaşmanın ne kadar güzel ve önemli olduğunu hepimiz bir kez daha hissetmişiz.",
+      "startMs": 97847,
+      "endMs": 106991,
+      "index": 18
+    },
+    {
+      "text": "Güneş yavaş yavaş battığında, toplanmamız gerektiğini anlamışız.",
+      "startMs": 106991,
+      "endMs": 111690,
+      "index": 19
+    },
+    {
+      "text": "Orman, yumuşacık akşam rüzgârıyla serinlemiş.",
+      "startMs": 111690,
+      "endMs": 115119,
+      "index": 20
+    },
+    {
+      "text": "Evlerimize doğru yola koyulmuşuz, ama içimizde tatlı bir huzur varmış.",
+      "startMs": 115119,
+      "endMs": 121723,
+      "index": 21
+    },
+    {
+      "text": "Çünkü paylaştığımız o meyveler sayesinde, aramızda sıcak bir bağ kurulmuş.",
+      "startMs": 121723,
+      "endMs": 128327,
+      "index": 22
+    },
+    {
+      "text": "Eve vardığımda, annem bana şefkatle bakmış ve \"Güzel bir gün geçirdin mi?\"",
+      "startMs": 128327,
+      "endMs": 136391,
+      "index": 23
+    },
+    {
+      "text": "diye sormuş.",
+      "startMs": 136391,
+      "endMs": 137819,
+      "index": 24
+    },
+    {
+      "text": "Ben de, \"Çok güzel bir gün geçirdim.",
+      "startMs": 137819,
+      "endMs": 142708,
+      "index": 25
+    },
+    {
+      "text": "Arkadaşlarımla paylaşmak harikaydı,\"",
+      "startMs": 142708,
+      "endMs": 144898,
+      "index": 26
+    },
+    {
+      "text": "demişim.",
+      "startMs": 144898,
+      "endMs": 145691,
+      "index": 27
+    },
+    {
+      "text": "Annemin yüzü gülümsemeyle dolmuş ve beni kucaklamış.",
+      "startMs": 145691,
+      "endMs": 150294,
+      "index": 28
+    },
+    {
+      "text": "“İşte böyle sevgili Mavi, paylaşmak bizi birbirimize yakınlaştırır,” demiş.",
+      "startMs": 150294,
+      "endMs": 156548,
+      "index": 29
+    },
+    {
+      "text": "Ben de yumuşak yatağıma girip, annemin anlattığı masallarla uykuya dalmışım.",
+      "startMs": 156548,
+      "endMs": 163152,
+      "index": 30
+    },
+    {
+      "text": "Kalbimde o günün sıcaklığıyla, içim rahatlamış ve huzur içinde uyumuşum.",
+      "startMs": 163152,
+      "endMs": 169756,
+      "index": 31
+    },
+    {
+      "text": "Rüyalarımda yine ormandaki arkadaşlarımla birlikteymişim.",
+      "startMs": 169756,
+      "endMs": 173089,
+      "index": 32
+    },
+    {
+      "text": "Böylece, her yeni günün getireceği maceraların hayaliyle, tatlı bir uykuya dalmışım.",
+      "startMs": 173089,
+      "endMs": 180423,
+      "index": 33
+    },
+    {
+      "text": "Dünya, sevgi ve paylaşmanın ışığıyla aydınlanmış.",
+      "startMs": 180423,
+      "endMs": 184487,
+      "index": 34
+    },
+    {
+      "text": "Ve böylece \"mutluluk içinde uyuduk, hepimiz!\"",
+      "startMs": 184487,
+      "endMs": 188741,
+      "index": 35
+    },
+    {
+      "text": "demişiz.",
+      "startMs": 188741,
+      "endMs": 189552,
+      "index": 36
+    }
+  ],
+  "audio_duration_ms": 189552
+}

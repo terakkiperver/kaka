@@ -1,0 +1,19 @@
+{
+  "story_id": "d8758b63-1831-48fa-96bc-0f72a0b002f2",
+  "profile_id": "mock-venus-001",
+  "story_text": "O sabah uyandığımda içimde küçük bir sıkıntı vardı. Sanki göğsümün içinde minik bir taş duruyordu. Annem kapıyı açıp,  \n“Günaydın canım,” dedi.  \n“Günaydın,” dedim ama sesim çok neşeli değildi.\n\nOkula giderken pencereden dışarı baktım. Ağaçlara, kuşlara… İçimden, “Bugün nasıl daha iyi hissedebilirim?” diye sordum. Otobüste yanımda oturan arkadaşım Ece, sessizce ağlıyordu. Gözleri kızarmıştı.  \n\n“Ece, iyi misin?” diye fısıldadım.  \n“Biraz… bad,” dedi. İngilizce söyledi ama anladım. Kötü hissediyordu.  \n\nO an içimdeki küçük taş hareket etti, sanki biraz yumuşadı. Çantamdan bir peçete çıkardım.  \n“Al, istersen,” dedim.  \nEce gülümsedi. “Teşekkür ederim,” dedi. Sanki gözyaşları biraz durdu.\n\nSınıfta öğretmenimiz tahta üzerine büyük harflerle “kindness” yazdı.  \n“Çocuklar,” dedi, “kindness demek, ‘nazik olmak’ demektir. Kalbinizden gelen küçük iyilikler çok önemlidir.”  \n\nDers boyunca düşünmeye başladım. Ben nazik olunca, Ece biraz daha iyi hissetmişti. Ben de öyle. İçimdeki taş, sanki pamuk olmuştu.  \n\nTeneffüste, Ali topunu bulamıyordu.  \n“Topumu kaybettim, very sad oldum,” dedi.  \nBeraber aramayı teklif ettim. “Hadi birlikte bakalım,” dedim.  \nMasaların altına, dolapların içine baktık. Sonunda topu pencere kenarında bulduk.  \n\nAli sevinçle bağırdı: “Yes!”  \nSonra bana sarıldı. “İyi ki varsın,” dedi. Kalbim sıcacık oldu.  \n\nÖğleden sonra, öğretmenimiz bize küçük kâğıtlar verdi.  \n“Bugün birine yaptığınız güzel bir şeyi yazın,” dedi.  \nKâğıdıma şunu yazdım: “Arkadaşıma yardım ettim, ben de happy hissettim.”  \n\nEve dönerken otobüste camdan dışarı baktım. Sabahki sıkıntı gitmişti. Kendimi hafif ve güçlü hissediyordum. Sanki kalbim küçük bir ışıkla dolmuştu.  \n\nAkşam anneme anlattım.  \n“Bugün arkadaşıma yardım ettim, sonra bir arkadaşımın topunu bulmasına yardım ettim. Kendimi çok iyi hissettim,” dedim.  \n\nAnnem saçımı okşadı.  \n“İyilik, bumerang gibidir,” dedi. “Gönderdiğin kindness, sana geri döner. Kalbin ısınır, korkuların küçülür.”  \n\nKucağına uzandım, başımı omzuna koydum.  \n“O zaman,” dedim, “ne zaman kendimi kötü hissetsem, birine yardım etmeye çalışacağım.”  \n\nAnnem beni daha sıkı sardı.  \n“Evet,” dedi. “Sen çok iyi bir çocuksun. Ne olursa olsun, ben her zaman yanındayım. Sevgin ve iyiliğin, karanlık günlerde bile ışık gibi parlayacak.”  \n\nGözlerimi kapattım. İçimde artık taş değil, yumuşak ve sıcak bir pamuk vardı. Kendimi güvende, sevilmiş ve hiç yalnız değilmişim gibi hissettim. Bugünün en güzel kelimesi belliydi: kindness. Ve o kelime, kalbimin tam ortasında usulca uykuya daldı.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-03-08T19:20:58.348696+00:00",
+  "generation_origin": "sifirdan",
+  "static_file_stem": "20260308-192058-d8758b63-1831-48fa-96bc-0f72a0b002f2",
+  "story_text_url": "http://127.0.0.1:5001/story-text/20260308-192058-d8758b63-1831-48fa-96bc-0f72a0b002f2.txt",
+  "story_text_filename": "20260308-192058-d8758b63-1831-48fa-96bc-0f72a0b002f2.txt",
+  "prompt_filename": "20260308-192058-d8758b63-1831-48fa-96bc-0f72a0b002f2.json",
+  "media_status": "failed",
+  "cover_image_filename": null,
+  "audio_filename": null,
+  "image_error": "Failed to generate image: Error code: 400 - {'error': {'message': \"Invalid value: 'standard'. Supported values are: 'low', 'medium', 'high', and 'auto'.\", 'type': 'invalid_request_error', 'param': 'quality', 'code': 'invalid_value'}}",
+  "audio_skipped": true
+}

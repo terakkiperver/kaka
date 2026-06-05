@@ -1,0 +1,202 @@
+{
+  "story_id": "971ee8f5-f595-4a7b-b55b-bbcba5946a71",
+  "profile_id": "mock-venus-001",
+  "story_text": "Gökyüzündeki Yıldız Arkadaş\n\nBir gece, güzel ve sakin bir köyde yaşadığımız evde, annem beni yatağıma yatırırken bana tatlı bir masal anlattı. O gece uyumadan önce çok sevdiğim oyuncak ayımı benimle yatağa almıştım. Ayıcığım bana her zaman kendimi güvende hissettirirdi.\n\nGökyüzüne baktım ve penceremin hemen önünde parlayan bir yıldız gördüm. Bu yıldızın adı Parıltı’ydı ve her gece bana göz kırpardı. O gece Parıltı daha da parlaktı. Ona el salladım ve “Merhaba Parıltı, hadi masal zamanı!” dedim.\n\nParıltı, bana sıcak bir gülümseme gönderdi ve parıldayarak konuşmaya başladı. “Merhaba küçük dostum, bu gece sana bir hikâye anlatacağım. Hikâyenin baş kahramanı, paylaşmayı çok seven bir ayıcık.”\n\nAyıcık, bizim köydeki ormanın içinde yaşardı. Her gün yeni arkadaşları ile oyunlar oynar ve ne zaman bir arkadaşının oyuncağı kırıldığında ya da kaybolduğunda, ayıcık hemen yardımına koşardı. Oyuncaklarını ve yemeklerini paylaşmak onu çok mutlu ederdi. Böylece herkes birlikte oynar ve kahkaha dolu zamanlar geçirirdi.\n\nParıltı’nın anlattığı hikâye kalbimi ısıttı. Anladım ki, paylaşmak bizi birbirimize daha da yakınlaştırır ve herkesi mutlu ederdi. O akşam ayıcığımı biraz daha sıkıca sarıldım ve yanıma bırakıp Parıltı’ya teşekkür ettim.\n\n“Teşekkür ederim Parıltı, senin sayende paylaşmanın ne kadar önemli olduğunu anladım. Yarın arkadaşlarımla daha fazla şey paylaşacağım,” dedim. Parıltı, dostça bir gülümsemeyle bana el salladı. “Unutma, sevgili dostum, hepimizin içindeki ışık paylaştıkça çoğalır.”\n\nO gece huzur içinde uykuya daldım. Kalbimde sıcak bir his vardı; sanki Parıltı ve ayıcığım benim yanımdaydı. Her şeyin çok güzel olacağını biliyordum.\n\nSabah uyandığımda, güneşin ışıkları odama doldu ve hemen arkadaşlarımla paylaşacak güzel bir gün planladım. Parıltı’nın öğrettiği gibi, sevginin ve mutluluğun paylaştıkça çoğaldığı bir gün olsun istiyordum.\n\nVe gece tekrar olduğunda, tekrar yıldızları izlemek için pencere kenarına oturdum. Parıltı oradaydı, yine bana göz kırpıyordu. Onun parıltısıyla içim huzur doldu ve tekrar tatlı bir uykuya daldım.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-03-20T20:59:03.216907+00:00",
+  "generation_origin": "sifirdan",
+  "diagnostic_id": "3c9c28ad",
+  "static_file_stem": "20260320-205903-971ee8f5-f595-4a7b-b55b-bbcba5946a71",
+  "story_text_url": "http://10.12.247.252:8083/story-text/20260320-205903-971ee8f5-f595-4a7b-b55b-bbcba5946a71.txt",
+  "story_text_filename": "20260320-205903-971ee8f5-f595-4a7b-b55b-bbcba5946a71.txt",
+  "prompt_filename": "20260320-205903-971ee8f5-f595-4a7b-b55b-bbcba5946a71.json",
+  "media_status": "partial",
+  "cover_image_filename": null,
+  "audio_filename": "20260320-205903-971ee8f5-f595-4a7b-b55b-bbcba5946a71.mp3",
+  "image_error": "Failed to generate image: No module named 'fal_client'",
+  "audio_timeline": [
+    {
+      "text": "Gökyüzündeki Yıldız Arkadaş",
+      "startMs": 0,
+      "endMs": 1762,
+      "index": 0
+    },
+    {
+      "text": "Bir gece, güzel ve sakin bir köyde yaşadığımız evde, annem beni yatağıma yatırırken bana tatlı bir masal anlattı.",
+      "startMs": 1762,
+      "endMs": 12659,
+      "index": 1
+    },
+    {
+      "text": "O gece uyumadan önce çok sevdiğim oyuncak ayımı benimle yatağa almıştım.",
+      "startMs": 12659,
+      "endMs": 19267,
+      "index": 2
+    },
+    {
+      "text": "Ayıcığım bana her zaman kendimi güvende hissettirirdi.",
+      "startMs": 19267,
+      "endMs": 23526,
+      "index": 3
+    },
+    {
+      "text": "Gökyüzüne baktım ve penceremin hemen önünde parlayan bir yıldız gördüm.",
+      "startMs": 23526,
+      "endMs": 29547,
+      "index": 4
+    },
+    {
+      "text": "Bu yıldızın adı Parıltı’ydı ve her gece bana göz kırpardı.",
+      "startMs": 29547,
+      "endMs": 35568,
+      "index": 5
+    },
+    {
+      "text": "O gece Parıltı daha da parlaktı.",
+      "startMs": 35568,
+      "endMs": 39239,
+      "index": 6
+    },
+    {
+      "text": "Ona el salladım ve “Merhaba Parıltı, hadi masal zamanı!” dedim.",
+      "startMs": 39239,
+      "endMs": 45671,
+      "index": 7
+    },
+    {
+      "text": "Parıltı, bana sıcak bir gülümseme gönderdi ve parıldayarak konuşmaya başladı.",
+      "startMs": 45671,
+      "endMs": 51780,
+      "index": 8
+    },
+    {
+      "text": "“Merhaba küçük dostum, bu gece sana bir hikâye anlatacağım.",
+      "startMs": 51780,
+      "endMs": 57478,
+      "index": 9
+    },
+    {
+      "text": "Hikâyenin baş kahramanı, paylaşmayı çok seven bir ayıcık.”",
+      "startMs": 57478,
+      "endMs": 62588,
+      "index": 10
+    },
+    {
+      "text": "Ayıcık, bizim köydeki ormanın içinde yaşardı.",
+      "startMs": 62588,
+      "endMs": 66347,
+      "index": 11
+    },
+    {
+      "text": "Her gün yeni arkadaşları ile oyunlar oynar ve ne zaman bir arkadaşının oyuncağı kırıldığında ya da kaybolduğunda, ayıcık hemen yardımına koşardı.",
+      "startMs": 66347,
+      "endMs": 78918,
+      "index": 12
+    },
+    {
+      "text": "Oyuncaklarını ve yemeklerini paylaşmak onu çok mutlu ederdi.",
+      "startMs": 78918,
+      "endMs": 83764,
+      "index": 13
+    },
+    {
+      "text": "Böylece herkes birlikte oynar ve kahkaha dolu zamanlar geçirirdi.",
+      "startMs": 83764,
+      "endMs": 89198,
+      "index": 14
+    },
+    {
+      "text": "Parıltı’nın anlattığı hikâye kalbimi ısıttı.",
+      "startMs": 89198,
+      "endMs": 92282,
+      "index": 15
+    },
+    {
+      "text": "Anladım ki, paylaşmak bizi birbirimize daha da yakınlaştırır ve herkesi mutlu ederdi.",
+      "startMs": 92282,
+      "endMs": 99566,
+      "index": 16
+    },
+    {
+      "text": "O akşam ayıcığımı biraz daha sıkıca sarıldım ve yanıma bırakıp Parıltı’ya teşekkür ettim.",
+      "startMs": 99566,
+      "endMs": 107349,
+      "index": 17
+    },
+    {
+      "text": "“Teşekkür ederim Parıltı, senin sayende paylaşmanın ne kadar önemli olduğunu anladım.",
+      "startMs": 107349,
+      "endMs": 114222,
+      "index": 18
+    },
+    {
+      "text": "Yarın arkadaşlarımla daha fazla şey paylaşacağım,” dedim.",
+      "startMs": 114222,
+      "endMs": 118745,
+      "index": 19
+    },
+    {
+      "text": "Parıltı, dostça bir gülümsemeyle bana el salladı.",
+      "startMs": 118745,
+      "endMs": 123092,
+      "index": 20
+    },
+    {
+      "text": "“Unutma, sevgili dostum, hepimizin içindeki ışık paylaştıkça çoğalır.”",
+      "startMs": 123092,
+      "endMs": 128291,
+      "index": 21
+    },
+    {
+      "text": "O gece huzur içinde uykuya daldım.",
+      "startMs": 128291,
+      "endMs": 131962,
+      "index": 22
+    },
+    {
+      "text": "Kalbimde sıcak bir his vardı; sanki Parıltı ve ayıcığım benim yanımdaydı.",
+      "startMs": 131962,
+      "endMs": 138659,
+      "index": 23
+    },
+    {
+      "text": "Her şeyin çok güzel olacağını biliyordum.",
+      "startMs": 138659,
+      "endMs": 142330,
+      "index": 24
+    },
+    {
+      "text": "Sabah uyandığımda, güneşin ışıkları odama doldu ve hemen arkadaşlarımla paylaşacak güzel bir gün planladım.",
+      "startMs": 142330,
+      "endMs": 150789,
+      "index": 25
+    },
+    {
+      "text": "Parıltı’nın öğrettiği gibi, sevginin ve mutluluğun paylaştıkça çoğaldığı bir gün olsun istiyordum.",
+      "startMs": 150789,
+      "endMs": 158073,
+      "index": 26
+    },
+    {
+      "text": "Ve gece tekrar olduğunda, tekrar yıldızları izlemek için pencere kenarına oturdum.",
+      "startMs": 158073,
+      "endMs": 164770,
+      "index": 27
+    },
+    {
+      "text": "Parıltı oradaydı, yine bana göz kırpıyordu.",
+      "startMs": 164770,
+      "endMs": 168529,
+      "index": 28
+    },
+    {
+      "text": "Onun parıltısıyla içim huzur doldu ve tekrar tatlı bir uykuya daldım.",
+      "startMs": 168529,
+      "endMs": 175152,
+      "index": 29
+    }
+  ],
+  "audio_duration_ms": 175152
+}

@@ -1,27 +1,40 @@
 {
   "expo": {
-    "name": "Kaka",
+    "name": "Veni",
     "slug": "kaka",
+    "scheme": "com.yapigel.veni",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/veni_logo_2.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": false,
+    "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/veni_logo_2.png",
       "resizeMode": "contain",
-      "backgroundColor": "#fccddc"
+      "backgroundColor": "#FAFBF7"
     },
     "ios": {
+      "buildNumber": "14",
       "supportsTablet": false,
-      "bundleIdentifier": "app.kaka.mobile",
+      "bundleIdentifier": "com.yapigel.veni",
+      "usesAppleSignIn": true,
       "infoPlist": {
-        "NSMicrophoneUsageDescription": "Kaka, sesli okuma özelliği için mikrofon erişimi ister.",
-        "NSSpeechRecognitionUsageDescription": "Kaka, sesli komutlar için konuşma tanıma kullanır."
+        "CFBundleAllowMixedLocalizations": true,
+        "NSMicrophoneUsageDescription": "Veni uses the microphone to record voice samples for voice cloning and for read-aloud story narration.",
+        "UIBackgroundModes": [
+          "audio"
+        ],
+        "LSApplicationQueriesSchemes": [
+          "mailto"
+        ]
       }
     },
+    "locales": {
+      "en": "./languages/en.json",
+      "tr": "./languages/tr.json"
+    },
     "android": {
-      "package": "app.kaka.mobile",
+      "package": "com.yapigel.veni",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#fccddc"
@@ -30,18 +43,29 @@
       "predictiveBackGestureEnabled": false,
       "permissions": [
         "android.permission.INTERNET",
-        "android.permission.ACCESS_NETWORK_STATE"
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.RECORD_AUDIO"
       ]
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/veni_logo_2.png"
     },
     "plugins": [
-      "expo-web-browser"
+      "expo-dev-client",
+      "expo-web-browser",
+      "expo-apple-authentication",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Veni needs access to your photo library to choose a profile picture.",
+          "cameraPermission": false
+        }
+      ]
     ],
     "extra": {
       "eas": {
-        "projectId": "your-eas-project-id"
+        "projectId": "4466c1e8-1c66-425b-a8fa-3732f474621e"
       }
     }
   }

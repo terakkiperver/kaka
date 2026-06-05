@@ -1,0 +1,81 @@
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 17
+
+[studio]
+enabled = true
+port = 54323
+api_url = "http://127.0.0.1"
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:3000"
+additional_redirect_urls = ["kakamobile://auth/callback"]
+jwt_expiry = 3600
+enable_signup = true
+
+[auth.external.apple]
+enabled = true
+client_id = "com.yapigel.veni"
+
+[auth.external.google]
+enabled = true
+client_id = "placeholder.apps.googleusercontent.com"
+secret = "env(SUPABASE_AUTH_GOOGLE_SECRET)"
+
+[storage]
+enabled = true
+file_size_limit = "50MiB"
+
+[edge_runtime]
+enabled = true
+policy = "per_worker"
+
+[functions.generate-story-low]
+# Gateway verify_jwt disabled: the ES256 tokens from Auth are rejected by the
+# HS256 gateway verifier. The function verifies auth itself via getUser().
+verify_jwt = false
+
+[functions.generate-story-high]
+verify_jwt = false
+
+[functions.generate-image]
+verify_jwt = false
+
+[functions.generate-audio]
+verify_jwt = false
+
+[functions.generate-audio-low]
+verify_jwt = false
+
+[functions.stream-tts-low]
+# WebSocket proxy for Grok TTS. The function authenticates the user itself via the
+# `?token=` query param (RN WebSocket clients cannot set Authorization headers).
+verify_jwt = false
+
+[functions.generate-story-clone]
+verify_jwt = false
+
+[functions.generate-audio-clone]
+verify_jwt = false
+
+[functions.clone-voice]
+# Same ES256/HS256 mismatch — function verifies auth itself.
+verify_jwt = false
+
+[functions.delete-account]
+verify_jwt = false
+
+[functions.revenucat-webhook]
+verify_jwt = false
+
+[analytics]
+enabled = false

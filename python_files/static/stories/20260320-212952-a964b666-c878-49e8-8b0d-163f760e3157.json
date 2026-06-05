@@ -1,0 +1,232 @@
+{
+  "story_id": "a964b666-c878-49e8-8b0d-163f760e3157",
+  "profile_id": "mock-venus-001",
+  "story_text": "Yavaşça gözlerimizi ovuşturuyoruz. Annemin yumuşacık sesiyle, yatağımızda birlikte bir maceraya hazırız.\n\nGünün sonunda, oyuncaklarımızla oynadığımız rengarenk bir krallıktayız. Ben, en sevdiğim pelüş ayıcığımla oynuyorum. Ayıcık çok mutlu, çünkü bütün gün gezip arkadaşlarıyla oynamış. Yanımda da en yakın arkadaşım Zeynep oturuyor, o da oyuncak arabasıyla oynuyor.\n\nBirden ayıcık mırıldanarak soruyor, \"Zeynep'in arabasının nasıl çalıştığını merak ediyorum.\" Zeynep gülümsüyor, \"Hadi birlikte oynayalım!\" diyor. Araba vın vın gidip ayıcığın etrafında dönüyor. Ne eğlence!\n\nTam o sırada küçük tavşanım da yanımıza geliyor. Yumuşacık kulaklarıyla bize bir şey fısıldıyor: \"Uyumadan önce biraz daha oyuncağınızı paylaşır mısınız?\" Ayıcık ve Zeynep de aynı anda gülümsüyor. El ele verip oyuncaklarımızı paylaşıyoruz. Ne kadar çok oyuncak, o kadar çok mutluluk!\n\nPaylaşmanın ne kadar güzel olduğunu anlıyoruz. Hem Zeynep’in arabası, hem benim ayıcığım birlikte oyun kuruyor. Oyuncaklarımız da biz de çok ama çok mutlu oluyoruz. Zeynep’in gözleri parlıyor, \"Bu oyun hiç bitsin istemiyorum!\" diyor.\n\nAma uyku zamanı yaklaşıyor. Annem ayağımızın ucunda, \"Hadi bakalım küçük maceracılar, artık uyku zamanı,\" diye fısıldıyor. Biz oyuncaklarımızı toplayıp yatağa uzanıyoruz.\n\nYatağımda ayıcıkla Zeynep’in arabası yanımda duruyor. Hepimiz çok uslu olmuşuz. İçimizi sıcacık bir huzur kaplıyor, uyku gözlerimizin köşesinden hafifçe içeri süzüyor.\n\nGözlerimizi kapatırken ayıcığın yumuşak sesi kulağımda yankılanıyor: \"Paylaşmak dünyadaki en güzel şeymiş.\" Hafifçe gülümsüyorum ve huzurla uykuya dalıyorum.\n\nHerkes birbirine iyi geceler dileyip tatlı rüyalar görüyor. Üzerimize serilen sevgi dolu battaniye ile uykunun kollarına güvenle bırakıyoruz kendimizi. İçimiz rahat ve mutluyuz. Paylaşmanın sıcaklığıyla sarmalanarak uykuya dalıyoruz.\n\nİyi geceler, güzel düşler...",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-03-20T21:29:52.991708+00:00",
+  "generation_origin": "sifirdan",
+  "diagnostic_id": "85dcfd2c",
+  "static_file_stem": "20260320-212952-a964b666-c878-49e8-8b0d-163f760e3157",
+  "story_text_url": "http://10.12.247.252:8083/story-text/20260320-212952-a964b666-c878-49e8-8b0d-163f760e3157.txt",
+  "story_text_filename": "20260320-212952-a964b666-c878-49e8-8b0d-163f760e3157.txt",
+  "prompt_filename": "20260320-212952-a964b666-c878-49e8-8b0d-163f760e3157.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260320-212952-a964b666-c878-49e8-8b0d-163f760e3157.jpg",
+  "audio_filename": "20260320-212952-a964b666-c878-49e8-8b0d-163f760e3157.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a92f93b/Pf3njKV_XbFi3Vgl9Tuie.jpg",
+  "audio_timeline": [
+    {
+      "text": "Yavaşça gözlerimizi ovuşturuyoruz.",
+      "startMs": 0,
+      "endMs": 2125,
+      "index": 0
+    },
+    {
+      "text": "Annemin yumuşacık sesiyle, yatağımızda birlikte bir maceraya hazırız.",
+      "startMs": 2125,
+      "endMs": 7619,
+      "index": 1
+    },
+    {
+      "text": "Günün sonunda, oyuncaklarımızla oynadığımız rengarenk bir krallıktayız.",
+      "startMs": 7619,
+      "endMs": 12459,
+      "index": 2
+    },
+    {
+      "text": "Ben, en sevdiğim pelüş ayıcığımla oynuyorum.",
+      "startMs": 12459,
+      "endMs": 16645,
+      "index": 3
+    },
+    {
+      "text": "Ayıcık çok mutlu, çünkü bütün gün gezip arkadaşlarıyla oynamış.",
+      "startMs": 16645,
+      "endMs": 22793,
+      "index": 4
+    },
+    {
+      "text": "Yanımda da en yakın arkadaşım Zeynep oturuyor, o da oyuncak arabasıyla oynuyor.",
+      "startMs": 22793,
+      "endMs": 30904,
+      "index": 5
+    },
+    {
+      "text": "Birden ayıcık mırıldanarak soruyor, \"Zeynep'in arabasının nasıl çalıştığını merak ediyorum.\"",
+      "startMs": 30904,
+      "endMs": 37903,
+      "index": 6
+    },
+    {
+      "text": "Zeynep gülümsüyor, \"Hadi birlikte oynayalım!\"",
+      "startMs": 37903,
+      "endMs": 41631,
+      "index": 7
+    },
+    {
+      "text": "diyor.",
+      "startMs": 41631,
+      "endMs": 42448,
+      "index": 8
+    },
+    {
+      "text": "Araba vın vın gidip ayıcığın etrafında dönüyor.",
+      "startMs": 42448,
+      "endMs": 47190,
+      "index": 9
+    },
+    {
+      "text": "Ne eğlence!",
+      "startMs": 47190,
+      "endMs": 48661,
+      "index": 10
+    },
+    {
+      "text": "Tam o sırada küçük tavşanım da yanımıza geliyor.",
+      "startMs": 48661,
+      "endMs": 54057,
+      "index": 11
+    },
+    {
+      "text": "Yumuşacık kulaklarıyla bize bir şey fısıldıyor: \"Uyumadan önce biraz daha oyuncağınızı paylaşır mısınız?\"",
+      "startMs": 54057,
+      "endMs": 62985,
+      "index": 12
+    },
+    {
+      "text": "Ayıcık ve Zeynep de aynı anda gülümsüyor.",
+      "startMs": 62985,
+      "endMs": 67727,
+      "index": 13
+    },
+    {
+      "text": "El ele verip oyuncaklarımızı paylaşıyoruz.",
+      "startMs": 67727,
+      "endMs": 71161,
+      "index": 14
+    },
+    {
+      "text": "Ne kadar çok oyuncak, o kadar çok mutluluk!",
+      "startMs": 71161,
+      "endMs": 76655,
+      "index": 15
+    },
+    {
+      "text": "Paylaşmanın ne kadar güzel olduğunu anlıyoruz.",
+      "startMs": 76655,
+      "endMs": 80743,
+      "index": 16
+    },
+    {
+      "text": "Hem Zeynep’in arabası, hem benim ayıcığım birlikte oyun kuruyor.",
+      "startMs": 80743,
+      "endMs": 86891,
+      "index": 17
+    },
+    {
+      "text": "Oyuncaklarımız da biz de çok ama çok mutlu oluyoruz.",
+      "startMs": 86891,
+      "endMs": 92941,
+      "index": 18
+    },
+    {
+      "text": "Zeynep’in gözleri parlıyor, \"Bu oyun hiç bitsin istemiyorum!\"",
+      "startMs": 92941,
+      "endMs": 98631,
+      "index": 19
+    },
+    {
+      "text": "diyor.",
+      "startMs": 98631,
+      "endMs": 99448,
+      "index": 20
+    },
+    {
+      "text": "Ama uyku zamanı yaklaşıyor.",
+      "startMs": 99448,
+      "endMs": 102228,
+      "index": 21
+    },
+    {
+      "text": "Annem ayağımızın ucunda, \"Hadi bakalım küçük maceracılar, artık uyku zamanı,\"",
+      "startMs": 102228,
+      "endMs": 109259,
+      "index": 22
+    },
+    {
+      "text": "diye fısıldıyor.",
+      "startMs": 109259,
+      "endMs": 110730,
+      "index": 23
+    },
+    {
+      "text": "Biz oyuncaklarımızı toplayıp yatağa uzanıyoruz.",
+      "startMs": 110730,
+      "endMs": 114164,
+      "index": 24
+    },
+    {
+      "text": "Yatağımda ayıcıkla Zeynep’in arabası yanımda duruyor.",
+      "startMs": 114164,
+      "endMs": 118252,
+      "index": 25
+    },
+    {
+      "text": "Hepimiz çok uslu olmuşuz.",
+      "startMs": 118252,
+      "endMs": 121032,
+      "index": 26
+    },
+    {
+      "text": "İçimizi sıcacık bir huzur kaplıyor, uyku gözlerimizin köşesinden hafifçe içeri süzüyor.",
+      "startMs": 121032,
+      "endMs": 128489,
+      "index": 27
+    },
+    {
+      "text": "Gözlerimizi kapatırken ayıcığın yumuşak sesi kulağımda yankılanıyor: \"Paylaşmak dünyadaki en güzel şeymiş.\"",
+      "startMs": 128489,
+      "endMs": 136763,
+      "index": 28
+    },
+    {
+      "text": "Hafifçe gülümsüyorum ve huzurla uykuya dalıyorum.",
+      "startMs": 136763,
+      "endMs": 140851,
+      "index": 29
+    },
+    {
+      "text": "Herkes birbirine iyi geceler dileyip tatlı rüyalar görüyor.",
+      "startMs": 140851,
+      "endMs": 146247,
+      "index": 30
+    },
+    {
+      "text": "Üzerimize serilen sevgi dolu battaniye ile uykunun kollarına güvenle bırakıyoruz kendimizi.",
+      "startMs": 146247,
+      "endMs": 153605,
+      "index": 31
+    },
+    {
+      "text": "İçimiz rahat ve mutluyuz.",
+      "startMs": 153605,
+      "endMs": 156385,
+      "index": 32
+    },
+    {
+      "text": "Paylaşmanın sıcaklığıyla sarmalanarak uykuya dalıyoruz.",
+      "startMs": 156385,
+      "endMs": 159819,
+      "index": 33
+    },
+    {
+      "text": "İyi geceler, güzel düşler...",
+      "startMs": 159819,
+      "endMs": 163368,
+      "index": 34
+    }
+  ],
+  "audio_duration_ms": 163368
+}

@@ -1,0 +1,172 @@
+{
+  "story_id": "6f146879-294b-4dc1-8baf-7a32ad2d6825",
+  "profile_id": "mock-venus-001",
+  "story_text": "Cuando el sol se escondía detrás de las montañas y las estrellas comenzaban a brillar, Venus supo que era hora de prepararse para el mundo de los sueños. Pero antes, tenía una misión importante, como cada noche en el Reino de Luz.\n\nVenus, con sus alas de plumas brillantes, flotaba suavemente hacia el Bosque de Algodón, donde las hadas pequeñas la esperaban. Ellas necesitaban su ayuda para iluminar el sendero de la Luna. \"Hello, Venus,\" dijeron las hadas, sonriendo.\n\nCada noche, las hadas soltaban polvo mágico que brillaba como pequeñas luces, y Venus debía recogerlo en su canasta dorada. “Las luces deben brillar, brillarán por siempre,” murmuraba Venus, una y otra vez, recordando lo que enseñó la Gran Hada: la responsabilidad de que cada camino esté iluminado para los que sueñan.\n\nMientras Venus recogía el polvo mágico, el búho sabio, con ojos grandes y amables, le dijo: \"¡Good job, Venus! Recuerda, con cada polvo mágico que recojas, el camino se vuelve seguro.\"\n\nVenus sonrió, sintiendo el calor y gratitud en su corazón. Sabía que su tarea ayudaba a todos a encontrar su camino en la noche. “Las luces deben brillar, brillarán por siempre,” susurró suavemente otra vez.\n\nLas hadas danzaban felices, creando patrones de luz a su alrededor, y Venus sintió que todo el Reino de Luz la abrazaba. Cuando su canasta dorada estuvo llena, Venus regresó a casa. Allí, puso el polvo mágico en una jarra especial junto a la ventana de su habitación.\n\nLa Gran Hada apareció y le dijo: \"Tu responsabilidad es una estrella que nunca se apaga, Venus. Buenas noches.\" Venus se sintió envuelta en una manta de estrellas, segura y tranquila. “Las luces deben brillar, brillarán por siempre,” pensó una última vez antes de cerrar los ojos.\n\nY mientras las estrellas brillaban, Venus se dejó llevar por el sueño. En el silencio del Reino de Luz, todo estaba en su lugar.\n\nLas luces siguen brillando, brillando por siempre... y los sueños comenzaron a danzar suavemente... bajo la luz de la luna.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-03T09:08:00.277639+00:00",
+  "generation_origin": "sifirdan",
+  "diagnostic_id": "784e5a21",
+  "static_file_stem": "20260403-090800-6f146879-294b-4dc1-8baf-7a32ad2d6825",
+  "story_text_url": "http://192.168.1.209:8083/story-text/20260403-090800-6f146879-294b-4dc1-8baf-7a32ad2d6825.txt",
+  "story_text_filename": "20260403-090800-6f146879-294b-4dc1-8baf-7a32ad2d6825.txt",
+  "prompt_filename": "20260403-090800-6f146879-294b-4dc1-8baf-7a32ad2d6825.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260403-090800-6f146879-294b-4dc1-8baf-7a32ad2d6825.jpg",
+  "audio_filename": "20260403-090800-6f146879-294b-4dc1-8baf-7a32ad2d6825.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a94c058/uUNHN-GJjhxgDq8pNdPOB.jpg",
+  "audio_timeline": [
+    {
+      "text": "Cuando el sol se escondía detrás de las montañas y las estrellas comenzaban a brillar, Venus supo que era hora de prepararse para el mundo de los sueños.",
+      "startMs": 0,
+      "endMs": 13217,
+      "index": 0
+    },
+    {
+      "text": "Pero antes, tenía una misión importante, como cada noche en el Reino de Luz.",
+      "startMs": 13217,
+      "endMs": 19988,
+      "index": 1
+    },
+    {
+      "text": "Venus, con sus alas de plumas brillantes, flotaba suavemente hacia el Bosque de Algodón, donde las hadas pequeñas la esperaban.",
+      "startMs": 19988,
+      "endMs": 29621,
+      "index": 2
+    },
+    {
+      "text": "Ellas necesitaban su ayuda para iluminar el sendero de la Luna.",
+      "startMs": 29621,
+      "endMs": 34856,
+      "index": 3
+    },
+    {
+      "text": "\"Hello, Venus,\"",
+      "startMs": 34856,
+      "endMs": 36066,
+      "index": 4
+    },
+    {
+      "text": "dijeron las hadas, sonriendo.",
+      "startMs": 36066,
+      "endMs": 38113,
+      "index": 5
+    },
+    {
+      "text": "Cada noche, las hadas soltaban polvo mágico que brillaba como pequeñas luces, y Venus debía recogerlo en su canasta dorada.",
+      "startMs": 38113,
+      "endMs": 47677,
+      "index": 6
+    },
+    {
+      "text": "“Las luces deben brillar, brillarán por siempre,” murmuraba Venus, una y otra vez, recordando lo que enseñó la Gran Hada: la responsabilidad de que cada camino esté iluminado para los que sueñan.",
+      "startMs": 47677,
+      "endMs": 63151,
+      "index": 7
+    },
+    {
+      "text": "Mientras Venus recogía el polvo mágico, el búho sabio, con ojos grandes y amables, le dijo: \"¡Good job, Venus!",
+      "startMs": 63151,
+      "endMs": 72575,
+      "index": 8
+    },
+    {
+      "text": "Recuerda, con cada polvo mágico que recojas, el camino se vuelve seguro.\"",
+      "startMs": 72575,
+      "endMs": 78555,
+      "index": 9
+    },
+    {
+      "text": "Venus sonrió, sintiendo el calor y gratitud en su corazón.",
+      "startMs": 78555,
+      "endMs": 83395,
+      "index": 10
+    },
+    {
+      "text": "Sabía que su tarea ayudaba a todos a encontrar su camino en la noche.",
+      "startMs": 83395,
+      "endMs": 90027,
+      "index": 11
+    },
+    {
+      "text": "“Las luces deben brillar, brillarán por siempre,” susurró suavemente otra vez.",
+      "startMs": 90027,
+      "endMs": 95542,
+      "index": 12
+    },
+    {
+      "text": "Las hadas danzaban felices, creando patrones de luz a su alrededor, y Venus sintió que todo el Reino de Luz la abrazaba.",
+      "startMs": 95542,
+      "endMs": 106036,
+      "index": 13
+    },
+    {
+      "text": "Cuando su canasta dorada estuvo llena, Venus regresó a casa.",
+      "startMs": 106036,
+      "endMs": 110876,
+      "index": 14
+    },
+    {
+      "text": "Allí, puso el polvo mágico en una jarra especial junto a la ventana de su habitación.",
+      "startMs": 110876,
+      "endMs": 118508,
+      "index": 15
+    },
+    {
+      "text": "La Gran Hada apareció y le dijo: \"Tu responsabilidad es una estrella que nunca se apaga, Venus.",
+      "startMs": 118508,
+      "endMs": 126792,
+      "index": 16
+    },
+    {
+      "text": "Buenas noches.\"",
+      "startMs": 126792,
+      "endMs": 127978,
+      "index": 17
+    },
+    {
+      "text": "Venus se sintió envuelta en una manta de estrellas, segura y tranquila.",
+      "startMs": 127978,
+      "endMs": 133749,
+      "index": 18
+    },
+    {
+      "text": "“Las luces deben brillar, brillarán por siempre,” pensó una última vez antes de cerrar los ojos.",
+      "startMs": 133749,
+      "endMs": 141591,
+      "index": 19
+    },
+    {
+      "text": "Y mientras las estrellas brillaban, Venus se dejó llevar por el sueño.",
+      "startMs": 141591,
+      "endMs": 147362,
+      "index": 20
+    },
+    {
+      "text": "En el silencio del Reino de Luz, todo estaba en su lugar.",
+      "startMs": 147362,
+      "endMs": 153133,
+      "index": 21
+    },
+    {
+      "text": "Las luces siguen brillando, brillando por siempre...",
+      "startMs": 153133,
+      "endMs": 157042,
+      "index": 22
+    },
+    {
+      "text": "y los sueños comenzaron a danzar suavemente...",
+      "startMs": 157042,
+      "endMs": 160881,
+      "index": 23
+    },
+    {
+      "text": "bajo la luz de la luna.",
+      "startMs": 160881,
+      "endMs": 163800,
+      "index": 24
+    }
+  ],
+  "audio_duration_ms": 163800
+}

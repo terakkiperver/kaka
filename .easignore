@@ -1,0 +1,33 @@
+# EAS upload excludes (in addition to .gitignore). Keep archive small so upload does not stall.
+
+.git
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Backend / tooling — not needed on device
+python_files/
+modal_app/
+supabase/
+scripts/
+docs/
+.cursor/
+elevenlabs_premade_tts_payloads/
+grok_bitrate_tests/
+test_output.json
+*.md
+
+# Local TTS batch output — not bundled in the app
+story_tts/
+
+# Native: upload project, reinstall Pods on EAS (do not upload 900MB+ Pods)
+ios/Pods/
+ios/build/
+android/
+android/app/build/
+
+# Env / secrets
+.env
+.env.*
+secrets/

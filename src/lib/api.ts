@@ -14,6 +14,13 @@ const api = axios.create({
   headers: { 'Content-Type': 'application/json' },
 });
 
+if (__DEV__) {
+  // Confirms which host Metro inlined from EXPO_PUBLIC_API_URL (restart Metro after .env changes).
+  console.log('[api] baseURL =', environment.api.baseUrl);
+}
+
+const storyGenerateTimeout = environment.api.storyGenerateTimeoutMs;
+
 // Inject JWT from Zustand auth store on every request.
 // Reads in-memory state — no AsyncStorage round-trip.
 api.interceptors.request.use((config) => {
@@ -50,9 +57,16 @@ export const storiesApi = {
     api.post<{
       story_id: string;
       story_text: string;
+      title?: string;
+      preference_snapshot?: Story['preference_snapshot'];
       cover_image_url: string | null;
+      audio_url?: string | null;
+      audio_timeline?: { text: string; startMs: number; endMs: number; index: number }[] | null;
+      audio_duration_ms?: number | null;
       created_at: string;
-    }>('/stories/generate', data),
+      media_status?: Story['media_status'];
+      audio_skipped?: boolean;
+    }>('/stories/generate', data, { timeout: storyGenerateTimeout }),
 
   list: (params?: {
     profile_id?: string;

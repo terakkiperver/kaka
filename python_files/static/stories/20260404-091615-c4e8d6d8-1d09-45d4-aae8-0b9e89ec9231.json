@@ -1,0 +1,260 @@
+{
+  "story_id": "c4e8d6d8-1d09-45d4-aae8-0b9e89ec9231",
+  "profile_id": "mock-venus-001",
+  "story_text": "Bir zamanlar, büyük bir şehirde yaşayan küçük bir çocuk vardı. Adı Defne'ydi. Defne, ailesiyle birlikte yüksek binaların arasında, parkın yakınlarında oturuyordu. \n\nHer sabah, parkın renkli çiçekleri arasından geçerek okula giderdi. Defne, en sevdiği mavi balonu ile oynamayı çok severdi. Mavi balonu ona hep cesaret verirdi. \"Mavi balonum gerçeği gösterecek,\" derdi hep kendine.\n\nBir gün okuldan dönerken, Defne arkadaşlarıyla saklambaç oynamaya karar verdi. Arkadaşlarıyla birlikte gizlenirken, Defne parkın kenarındaki tezgâhında oyuncaklar satan yaşlı teyze Ayşe Nine'yi gördü. Ayşe Nine’nin rengârenk balonları vardı. Defne büyük bir heyecanla \"Ah, ne güzel balonlar!\" dedi. \n\nDefne, annesinden izin alarak bir balon satın alabileceğini düşündü. Ama annesine yalan söyleyerek, \"Balonumu rüzgar uçurdu, bu yüzden bir tane daha almalıyım\" dedi.\n\nO an, mavi balonu sallandı ve biraz daha şişkin oldu. Defne içten içe bir şeyin yanlış olduğunu hissetti ama yine de arkadaşlarına katıldı. \"Bilin bakalım ne oldu? Büyülü bir balonum var!\" diyerek yalanını devam ettirdi.\n\nSonra, Ayşe Nine'nin büyülü sesi duyuldu: \"Sevgili kızım, yalan söylemek balonu büyütür ama gerçeği sıkı tutarsa balon ışıldar,\" dedi. Defne, mavi balonunun neden bu kadar kocaman olduğunu anladı.\n\nİçini bir huzursuzluk kapladı, ama cesaretini toplayarak annesinin yanına gitti ve gerçeği anlattı. \"Anne, balonumu kaybetmemiştim. Yalan söyledim,\" dedi. Annesi gülümsedi ve Defne'yi sıkıca kucakladı. \"Balonumuz gerçeği gösterecek,\" diye hatırlattı annesi yumuşak bir sesle.\n\nDefne, yatma zamanı geldiğinde mavi balonunu pencereye astı. Artık ışıldamakta olan mavi balonuna baktı. \"Gerçeği seçtiğim için çok mutluyum,\" diye fısıldadı kendine. Ve balonu hafifçe parıldarken, Defne yavaşça uykuya daldı...\n\nGece masal gibi sakince belirdi... ve gökyüzünde yıldızları uyandırdı.",
+  "cover_image_url": null,
+  "audio_url": null,
+  "is_favorite": false,
+  "created_at": "2026-04-04T09:16:15.154703+00:00",
+  "generation_origin": "sifirdan",
+  "title": "Gerçekçi Balonlar",
+  "preference_snapshot": {
+    "main_purpose": "Supporting Bedtime Transition",
+    "concept_value": "Honesty",
+    "foreign_words": "none",
+    "favorites": [],
+    "perspective": "third_person",
+    "length": "short",
+    "story_setting": "city"
+  },
+  "diagnostic_id": "0c118357",
+  "static_file_stem": "20260404-091615-c4e8d6d8-1d09-45d4-aae8-0b9e89ec9231",
+  "story_text_url": "http://127.0.0.1:8083/story-text/20260404-091615-c4e8d6d8-1d09-45d4-aae8-0b9e89ec9231.txt",
+  "story_text_filename": "20260404-091615-c4e8d6d8-1d09-45d4-aae8-0b9e89ec9231.txt",
+  "prompt_filename": "20260404-091615-c4e8d6d8-1d09-45d4-aae8-0b9e89ec9231.json",
+  "media_status": "ready",
+  "cover_image_filename": "20260404-091615-c4e8d6d8-1d09-45d4-aae8-0b9e89ec9231.jpg",
+  "audio_filename": "20260404-091615-c4e8d6d8-1d09-45d4-aae8-0b9e89ec9231.mp3",
+  "cover_image_remote_url": "https://v3b.fal.media/files/b/0a94e249/58jZN1alsDJcUyN15fa3y.jpg",
+  "audio_timeline": [
+    {
+      "text": "Bir zamanlar, büyük bir şehirde yaşayan küçük bir çocuk vardı.",
+      "startMs": 0,
+      "endMs": 6458,
+      "index": 0
+    },
+    {
+      "text": "Adı Defne'ydi.",
+      "startMs": 6458,
+      "endMs": 7855,
+      "index": 1
+    },
+    {
+      "text": "Defne, ailesiyle birlikte yüksek binaların arasında, parkın yakınlarında oturuyordu.",
+      "startMs": 7855,
+      "endMs": 13785,
+      "index": 2
+    },
+    {
+      "text": "Her sabah, parkın renkli çiçekleri arasından geçerek okula giderdi.",
+      "startMs": 13785,
+      "endMs": 19622,
+      "index": 3
+    },
+    {
+      "text": "Defne, en sevdiği mavi balonu ile oynamayı çok severdi.",
+      "startMs": 19622,
+      "endMs": 25459,
+      "index": 4
+    },
+    {
+      "text": "Mavi balonu ona hep cesaret verirdi.",
+      "startMs": 25459,
+      "endMs": 29340,
+      "index": 5
+    },
+    {
+      "text": "\"Mavi balonum gerçeği gösterecek,\"",
+      "startMs": 29340,
+      "endMs": 32103,
+      "index": 6
+    },
+    {
+      "text": "derdi hep kendine.",
+      "startMs": 32103,
+      "endMs": 34121,
+      "index": 7
+    },
+    {
+      "text": "Bir gün okuldan dönerken, Defne arkadaşlarıyla saklambaç oynamaya karar verdi.",
+      "startMs": 34121,
+      "endMs": 40579,
+      "index": 8
+    },
+    {
+      "text": "Arkadaşlarıyla birlikte gizlenirken, Defne parkın kenarındaki tezgâhında oyuncaklar satan yaşlı teyze Ayşe Nine'yi gördü.",
+      "startMs": 40579,
+      "endMs": 49521,
+      "index": 9
+    },
+    {
+      "text": "Ayşe Nine’nin rengârenk balonları vardı.",
+      "startMs": 49521,
+      "endMs": 52781,
+      "index": 10
+    },
+    {
+      "text": "Defne büyük bir heyecanla \"Ah, ne güzel balonlar!\"",
+      "startMs": 52781,
+      "endMs": 58183,
+      "index": 11
+    },
+    {
+      "text": "dedi.",
+      "startMs": 58183,
+      "endMs": 58959,
+      "index": 12
+    },
+    {
+      "text": "Defne, annesinden izin alarak bir balon satın alabileceğini düşündü.",
+      "startMs": 58959,
+      "endMs": 64796,
+      "index": 13
+    },
+    {
+      "text": "Ama annesine yalan söyleyerek, \"Balonumu rüzgar uçurdu, bu yüzden bir tane daha almalıyım\"",
+      "startMs": 64796,
+      "endMs": 73241,
+      "index": 14
+    },
+    {
+      "text": "dedi.",
+      "startMs": 73241,
+      "endMs": 74017,
+      "index": 15
+    },
+    {
+      "text": "O an, mavi balonu sallandı ve biraz daha şişkin oldu.",
+      "startMs": 74017,
+      "endMs": 80475,
+      "index": 16
+    },
+    {
+      "text": "Defne içten içe bir şeyin yanlış olduğunu hissetti ama yine de arkadaşlarına katıldı.",
+      "startMs": 80475,
+      "endMs": 88703,
+      "index": 17
+    },
+    {
+      "text": "\"Bilin bakalım ne oldu?",
+      "startMs": 88703,
+      "endMs": 91528,
+      "index": 18
+    },
+    {
+      "text": "Büyülü bir balonum var!\"",
+      "startMs": 91528,
+      "endMs": 94353,
+      "index": 19
+    },
+    {
+      "text": "diyerek yalanını devam ettirdi.",
+      "startMs": 94353,
+      "endMs": 96992,
+      "index": 20
+    },
+    {
+      "text": "Sonra, Ayşe Nine'nin büyülü sesi duyuldu: \"Sevgili kızım, yalan söylemek balonu büyütür ama gerçeği sıkı tutarsa balon ışıldar,\"",
+      "startMs": 96992,
+      "endMs": 108697,
+      "index": 21
+    },
+    {
+      "text": "dedi.",
+      "startMs": 108697,
+      "endMs": 109473,
+      "index": 22
+    },
+    {
+      "text": "Defne, mavi balonunun neden bu kadar kocaman olduğunu anladı.",
+      "startMs": 109473,
+      "endMs": 115310,
+      "index": 23
+    },
+    {
+      "text": "İçini bir huzursuzluk kapladı, ama cesaretini toplayarak annesinin yanına gitti ve gerçeği anlattı.",
+      "startMs": 115310,
+      "endMs": 123631,
+      "index": 24
+    },
+    {
+      "text": "\"Anne, balonumu kaybetmemiştim.",
+      "startMs": 123631,
+      "endMs": 125928,
+      "index": 25
+    },
+    {
+      "text": "Yalan söyledim,\"",
+      "startMs": 125928,
+      "endMs": 127449,
+      "index": 26
+    },
+    {
+      "text": "dedi.",
+      "startMs": 127449,
+      "endMs": 128225,
+      "index": 27
+    },
+    {
+      "text": "Annesi gülümsedi ve Defne'yi sıkıca kucakladı.",
+      "startMs": 128225,
+      "endMs": 132106,
+      "index": 28
+    },
+    {
+      "text": "\"Balonumuz gerçeği gösterecek,\"",
+      "startMs": 132106,
+      "endMs": 134248,
+      "index": 29
+    },
+    {
+      "text": "diye hatırlattı annesi yumuşak bir sesle.",
+      "startMs": 134248,
+      "endMs": 138129,
+      "index": 30
+    },
+    {
+      "text": "Defne, yatma zamanı geldiğinde mavi balonunu pencereye astı.",
+      "startMs": 138129,
+      "endMs": 143345,
+      "index": 31
+    },
+    {
+      "text": "Artık ışıldamakta olan mavi balonuna baktı.",
+      "startMs": 143345,
+      "endMs": 147226,
+      "index": 32
+    },
+    {
+      "text": "\"Gerçeği seçtiğim için çok mutluyum,\"",
+      "startMs": 147226,
+      "endMs": 150610,
+      "index": 33
+    },
+    {
+      "text": "diye fısıldadı kendine.",
+      "startMs": 150610,
+      "endMs": 152628,
+      "index": 34
+    },
+    {
+      "text": "Ve balonu hafifçe parıldarken, Defne yavaşça uykuya daldı...",
+      "startMs": 152628,
+      "endMs": 158465,
+      "index": 35
+    },
+    {
+      "text": "Gece masal gibi sakince belirdi...",
+      "startMs": 158465,
+      "endMs": 162346,
+      "index": 36
+    },
+    {
+      "text": "ve gökyüzünde yıldızları uyandırdı.",
+      "startMs": 162346,
+      "endMs": 165000,
+      "index": 37
+    }
+  ],
+  "audio_duration_ms": 165000
+}

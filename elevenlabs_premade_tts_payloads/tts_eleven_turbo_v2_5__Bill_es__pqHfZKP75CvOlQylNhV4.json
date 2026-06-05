@@ -1,0 +1,12 @@
+{
+  "text": "Había una vez un conejito que saltó al bosque. Las hojas susurraban y los pájaros cantaban suavemente. \"¡Qué maravilloso es esto!\" susurró el conejito. Entonces vio una luz brillante…",
+  "language_code": "es",
+  "model_id": "eleven_turbo_v2_5",
+  "voice_settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.75,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 0.92
+  }
+}

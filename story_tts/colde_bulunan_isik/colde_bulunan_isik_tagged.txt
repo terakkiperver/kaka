@@ -1,0 +1,83 @@
+[warmly] Çölde Bulunan Işık.
+
+[calm] Kavurucu bir çöl gecesiydi. Çölfaresi kumların arasında tohum arıyordu.
+
+[thoughtful] Bir yerlerde, kumun altında, tohumlar vardı. Ve onları bulmak için çölfaresinin kazması gerekiyordu.
+
+[playfully] HOPP!
+
+[curious] Ve tekrar . . .
+
+Tekrar . . .
+
+[puzzled] Bulduğu şey tohuma benzemiyordu.
+
+[curious] Peki ama bu neydi?
+
+[calm] Kimse bu tuhaf şeyin ne olduğunu bilmiyordu. Akrep, "Bence bu bir fener," dedi.
+
+[gentle] Çölfaresi minik patisiyle fenerin üstündeki düğmeye hafifçe bastı.
+
+[surprised] KLİK!
+
+[excited] "Kutu ışık saçıyor!" diye çığlık attı akrep şaşkınlıkla.
+
+[wonder] Çevredeki bütün canlılar fenerin etrafına toplandı. Karanlıkta bir anda altın sarısı bir ışık parlamıştı.
+
+[delighted] Çöl tilkisi kulaklarını dikti, kertenkele gözlerini kırpıştırdı, baykuş kanatlarını açtı.
+
+[warmly] Bu, çok büyüleyiciydi. Herkes kendini çok özel hissetmeye başlamıştı.
+
+[calm] Her gece feneri yakmaya başladılar.
+
+[softly] Bazen ışık uzun gölgeler yarattı.
+
+[gentle] Bazen kumda dans eden desenler çizdi.
+
+[excited] Bazen de ışığın etrafında HALKA OLUP DÖNMEK istediler!
+
+[calm] Ve her gece fenerin ışığı çölü aydınlattı.
+
+[sad] Ta ki bir gece fener sönene kadar.
+
+[worried] Hayvanlar feneri dürttüler.
+
+[frustrated] Çölfaresi feneri kuma gömmeyi . . . ve sonra kazıp çıkarmayı denedi.
+
+[gentle] Belki de fener çok ısınmıştı. Çölfaresi onu serinletmeye çalıştı.
+
+[frustrated] Çölfaresi feneri tekrar kuma gömmeyi . . . ve sonra kazıp çıkarmayı denedi.
+
+[sad] Ancak hiçbir şey fenerin tekrar yanmasını sağlayamadı.
+
+[curious] Derken bir şey oldu.
+
+[wonder] Çölfaresi başını kaldırdı. Gökyüzünde bir şey parlıyordu . . .
+
+[amazed] Bir yıldız. Sonra bir tane daha. Sonra binlercesi . . .
+
+[joyful] Çölfaresinin gözleri kocaman açıldı. Kuyruğu havaya kalktı.
+
+[playfully] Bir patisi yukarı uzandı, sonra diğer patisi . . .
+
+[warmly] Çölfaresinin bütün vücudu, gökyüzündeki yıldızların parıltısıyla canlandı.
+
+[calm] Ardından bütün hayvanlar gökyüzüne baktılar.
+
+[softly] Ayın gümüş ışığını . . .
+
+[softly] Çöl rüzgârının ıslık çalışını . . .
+
+[softly] Kumun gece serinliğindeki yumuşaklığını . . .
+
+[softly] Uzaktan gelen bir çakalın sesini . . .
+
+[thoughtful] Hayvanlar etraflarındaki her şeye dikkat etmeye başladılar.
+
+[gentle] Kaktüs çiçeklerinin gece açan kokusuna, kayan yıldızlara . . .
+
+[wonder] . . . muhteşem gökyüzüne . . .
+
+[peaceful] Ve o geceden sonra her gece, hayvanlar yuvalarına çekilip başlarını kaldırdıklarında, yıldızların ışığıyla huzura erdiler.
+
+[happy] Bu, harikaydı.
