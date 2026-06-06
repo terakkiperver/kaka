@@ -44,6 +44,8 @@ interface HomeTourState {
   skip: () => void;
   /** Finish the tour and persist the seen flag. */
   complete: () => void;
+  /** Dev / QA: clear seen flag and reset state so the tour can run again. */
+  resetForRetry: () => void;
 }
 
 const EMPTY_TARGETS: Record<TourTargetKey, TourRect | null> = {
@@ -72,19 +74,21 @@ export const useHomeTourStore = create<HomeTourState>((set, get) => ({
   },
 
   maybeBegin: async () => {
-    if (get().status !== 'idle') return;
+    if (get().status === 'active') return;
+
+    let seen = false;
     try {
-      const seen = await AsyncStorage.getItem(HOME_TOUR_STORAGE_KEY);
-      if (seen) {
-        set({ status: 'done' });
-        return;
-      }
+      seen = !!(await AsyncStorage.getItem(HOME_TOUR_STORAGE_KEY));
     } catch {
       // if storage fails, fall through and show the tour
     }
-    if (get().status === 'idle') {
-      set({ status: 'active', stepIndex: 0 });
+
+    if (seen) {
+      set({ status: 'done' });
+      return;
     }
+
+    set({ status: 'active', stepIndex: 0 });
   },
 
   next: () => {
@@ -104,5 +108,10 @@ export const useHomeTourStore = create<HomeTourState>((set, get) => ({
   complete: () => {
     set({ status: 'done' });
     void persistSeen();
+  },
+
+  resetForRetry: () => {
+    set({ status: 'idle', stepIndex: 0, targets: { ...EMPTY_TARGETS } });
+    void AsyncStorage.removeItem(HOME_TOUR_STORAGE_KEY);
   },
 }));

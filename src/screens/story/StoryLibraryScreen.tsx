@@ -34,6 +34,11 @@ import {
 import BottomSheetModal from '../../components/ui/BottomSheetModal';
 import NeoBrutalConfirmModal from '../../components/ui/NeoBrutalConfirmModal';
 import NeoBrutalCircleActionButton from '../../components/ui/NeoBrutalCircleActionButton';
+import {
+  useLibraryTourStore,
+  LibraryTourTargetKey,
+  TourRect,
+} from '../../store/libraryTourStore';
 
 function libraryCoverSource(story: Story): ImageSourcePropType | null {
   const bundled = readyStoryCoverSource(story.story_id);
@@ -263,6 +268,26 @@ export default function StoryLibraryScreen() {
       if (next) setLibrarySource(next);
     }, [route.params?.initialSource]),
   );
+
+  /** Measure library tour targets, then start the first-visit tour once. */
+  useFocusEffect(
+    useCallback(() => {
+      const measure = (key: LibraryTourTargetKey, node: View | null) => {
+        node?.measureInWindow((x, y, width, height) => {
+          if (width > 0 && height > 0) {
+            registerTourTarget(key, { x, y, width, height } as TourRect);
+          }
+        });
+      };
+      const id = setTimeout(() => {
+        measure('sourceToggle', sourceToggleRef.current);
+        measure('favoritesFilter', favoritesFilterRef.current);
+        measure('favoriteButton', cardFavoriteRef.current);
+        void maybeBeginLibraryTour();
+      }, 600);
+      return () => clearTimeout(id);
+    }, [registerTourTarget, maybeBeginLibraryTour]),
+  );
   const [filterCreated, setFilterCreated] = useState<'all' | 'favorite'>('all');
   const [filterReady, setFilterReady] = useState<'all' | 'favorite'>('all');
   const [selectedProfile, setSelectedProfile] = useState<string | undefined>(undefined);
@@ -274,6 +299,12 @@ export default function StoryLibraryScreen() {
   const [pendingDelete, setPendingDelete] = useState<{ storyId: string; title: string } | null>(
     null
   );
+
+  const registerTourTarget = useLibraryTourStore((s) => s.registerTarget);
+  const maybeBeginLibraryTour = useLibraryTourStore((s) => s.maybeBegin);
+  const sourceToggleRef = useRef<View>(null);
+  const favoritesFilterRef = useRef<View>(null);
+  const cardFavoriteRef = useRef<View>(null);
 
   const filter = librarySource === 'created' ? filterCreated : filterReady;
 
@@ -430,7 +461,7 @@ export default function StoryLibraryScreen() {
     readyFavorites,
   ]);
 
-  const renderStory = ({ item }: { item: Story }) => {
+  const renderStory = ({ item, index }: { item: Story; index: number }) => {
     const isMock = item.story_id.startsWith('mock-story-');
     const isReadyStory = item.story_id.startsWith('ready-');
     const isPlayableReady = isReadyStory && isBundledReadyStory(item.story_id);
@@ -507,13 +538,19 @@ export default function StoryLibraryScreen() {
                 }}
                 style={styles.actionBtn}
               />
-              <TouchableOpacity
-                onPress={() => handleToggleFavoriteLocal(item)}
-                activeOpacity={0.8}
+              <View
+                ref={index === 0 ? cardFavoriteRef : undefined}
+                collapsable={false}
                 style={styles.actionBtn}
               >
-                <FavoriteIcon filled={isStoryFavorite(item)} />
-              </TouchableOpacity>
+                <TouchableOpacity
+                  onPress={() => handleToggleFavoriteLocal(item)}
+                  activeOpacity={0.8}
+                  hitSlop={4}
+                >
+                  <FavoriteIcon filled={isStoryFavorite(item)} />
+                </TouchableOpacity>
+              </View>
               {!isReadyStory ? (
                 <TouchableOpacity
                   onPress={() => handleRequestDeleteStory(item.story_id, title)}
@@ -586,6 +623,7 @@ export default function StoryLibraryScreen() {
         <LibrarySourceToggle
           value={librarySource}
           onChange={setLibrarySource}
+          toggleRef={sourceToggleRef}
           sectionTitle={
             librarySource === 'created'
               ? t('storyLibrary.sectionTitleCreated')
@@ -597,16 +635,25 @@ export default function StoryLibraryScreen() {
 
         {/* Filter bar — AnimatedPillButton */}
         <View style={styles.filterRow}>
-          {FILTERS.map((f) => (
-            <AnimatedPillButton
-              key={f.key}
-              label={f.label}
-              selected={filter === f.key}
-              onPress={() => handleFilterPress(f.key as 'all' | 'favorite')}
-              shadowSide="left"
-              textStyle={styles.libraryFilterText}
-            />
-          ))}
+          {FILTERS.map((f) => {
+            const pill = (
+              <AnimatedPillButton
+                label={f.label}
+                selected={filter === f.key}
+                onPress={() => handleFilterPress(f.key as 'all' | 'favorite')}
+                shadowSide="left"
+                textStyle={styles.libraryFilterText}
+              />
+            );
+            if (f.key === 'favorite') {
+              return (
+                <View key={f.key} ref={favoritesFilterRef} collapsable={false}>
+                  {pill}
+                </View>
+              );
+            }
+            return <React.Fragment key={f.key}>{pill}</React.Fragment>;
+          })}
         </View>
 
         <View style={styles.listWrap}>

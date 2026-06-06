@@ -69,7 +69,7 @@ import {
   ensureGrokTtsStream,
   getActiveGrokTtsStream,
   GROK_STREAM_BYTES_PER_SECOND,
-  grokStreamPreviewSeconds,
+  grokStreamPlayStartSeconds,
   grokStreamPreviewThresholdBytes,
   invokeGenerateAudioLowFallback,
   subscribeGrokTtsStreamProgress,
@@ -111,6 +111,23 @@ function isSubstantialRemoteNarration(
   const durationMs = s.audio_duration_ms ?? 0;
   if (durationMs <= 0) return true;
   return durationMs > previewBufferSeconds * 1000 + 3000;
+}
+
+/** When server narration is archived, prefer signed `audio_url` over a stale WS preview file. */
+function isRemoteNarrationHandoffReady(
+  s: {
+    audio_url?: string | null;
+    audio_timeline?: unknown[] | null;
+    audio_duration_ms?: number | null;
+    media_status?: string;
+  },
+  previewBufferSeconds: number,
+  streamActive: boolean,
+): boolean {
+  if (!s.audio_url?.trim() || !(s.audio_timeline?.length ?? 0)) return false;
+  if (!streamActive) return true;
+  if (s.media_status === 'ready') return true;
+  return isSubstantialRemoteNarration(s, previewBufferSeconds);
 }
 
 function AudioGeneratingBanner({ message, style }: { message: string; style?: object }) {
@@ -432,6 +449,25 @@ export default function StoryReaderScreen() {
   const [loading, setLoading] = useState(!params.story);
   const [showLandscapePlayer, setShowLandscapePlayer] = useState(false);
   const [coverDecodeFailed, setCoverDecodeFailed] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [currentTime, setCurrentTime] = useState(0);
+  const [duration, setDuration] = useState(0);
+  const [isAudioReady, setIsAudioReady] = useState(false);
+  /** Partial MP3 on disk while WS stream is in flight (before signed `audio_url`). */
+  const [streamingPlaybackUri, setStreamingPlaybackUri] = useState<string | null>(null);
+  const [streamTtsInputChars, setStreamTtsInputChars] = useState<number | undefined>();
+  const [streamPreviewBufferSeconds, setStreamPreviewBufferSeconds] = useState(30);
+  /** True once playback uses the full stream cache or signed remote audio (enables sentence sync). */
+  const [streamFullPlaybackActive, setStreamFullPlaybackActive] = useState(false);
+  /** Preview snapshot ended (~30/45/60s); waiting for archived full MP3 on storage. */
+  const [isWaitingForStreamTail, setIsWaitingForStreamTail] = useState(false);
+  const isWaitingForStreamTailRef = useRef(false);
+  const [isSeeking, setIsSeeking] = useState(false);
+  /** Arka plan (mother) stem — `music_cue_plan` varken; kapalıyken snapshot master 0. */
+  const [backgroundMusicEnabled, setBackgroundMusicEnabled] = useState(true);
+  const [isIntroDelayActive, setIsIntroDelayActive] = useState(false);
+  /** Batch TTS fallback invoked — show generating banner instead of WS buffer banner. */
+  const [batchAudioFallbackActive, setBatchAudioFallbackActive] = useState(false);
   const soundRef = useRef<Audio.Sound | null>(null);
   const motherEngineRef = useRef<MotherTrackEngine | null>(null);
   const musicStemsLoadedRef = useRef(false);
@@ -449,6 +485,8 @@ export default function StoryReaderScreen() {
   const isStreamPreviewPlaybackRef = useRef(false);
   const streamingPlaybackUriRef = useRef<string | null>(null);
   const streamPreviewStartedRef = useRef(false);
+  /** Latest WS byte count — used to detect stalled streams after `ready`. */
+  const streamBytesReceivedRef = useRef(0);
   /** Avoid duplicate WS opens + batch fallback when preview is active but stream handle is gone. */
   const fallbackKickRef = useRef(false);
   /** True after WS full MP3 replaced the tiered preview snapshot on disk. */
@@ -460,6 +498,7 @@ export default function StoryReaderScreen() {
   const fullAudioTimingDoneRef = useRef(false);
   /** Bumped on setupAudio effect cleanup so stale status callbacks stop; re-bound on skip path. */
   const narrationPlaybackListenerEpochRef = useRef(0);
+  const narrationSetupInFlightRef = useRef(false);
 
   const noteProductionMediaTimings = useCallback((s: { story_id: string; cover_image_url?: string | null; audio_url?: string | null; audio_skipped?: boolean }) => {
     if (s.cover_image_url?.trim() && !imageTimingDoneRef.current) {
@@ -477,7 +516,15 @@ export default function StoryReaderScreen() {
   const applyArchivedNarrationFromServer = useCallback(
     async (targetStoryId: string) => {
       const latest = await fetchStory(targetStoryId);
-      if (!isSubstantialRemoteNarration(latest ?? {}, streamPreviewBufferSecondsRef.current)) {
+      if (!latest) return false;
+      const streamActive = Boolean(streamingPlaybackUriRef.current);
+      if (
+        !isRemoteNarrationHandoffReady(
+          latest,
+          streamPreviewBufferSecondsRef.current,
+          streamActive,
+        )
+      ) {
         return false;
       }
       noteProductionMediaTimings(latest);
@@ -507,29 +554,40 @@ export default function StoryReaderScreen() {
     },
     [fetchStory, noteProductionMediaTimings],
   );
+  const storyRef = useRef(story);
+  storyRef.current = story;
   const storyAudioUrlRef = useRef<string | null | undefined>(story?.audio_url);
   storyAudioUrlRef.current = story?.audio_url;
 
   useEffect(() => {
     autoPlayedStreamRef.current = false;
     streamPreviewStartedRef.current = false;
+    streamBytesReceivedRef.current = 0;
     fallbackKickRef.current = false;
     streamFullCacheReloadedRef.current = false;
     imageTimingDoneRef.current = false;
     fullAudioTimingDoneRef.current = false;
     narrationSetupKeyRef.current = null;
     setStreamTtsInputChars(undefined);
-    setStreamPreviewBufferSeconds(60);
+    setStreamPreviewBufferSeconds(30);
     setStreamFullPlaybackActive(false);
     setIsWaitingForStreamTail(false);
+    setBatchAudioFallbackActive(false);
   }, [story?.story_id]);
 
   const narrationSetupKey = useMemo(() => {
     if (!story?.story_id) return null;
+    const streamActive = Boolean(streamingPlaybackUri);
+    if (
+      story.audio_url &&
+      isRemoteNarrationHandoffReady(story, streamPreviewBufferSeconds, streamActive)
+    ) {
+      return `${story.story_id}:remote`;
+    }
     if (streamingPlaybackUri) return `${story.story_id}:stream`;
     if (story.audio_url) return `${story.story_id}:remote`;
     return null;
-  }, [story?.story_id, story?.audio_url, streamingPlaybackUri]);
+  }, [story, streamingPlaybackUri, streamPreviewBufferSeconds]);
 
   const isNarrationFinalized = Boolean(story?.audio_url && !streamingPlaybackUri);
   const narrationTextSyncEnabled = isNarrationFinalized || streamFullPlaybackActive;
@@ -577,24 +635,6 @@ export default function StoryReaderScreen() {
       };
     }, [])
   );
-
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [currentTime, setCurrentTime] = useState(0);
-  const [duration, setDuration] = useState(0);
-  const [isAudioReady, setIsAudioReady] = useState(false);
-  /** Partial MP3 on disk while WS stream is in flight (before signed `audio_url`). */
-  const [streamingPlaybackUri, setStreamingPlaybackUri] = useState<string | null>(null);
-  const [streamTtsInputChars, setStreamTtsInputChars] = useState<number | undefined>();
-  const [streamPreviewBufferSeconds, setStreamPreviewBufferSeconds] = useState(60);
-  /** True once playback uses the full stream cache or signed remote audio (enables sentence sync). */
-  const [streamFullPlaybackActive, setStreamFullPlaybackActive] = useState(false);
-  /** Preview snapshot ended (~30/45/60s); waiting for archived full MP3 on storage. */
-  const [isWaitingForStreamTail, setIsWaitingForStreamTail] = useState(false);
-  const isWaitingForStreamTailRef = useRef(false);
-  const [isSeeking, setIsSeeking] = useState(false);
-  /** Arka plan (mother) stem — `music_cue_plan` varken; kapalıyken snapshot master 0. */
-  const [backgroundMusicEnabled, setBackgroundMusicEnabled] = useState(true);
-  const [isIntroDelayActive, setIsIntroDelayActive] = useState(false);
 
   const scrollViewRef = useRef<ScrollView>(null);
   const sentenceYPositions = useRef<Map<number, number>>(new Map());
@@ -724,6 +764,9 @@ export default function StoryReaderScreen() {
         });
       } else {
         setStory(hydrated);
+        // #region agent log
+        if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H1-H3-H7',location:'storyFromParams',storyId:hydrated.story_id,audio_url:!!hydrated.audio_url,audio_skipped:hydrated.audio_skipped,media_status:hydrated.media_status,audio_duration_ms:hydrated.audio_duration_ms,grokWs:features.grokTtsWebSocketEnabled}));
+        // #endregion
       }
       setLoading(false);
       return;
@@ -778,15 +821,28 @@ export default function StoryReaderScreen() {
       if (hasTimedOut()) {
         stopped = true;
         clearInterval(interval);
+        if (
+          !fallbackKickRef.current &&
+          !storyAudioUrlRef.current?.trim() &&
+          !streamingPlaybackUriRef.current
+        ) {
+          fallbackKickRef.current = true;
+          setBatchAudioFallbackActive(true);
+          // #region agent log
+          if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H8',location:'pollTimeoutFallback',storyId:story.story_id,attempts}));
+          // #endregion
+          void invokeGenerateAudioLowFallback(story.story_id);
+        }
         return;
       }
       attempts += 1;
       fetchStory(story.story_id).then((latest) => {
         if (stopped || !latest) return;
         noteProductionMediaTimings(latest);
-        const remoteNarrationReady = isSubstantialRemoteNarration(
+        const remoteNarrationReady = isRemoteNarrationHandoffReady(
           latest,
           streamPreviewBufferSecondsRef.current,
+          Boolean(streamingPlaybackUriRef.current),
         );
         if (remoteNarrationReady && streamingPlaybackUriRef.current) {
           void applyArchivedNarrationFromServer(story.story_id);
@@ -823,6 +879,81 @@ export default function StoryReaderScreen() {
     applyArchivedNarrationFromServer,
   ]);
 
+  /** WS stalled or never became playable — kick batch fallback. */
+  useEffect(() => {
+    if (!features.grokTtsWebSocketEnabled) return;
+    if (!story?.story_id || story.audio_skipped) return;
+    if (streamingPlaybackUri || story.audio_url?.trim()) return;
+
+    const storyId = story.story_id;
+    const kickFallback = (reason: string, delayMs: number) =>
+      setTimeout(() => {
+        if (streamingPlaybackUriRef.current || storyAudioUrlRef.current?.trim() || fallbackKickRef.current) {
+          return;
+        }
+        fallbackKickRef.current = true;
+        setBatchAudioFallbackActive(true);
+        // #region agent log
+        if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H3-H8',location:'previewStallTimeout',storyId,reason,bytesReceived:streamBytesReceivedRef.current,streamTtsInputChars,delayMs}));
+        // #endregion
+        void invokeGenerateAudioLowFallback(storyId).then((res) => {
+          if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H8',location:'batchFallbackResult',storyId,ok:res.ok,error:res.error}));
+        });
+      }, delayMs);
+
+    // #region agent log
+    if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H8',location:'stallEffect:scheduled',storyId,streamTtsInputChars}));
+    // #endregion
+    const timers =
+      streamTtsInputChars == null
+        ? [kickFallback('ws_never_ready', 8_000)]
+        : [
+            kickFallback('no_bytes_after_ready', 8_000),
+            kickFallback('preview_never_started', 30_000),
+          ];
+
+    return () => {
+      timers.forEach(clearTimeout);
+    };
+  }, [
+    story?.story_id,
+    story?.audio_skipped,
+    story?.audio_url,
+    streamingPlaybackUri,
+    streamTtsInputChars,
+  ]);
+
+  /** Reader opened without narration — kick batch TTS in parallel with WS (WS often stalls). */
+  useEffect(() => {
+    if (!features.grokTtsWebSocketEnabled) return;
+    if (!story?.story_id || story.audio_skipped) return;
+    if (isBundledReadyStory(story.story_id)) return;
+    if (story.audio_url?.trim() || streamingPlaybackUri) return;
+    if (isStoryNarrationFishClone(story)) return;
+
+    const storyId = story.story_id;
+    const timer = setTimeout(() => {
+      if (fallbackKickRef.current || storyAudioUrlRef.current?.trim() || streamingPlaybackUriRef.current) {
+        return;
+      }
+      fallbackKickRef.current = true;
+      setBatchAudioFallbackActive(true);
+      // #region agent log
+      if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H8',location:'readerWatchdog:kick',storyId}));
+      // #endregion
+      void invokeGenerateAudioLowFallback(storyId).then((res) => {
+        if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H8',location:'batchFallbackResult',storyId,reason:'reader_watchdog',ok:res.ok,error:res.error}));
+      });
+    }, 4_000);
+
+    return () => clearTimeout(timer);
+  }, [
+    story?.story_id,
+    story?.audio_skipped,
+    story?.audio_url,
+    streamingPlaybackUri,
+  ]);
+
   // WebSocket TTS: attach to in-flight stream, flush partial MP3 for early play, then
   // swap to signed `audio_url` after archive.
   useEffect(() => {
@@ -838,16 +969,27 @@ export default function StoryReaderScreen() {
 
     const onStreamProgress = (p: GrokTtsStreamProgress) => {
       if (cancelled) return;
+      if (p.bytesReceived != null) {
+        streamBytesReceivedRef.current = p.bytesReceived;
+      }
       if (p.ttsInputChars != null) {
         setStreamTtsInputChars(p.ttsInputChars);
-        const sec = grokStreamPreviewSeconds(p.ttsInputChars);
-        if (sec != null) setStreamPreviewBufferSeconds(sec);
+        setStreamPreviewBufferSeconds(grokStreamPlayStartSeconds(p.ttsInputChars));
       }
-      if (p.previewBufferSeconds != null) setStreamPreviewBufferSeconds(p.previewBufferSeconds);
+      if (p.playStartBufferSeconds != null) {
+        setStreamPreviewBufferSeconds(p.playStartBufferSeconds);
+      } else if (p.previewBufferSeconds != null) {
+        setStreamPreviewBufferSeconds(
+          Math.min(p.previewBufferSeconds, grokStreamPlayStartSeconds(p.ttsInputChars)),
+        );
+      }
       if (p.canPlay && p.cachedFileUri && p.previewEligible && !streamPreviewStartedRef.current) {
         streamPreviewStartedRef.current = true;
         streamingPlaybackUriRef.current = p.cachedFileUri;
         setStreamingPlaybackUri(p.cachedFileUri);
+        // #region agent log
+        if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H3',location:'onStreamProgress',storyId,bytesReceived:p.bytesReceived,previewEligible:p.previewEligible}));
+        // #endregion
       }
       if (
         p.fullStreamCached &&
@@ -866,12 +1008,16 @@ export default function StoryReaderScreen() {
     const kickBatchFallback = (reason: string) => {
       if (fallbackKickRef.current) return;
       fallbackKickRef.current = true;
-      void invokeGenerateAudioLowFallback(storyId).catch((fallbackErr) => {
-        if (__DEV__) console.warn('[StoryReader] fallback failed', fallbackErr);
+      setBatchAudioFallbackActive(true);
+      void invokeGenerateAudioLowFallback(storyId).then((res) => {
+        if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H8',location:'batchFallbackResult',storyId,reason,ok:res.ok,error:res.error}));
       });
     };
 
     const existing = getActiveGrokTtsStream(storyId);
+    // #region agent log
+    if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H3-H9',location:'wsEffect:start',storyId,hasExisting:!!existing,streamPreviewStarted:streamPreviewStartedRef.current}));
+    // #endregion
     if (!existing && streamPreviewStartedRef.current) {
       kickBatchFallback('preview_active_without_stream_handle');
       return () => {
@@ -1390,6 +1536,16 @@ export default function StoryReaderScreen() {
   );
   reloadStreamNarrationFromCacheRef.current = reloadStreamNarrationFromCache;
 
+  const attachNarrationPlaybackListenerRef = useRef(attachNarrationPlaybackListener);
+  attachNarrationPlaybackListenerRef.current = attachNarrationPlaybackListener;
+  const syncPlaybackUiFromStatusRef = useRef(syncPlaybackUiFromStatus);
+  syncPlaybackUiFromStatusRef.current = syncPlaybackUiFromStatus;
+  const stopAndUnloadMusicRef = useRef(stopAndUnloadMusic);
+  stopAndUnloadMusicRef.current = stopAndUnloadMusic;
+  const startMotherTracksWithNarrationRef = useRef(startMotherTracksWithNarration);
+  startMotherTracksWithNarrationRef.current = startMotherTracksWithNarration;
+  const prevNarrationSetupKeyForEpochRef = useRef<string | null>(null);
+
   useEffect(() => {
     const sub = navigation.addListener('beforeRemove', (e) => {
       const type = (e.data?.action as { type?: string } | undefined)?.type;
@@ -1411,14 +1567,38 @@ export default function StoryReaderScreen() {
   );
 
   useEffect(() => {
+    if (prevNarrationSetupKeyForEpochRef.current !== narrationSetupKey) {
+      narrationPlaybackListenerEpochRef.current += 1;
+      prevNarrationSetupKeyForEpochRef.current = narrationSetupKey;
+    }
     const setupEpoch = narrationPlaybackListenerEpochRef.current;
+    const currentStory = storyRef.current;
 
     const setupAudio = async () => {
-      const streamUri = streamingPlaybackUriRef.current ?? streamingPlaybackUri;
-      const playbackUri = streamUri ?? story?.audio_url ?? null;
+      if (narrationSetupInFlightRef.current) return;
+      narrationSetupInFlightRef.current = true;
+      try {
+      const streamUri = streamingPlaybackUriRef.current;
+      const remoteHandoffReady = currentStory
+        ? isRemoteNarrationHandoffReady(
+            currentStory,
+            streamPreviewBufferSecondsRef.current,
+            Boolean(streamUri),
+          )
+        : false;
+      const playbackUri = remoteHandoffReady
+        ? currentStory?.audio_url ?? null
+        : streamUri ?? currentStory?.audio_url ?? null;
+      if (remoteHandoffReady && streamUri) {
+        streamingPlaybackUriRef.current = null;
+        setStreamFullPlaybackActive(true);
+      }
+      // #region agent log
+      if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H1-H5-H6',location:'setupAudio:entry',storyId:currentStory?.story_id,playbackUri:!!playbackUri,streamUri:!!streamUri,remoteHandoffReady,remoteUrl:!!currentStory?.audio_url,media_status:currentStory?.media_status,narrationSetupKey,prevSetupKey:narrationSetupKeyRef.current,hasSound:!!soundRef.current,autoPlayedStream:autoPlayedStreamRef.current}));
+      // #endregion
       if (!playbackUri) {
         narrationSetupKeyRef.current = null;
-        await stopAndUnloadMusic();
+        await stopAndUnloadMusicRef.current();
         setIsAudioReady(false);
         setIsPlaying(false);
         setCurrentTime(0);
@@ -1431,16 +1611,16 @@ export default function StoryReaderScreen() {
       }
 
       if (narrationSetupKey && narrationSetupKey === narrationSetupKeyRef.current && soundRef.current) {
-        attachNarrationPlaybackListener(soundRef.current);
-        await syncPlaybackUiFromStatus(soundRef.current);
-        if (story?.audio_duration_ms != null && story.audio_duration_ms > 0) {
-          setDuration(story.audio_duration_ms / 1000);
+        attachNarrationPlaybackListenerRef.current(soundRef.current);
+        await syncPlaybackUiFromStatusRef.current(soundRef.current);
+        if (currentStory?.audio_duration_ms != null && currentStory.audio_duration_ms > 0) {
+          setDuration(currentStory.audio_duration_ms / 1000);
         }
         setIsAudioReady(true);
         return;
       }
 
-      const useRemote = Boolean(story?.audio_url && !streamUri);
+      const useRemote = remoteHandoffReady || Boolean(currentStory?.audio_url && !streamUri);
       const switchingFromStreamPreview =
         useRemote && narrationSourceRef.current === 'stream';
       let resumeMs = 0;
@@ -1478,7 +1658,7 @@ export default function StoryReaderScreen() {
 
       try {
         if (!switchingFromStreamPreview) {
-          await stopAndUnloadMusic();
+          await stopAndUnloadMusicRef.current();
           if (!useRemote) {
             introAlreadyPlayedRef.current = false;
           }
@@ -1505,32 +1685,35 @@ export default function StoryReaderScreen() {
           await sound.setPositionAsync(startMs).catch(() => {});
         }
         if (setupEpoch !== narrationPlaybackListenerEpochRef.current) {
+          // #region agent log
+          if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H6',location:'setupAudio:epochAbort',storyId:currentStory?.story_id,setupEpoch,currentEpoch:narrationPlaybackListenerEpochRef.current}));
+          // #endregion
           await sound.unloadAsync().catch(() => {});
           return;
         }
         soundRef.current = sound;
-        attachNarrationPlaybackListener(sound);
+        attachNarrationPlaybackListenerRef.current(sound);
         narrationSourceRef.current = useRemote ? 'remote' : 'stream';
 
         const loaded = await sound.getStatusAsync();
         if (loaded.isLoaded) {
           const durMs =
             loaded.durationMillis ??
-            (story?.audio_duration_ms != null && story.audio_duration_ms > 0
-              ? story.audio_duration_ms
+            (currentStory?.audio_duration_ms != null && currentStory.audio_duration_ms > 0
+              ? currentStory.audio_duration_ms
               : null);
           if (durMs != null && durMs > 0) {
             setDuration(durMs / 1000);
           }
-        } else if (story?.audio_duration_ms != null && story.audio_duration_ms > 0) {
-          setDuration(story.audio_duration_ms / 1000);
+        } else if (currentStory?.audio_duration_ms != null && currentStory.audio_duration_ms > 0) {
+          setDuration(currentStory.audio_duration_ms / 1000);
         }
 
         if (!useRemote && !autoPlayedStreamRef.current) autoPlayedStreamRef.current = true;
 
         if (willResumePlayback) {
           if (!musicStemsLoadedRef.current) {
-            await startMotherTracksWithNarration();
+            await startMotherTracksWithNarrationRef.current();
           } else if (!loaded.isPlaying) {
             await motherEngineRef.current?.resume();
           }
@@ -1545,50 +1728,53 @@ export default function StoryReaderScreen() {
         setCurrentTime(startMs / 1000);
         setIsAudioReady(true);
         narrationSetupKeyRef.current = narrationSetupKey;
+        if (remoteHandoffReady && streamUri) {
+          setStreamingPlaybackUri(null);
+        }
+        setBatchAudioFallbackActive(false);
+        // #region agent log
+        if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H2-H5',location:'setupAudio:success',storyId:currentStory?.story_id,useRemote,willResumePlayback,isPlayingAfter:willResumePlayback,durationMs:loaded.isLoaded?loaded.durationMillis:null,hasSoundAfter:!!soundRef.current,isAudioReadyAfter:true}));
+        // #endregion
         if (useRemote) {
           narrationResumeMsRef.current = 0;
           narrationResumePlayingRef.current = false;
         }
-      } catch {
+      } catch (err) {
+        // #region agent log
+        if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H2',location:'setupAudio:error',storyId:currentStory?.story_id,err:String(err)}));
+        // #endregion
         setIsAudioReady(false);
         await releaseStoryReaderBackgroundPlayback();
+      }
+      } finally {
+        narrationSetupInFlightRef.current = false;
       }
     };
 
     setupAudio().catch(() => {});
-
-    return () => {
-      narrationPlaybackListenerEpochRef.current += 1;
-    };
-  }, [
-    narrationSetupKey,
-    streamingPlaybackUri,
-    story?.audio_url,
-    story?.audio_duration_ms,
-    stopAndUnloadMusic,
-    startMotherTracksWithNarration,
-    handleNarrationFinished,
-    attachNarrationPlaybackListener,
-    syncPlaybackUiFromStatus,
-  ]);
+  }, [narrationSetupKey]);
 
   useEffect(() => {
     return () => {
-      void stopAndUnloadMusic();
+      void stopAndUnloadMusicRef.current();
       if (soundRef.current) {
         soundRef.current.unloadAsync().catch(() => {});
         soundRef.current = null;
       }
       void releaseStoryReaderBackgroundPlayback();
     };
-  }, [stopAndUnloadMusic]);
+  }, []);
 
   const togglePlay = async () => {
     const sound = soundRef.current;
-    if (!sound || !isAudioReady) return;
+    // #region agent log
+    if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H4',location:'togglePlay',storyId:story?.story_id,hasSound:!!sound,isAudioReady,streamingUri:!!streamingPlaybackUri,audioUrl:!!story?.audio_url,isWaitingForStreamTail}));
+    // #endregion
+    if (!sound) return;
     try {
       const status = await sound.getStatusAsync();
       if (!status.isLoaded) return;
+      if (!isAudioReady) setIsAudioReady(true);
       const nativePlaying = status.isPlaying;
       if (nativePlaying) {
         if (introTimerRef.current) {
@@ -1695,6 +1881,7 @@ export default function StoryReaderScreen() {
     !story.audio_url &&
     !streamingPlaybackUri &&
     !isWaitingForStreamTail &&
+    !batchAudioFallbackActive &&
     features.grokTtsWebSocketEnabled &&
     !isStoryNarrationFishClone(story) &&
     story.media_status !== 'failed' &&

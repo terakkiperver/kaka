@@ -41,6 +41,8 @@ import { deleteAllMyData } from '../../lib/supabaseApi';
 import { useStoryStore } from '../../store/storyStore';
 import { useTokenStore } from '../../store/tokenStore';
 import { clearLocalUserData } from '../../utils/clearLocalUserData';
+import { useHomeTourStore } from '../../store/homeTourStore';
+import { useLibraryTourStore } from '../../store/libraryTourStore';
 import i18n, {
   getForeignTargetLanguage,
   getStoryLanguage,
@@ -1132,6 +1134,12 @@ export default function AccountScreen() {
     );
   }, [addTokens, hydrateTokens, t]);
 
+  const handleDevResetTours = useCallback(() => {
+    useHomeTourStore.getState().resetForRetry();
+    useLibraryTourStore.getState().resetForRetry();
+    Alert.alert(t('account.devResetToursTitle'), t('account.devResetToursBody'));
+  }, [t]);
+
   const handleOpenCreateProfileModal = () => {
     setIsEditProfileMode(false);
     setNewChildName('');
@@ -1322,6 +1330,11 @@ export default function AccountScreen() {
                 label={t('account.devAddTokens')}
                 subtitle={t('account.devAddTokensHint')}
                 onPress={() => void handleDevAddTokens()}
+              />
+              <SettingsRow
+                label={t('account.devResetTours')}
+                subtitle={t('account.devResetToursHint')}
+                onPress={handleDevResetTours}
               />
             </NeoCard>
           </>

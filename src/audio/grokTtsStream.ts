@@ -22,6 +22,8 @@ export const GROK_STREAM_MEDIUM_STORY_MAX_TTS_CHARS = 9_000;
 export const GROK_STREAM_PREVIEW_SECONDS_SHORT = 60;
 export const GROK_STREAM_PREVIEW_SECONDS_MEDIUM = 90;
 export const GROK_STREAM_PREVIEW_SECONDS_LONG = 120;
+/** Max seconds of MP3 to buffer before first playback (UX cap; full tier may be longer). */
+export const GROK_STREAM_PLAY_START_MAX_SECONDS = 30;
 
 export interface GrokTtsStreamProgress {
   bytesReceived: number;
@@ -33,6 +35,8 @@ export interface GrokTtsStreamProgress {
   previewEligible?: boolean;
   /** Seconds of audio to buffer before preview playback for this story tier. */
   previewBufferSeconds?: number;
+  /** Seconds of audio buffered before first play (≤ preview tier; capped for UX). */
+  playStartBufferSeconds?: number;
   /** xAI finished streaming; full MP3 flushed to `cachedFileUri` (reload playback). */
   fullStreamCached?: boolean;
 }
@@ -54,6 +58,20 @@ export function grokStreamPreviewThresholdBytes(ttsInputChars?: number): number 
   const seconds = grokStreamPreviewSeconds(ttsInputChars);
   if (seconds == null) return null;
   return seconds * GROK_STREAM_BYTES_PER_SECOND;
+}
+
+/** Bytes required before first playback — capped so the reader does not wait for the full tier. */
+export function grokStreamPlayStartThresholdBytes(ttsInputChars?: number): number {
+  const tierBytes = grokStreamPreviewThresholdBytes(ttsInputChars);
+  const capBytes = GROK_STREAM_PLAY_START_MAX_SECONDS * GROK_STREAM_BYTES_PER_SECOND;
+  if (tierBytes == null) return capBytes;
+  return Math.min(tierBytes, capBytes);
+}
+
+export function grokStreamPlayStartSeconds(ttsInputChars?: number): number {
+  return Math.ceil(
+    grokStreamPlayStartThresholdBytes(ttsInputChars) / GROK_STREAM_BYTES_PER_SECOND,
+  );
 }
 
 export interface GrokTtsStreamResult {
@@ -188,6 +206,7 @@ export function startGrokTtsStream(opts: GrokTtsStreamOptions): GrokTtsStreamHan
   let flushInFlight = false;
   let partialCachePath: string | null = null;
   let previewThresholdBytes: number | null = null;
+  let playStartThresholdBytes: number = GROK_STREAM_PLAY_START_MAX_SECONDS * GROK_STREAM_BYTES_PER_SECOND;
   let ttsInputChars: number | undefined;
   /** After preview file is written we never rewrite it (avoids expo-av reload glitches). */
   let previewSnapshotCommitted = false;
@@ -212,6 +231,9 @@ export function startGrokTtsStream(opts: GrokTtsStreamOptions): GrokTtsStreamHan
       .then(() => {
         if (markCanPlay) {
           markPhaseEnd(storyId, 'stream_preview', { bytesReceived });
+          // #region agent log
+          if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H3',location:'grokStream:canPlay',storyId,bytesReceived,playStartThresholdBytes}));
+          // #endregion
         }
         notify({
           bytesReceived,
@@ -220,6 +242,7 @@ export function startGrokTtsStream(opts: GrokTtsStreamOptions): GrokTtsStreamHan
           ttsInputChars,
           previewEligible: previewThresholdBytes != null,
           previewBufferSeconds: grokStreamPreviewSeconds(ttsInputChars) ?? undefined,
+          playStartBufferSeconds: grokStreamPlayStartSeconds(ttsInputChars),
           ...(markCanPlay ? { canPlay: true } : {}),
         });
       })
@@ -229,10 +252,10 @@ export function startGrokTtsStream(opts: GrokTtsStreamOptions): GrokTtsStreamHan
       });
   };
 
-  /** One-time tiered preview snapshot (30 / 45 / 60s); no incremental reloads. */
+  /** One-time preview snapshot; play starts after the capped play-start threshold. */
   const maybeCommitPreviewSnapshot = () => {
     if (previewSnapshotCommitted || previewThresholdBytes == null) return;
-    if (bytesReceived < previewThresholdBytes) return;
+    if (bytesReceived < playStartThresholdBytes) return;
     previewSnapshotCommitted = true;
     writeCacheSnapshot(true);
   };
@@ -284,14 +307,24 @@ export function startGrokTtsStream(opts: GrokTtsStreamOptions): GrokTtsStreamHan
   };
 
   const result = new Promise<GrokTtsStreamResult>(async (resolve, reject) => {
+    let connectTimeout: ReturnType<typeof setTimeout> | undefined;
+    const clearConnectTimeout = () => {
+      if (connectTimeout != null) {
+        clearTimeout(connectTimeout);
+        connectTimeout = undefined;
+      }
+    };
+
     const safeResolve = (value: GrokTtsStreamResult) => {
       if (settled) return;
       settled = true;
+      clearConnectTimeout();
       resolve(value);
     };
     const safeReject = (err: { code: string; message: string }) => {
       if (settled) return;
       settled = true;
+      clearConnectTimeout();
       reject(err);
     };
 
@@ -332,8 +365,20 @@ export function startGrokTtsStream(opts: GrokTtsStreamOptions): GrokTtsStreamHan
       ws = new WebSocket(wsUrl);
       ws.binaryType = 'arraybuffer';
 
+      connectTimeout = setTimeout(() => {
+        if (settled || cancelled || ttsInputChars != null || bytesReceived > 0) return;
+        // #region agent log
+        if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H9',location:'grokStream:connectTimeout',storyId}));
+        // #endregion
+        safeReject({ code: 'ws_connect_timeout', message: 'WebSocket TTS did not become ready in time.' });
+        try { ws?.close(1000, 'connect_timeout'); } catch { /* noop */ }
+      }, 25_000);
+
       ws.onopen = () => {
         if (cancelled || !ws) return;
+        // #region agent log
+        if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H9',location:'grokStream:open',storyId}));
+        // #endregion
         ws.send(JSON.stringify({
           type: 'start',
           story_id: storyId,
@@ -345,6 +390,7 @@ export function startGrokTtsStream(opts: GrokTtsStreamOptions): GrokTtsStreamHan
         if (cancelled || settled) return;
 
         if (typeof ev.data !== 'string') {
+          clearConnectTimeout();
           if (!firstChunkAt) firstChunkAt = Date.now();
           const buf = ev.data instanceof ArrayBuffer ? ev.data : null;
           if (!buf) return;
@@ -354,6 +400,7 @@ export function startGrokTtsStream(opts: GrokTtsStreamOptions): GrokTtsStreamHan
             bytesReceived,
             firstChunkAt,
             previewEligible: previewThresholdBytes != null,
+            playStartBufferSeconds: grokStreamPlayStartSeconds(ttsInputChars),
           });
           maybeCommitPreviewSnapshot();
           maybeProgressiveFullCache();
@@ -368,15 +415,21 @@ export function startGrokTtsStream(opts: GrokTtsStreamOptions): GrokTtsStreamHan
         }
         switch (msg.type) {
           case 'ready': {
+            clearConnectTimeout();
             ttsInputChars = msg.tts_input_chars;
             previewThresholdBytes = grokStreamPreviewThresholdBytes(ttsInputChars);
+            playStartThresholdBytes = grokStreamPlayStartThresholdBytes(ttsInputChars);
             notify({
               bytesReceived,
               ready: true,
               ttsInputChars: msg.tts_input_chars,
               previewEligible: previewThresholdBytes != null,
               previewBufferSeconds: grokStreamPreviewSeconds(ttsInputChars) ?? undefined,
+              playStartBufferSeconds: grokStreamPlayStartSeconds(ttsInputChars),
             });
+            // #region agent log
+            if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H3',location:'grokStream:ready',storyId,ttsInputChars,playStartThresholdBytes,previewThresholdBytes}));
+            // #endregion
             return;
           }
           case 'audio.done': {
@@ -431,6 +484,10 @@ export function startGrokTtsStream(opts: GrokTtsStreamOptions): GrokTtsStreamHan
       };
 
       ws.onerror = () => {
+        clearConnectTimeout();
+        // #region agent log
+        if (__DEV__) console.log('[DBG-73127b]', JSON.stringify({runId:'post-fix',hypothesisId:'H9',location:'grokStream:error',storyId}));
+        // #endregion
         safeReject({ code: 'ws_transport_error', message: 'WebSocket transport error.' });
       };
       ws.onclose = (ev) => {

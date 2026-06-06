@@ -14,6 +14,7 @@ import { useSubscriptionStore } from '../store/subscriptionStore';
 import { useHomeTourStore } from '../store/homeTourStore';
 import { colors, typography } from '../config/designSystem';
 import HomeTourOverlay from '../components/home/HomeTourOverlay';
+import LibraryTourOverlay from '../components/library/LibraryTourOverlay';
 
 // Screens
 import SplashAnimScreen from '../screens/SplashAnimScreen';
@@ -497,6 +498,7 @@ function MainTabs() {
         <Tab.Screen name="LibraryTab" component={LibraryNavigatorFade} />
       </Tab.Navigator>
       <HomeTourOverlay />
+      <LibraryTourOverlay />
     </View>
   );
 }

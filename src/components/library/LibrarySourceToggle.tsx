@@ -1,4 +1,4 @@
-import React, { useRef, useEffect, useState } from 'react';
+import React, { useRef, useEffect, useState, type Ref } from 'react';
 import {
   View,
   Text,
@@ -125,6 +125,8 @@ type Props = {
   size?: ToggleSize;
   /** Track fill when ON; defaults to mint (`#82E9AA`). */
   trackOnColor?: string;
+  /** Optional ref for coach-mark spotlight — measures the switch track only, not section title. */
+  toggleRef?: Ref<View>;
 };
 
 /**
@@ -143,6 +145,7 @@ export default function LibrarySourceToggle({
   accessibilityCheckedValue = 'ready',
   size = 'default',
   trackOnColor,
+  toggleRef,
 }: Props) {
   const m = toggleMetrics(size);
   const trackFillColor =
@@ -349,6 +352,7 @@ export default function LibrarySourceToggle({
     >
       {/* Entire track is one press target — mint area, knob, and shadow stack */}
       <Pressable
+        ref={toggleRef}
         style={({ pressed }) => [
           styles.trackStackOuter,
           stacked && styles.trackStackOuterStacked,

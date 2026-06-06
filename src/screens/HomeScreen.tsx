@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { View, StyleSheet, TouchableOpacity, Animated, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { useFocusEffect, useNavigation } from '@react-navigation/native';
+import { useFocusEffect, useIsFocused, useNavigation } from '@react-navigation/native';
 import { useTranslation } from 'react-i18next';
 import Svg, { Ellipse, Path, Rect } from 'react-native-svg';
 import AnimatedMenuButton from '../components/ui/AnimatedMenuButton';
@@ -224,6 +224,7 @@ export default function HomeScreen() {
   const voiceCloneRef = useRef<View>(null);
   const lullabiesRef = useRef<View>(null);
   const tokenRef = useRef<View>(null);
+  const isFocused = useIsFocused();
 
   const handlePromoLibrary = useCallback(() => {
     rootNav.navigate('LibraryTab', {
@@ -264,25 +265,29 @@ export default function HomeScreen() {
     }, [])
   );
 
-  /** Measure home-screen tour targets, then start the first-launch tour once. */
-  useFocusEffect(
-    useCallback(() => {
-      const measure = (key: TourTargetKey, node: View | null) => {
-        node?.measureInWindow((x, y, width, height) => {
-          if (width > 0 && height > 0) {
-            registerTarget(key, { x, y, width, height } as TourRect);
-          }
-        });
-      };
-      const id = setTimeout(() => {
-        measure('voiceClone', voiceCloneRef.current);
-        measure('lullabies', lullabiesRef.current);
-        measure('token', tokenRef.current);
-        void maybeBeginTour();
-      }, 450);
-      return () => clearTimeout(id);
-    }, [registerTarget, maybeBeginTour])
-  );
+  const setupHomeTour = useCallback(() => {
+    const measure = (key: TourTargetKey, node: View | null) => {
+      node?.measureInWindow((x, y, width, height) => {
+        if (width > 0 && height > 0) {
+          registerTarget(key, { x, y, width, height } as TourRect);
+        }
+      });
+    };
+    const id = setTimeout(() => {
+      measure('voiceClone', voiceCloneRef.current);
+      measure('lullabies', lullabiesRef.current);
+      measure('token', tokenRef.current);
+      void maybeBeginTour();
+    }, 450);
+    return () => clearTimeout(id);
+  }, [registerTarget, maybeBeginTour]);
+
+  /** Measure targets + begin tour on focus and after fast refresh remount. */
+  useFocusEffect(setupHomeTour);
+  useEffect(() => {
+    if (!isFocused) return;
+    return setupHomeTour();
+  }, [isFocused, setupHomeTour]);
 
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>

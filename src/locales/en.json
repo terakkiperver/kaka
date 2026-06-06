@@ -176,6 +176,25 @@
       "slide3Desc": "Create special stories for your child."
     }
   },
+  "libraryTour": {
+    "skip": "Skip",
+    "next": "Next",
+    "done": "Got it",
+    "steps": {
+      "sourceToggle": {
+        "title": "Story sources",
+        "body": "Use this toggle to switch between Your stories and Ready stories."
+      },
+      "favoriteButton": {
+        "title": "Add to favorites",
+        "body": "Tap the heart on a story card to add or remove it from your favorites."
+      },
+      "favoritesFilter": {
+        "title": "Favorites filter",
+        "body": "Tap here to show only the stories you've favorited."
+      }
+    }
+  },
   "homeTour": {
     "skip": "Skip",
     "next": "Next",
@@ -381,6 +400,10 @@
     "devAddTokensHint": "Simulator / dev builds only",
     "devAddTokensTitle": "Tokens added",
     "devAddTokensBody": "Balance is now {{balance}}.",
+    "devResetTours": "Reset coach-mark tours",
+    "devResetToursHint": "Home and library first-visit guides",
+    "devResetToursTitle": "Tours reset",
+    "devResetToursBody": "Open the Home and Library tabs to see the guides again.",
     "followUs": "Follow us",
     "signOut": "Sign out",
     "signOutTitle": "Sign out?",

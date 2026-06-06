@@ -2,6 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { APP_LANGUAGE_KEY, STORY_FOREIGN_LANGUAGE_KEY, STORY_LANGUAGE_KEY } from '../i18n';
 import { ONBOARDING_STORAGE_KEY } from '../screens/SplashAnimScreen';
 import { HOME_TOUR_STORAGE_KEY } from '../store/homeTourStore';
+import { LIBRARY_TOUR_STORAGE_KEY } from '../store/libraryTourStore';
 import {
   STORAGE_ACTIVE_CLONE_ID,
   STORAGE_VOICE_CLONES_JSON,
@@ -20,6 +21,7 @@ export async function clearLocalUserData(): Promise<void> {
   await AsyncStorage.multiRemove([
     ONBOARDING_STORAGE_KEY,
     HOME_TOUR_STORAGE_KEY,
+    LIBRARY_TOUR_STORAGE_KEY,
     APP_LANGUAGE_KEY,
     STORY_LANGUAGE_KEY,
     STORY_FOREIGN_LANGUAGE_KEY,

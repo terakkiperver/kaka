@@ -176,6 +176,25 @@
       "slide3Desc": "Çocuğunuz için özel masallar oluşturun."
     }
   },
+  "libraryTour": {
+    "skip": "Atla",
+    "next": "İleri",
+    "done": "Tamam",
+    "steps": {
+      "sourceToggle": {
+        "title": "Masal kaynakları",
+        "body": "Bu anahtar ile Sizin Masallarınız ile Hazır masallar arasında geçiş yapın."
+      },
+      "favoriteButton": {
+        "title": "Favorilere ekle",
+        "body": "Kalp simgesine dokunarak bir masalı favorilerinize ekleyin veya çıkarın."
+      },
+      "favoritesFilter": {
+        "title": "Favoriler filtresi",
+        "body": "Sadece favorilediğiniz masalları görmek için buraya dokunun."
+      }
+    }
+  },
   "homeTour": {
     "skip": "Atla",
     "next": "İleri",
@@ -381,6 +400,10 @@
     "devAddTokensHint": "Yalnızca simülatör / geliştirme",
     "devAddTokensTitle": "Token eklendi",
     "devAddTokensBody": "Bakiye: {{balance}}.",
+    "devResetTours": "Rehber turlarını sıfırla",
+    "devResetToursHint": "Ana sayfa ve kütüphane coach-mark",
+    "devResetToursTitle": "Turlar sıfırlandı",
+    "devResetToursBody": "Ana Sayfa ve Kütüphane sekmesine gidince rehber turlar tekrar başlar.",
     "followUs": "Bizi Takip Edin",
     "signOut": "çıkış yap",
     "signOutTitle": "Çıkış Yap",
